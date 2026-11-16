@@ -1,0 +1,19 @@
+# Hidden-fault catalogue. Each exercise injects a subset; the learning loop never sees this file.
+# `source` must be traced to a specific finding or recommendation in the D2 inquiries before the
+# report is written; the placeholders below name the inquiry only.
+faults:
+  - id: F1-inventory
+    capability: resource mobilisation
+    description: The asset register overstates pump stock, so dispatchers promise pumps that do not exist.
+    effect: {kind: believed_stock_offset, resource: pump, offset: 3}
+    source: Pitt Review (2008), TBD
+  - id: F2-approval-delay
+    capability: resource mobilisation
+    description: Boat release needs a second sign-off that is not in the SOP, adding delay.
+    effect: {kind: approval_delay, resource: boat, hours: 2}
+    source: Queensland Floods Commission of Inquiry (2012), TBD
+  - id: F3-wrong-authority
+    capability: command and coordination
+    description: The SOP routes pump requests to the municipality, which has no pumps; requests bounce back.
+    effect: {kind: wrong_authority, resource: pump, bounce_h: 1}
+    source: Pitt Review (2008), TBD

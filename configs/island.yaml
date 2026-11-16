@@ -1,0 +1,52 @@
+# The simulated island: three towns with different flood hazards.
+# Every number here is a design assumption, not a measurement; the report must say so.
+name: Jazirat Sanad
+hours: 24            # length of one exercise
+start: "2026-04-16T06:00:00+04:00"
+
+towns:
+  - id: coast
+    name: Ras Al Bahr
+    hazard: coastal surge
+    zones:
+      - {id: coast-harbour, households: 18, sensitivity: 1.4, drainage: 0.80, help_depth_cm: 40}
+      - {id: coast-old-town, households: 22, sensitivity: 1.1, drainage: 0.85, help_depth_cm: 45}
+  - id: wadi
+    name: Wadi Al Sail
+    hazard: wadi flash flood
+    zones:
+      - {id: wadi-bed, households: 15, sensitivity: 2.0, drainage: 0.70, help_depth_cm: 35}
+      - {id: wadi-bank, households: 20, sensitivity: 1.2, drainage: 0.80, help_depth_cm: 45}
+  - id: hill
+    name: Jabal Al Noor
+    hazard: road cut-off
+    zones:
+      - {id: hill-village, households: 12, sensitivity: 0.6, drainage: 0.90, help_depth_cm: 50}
+
+# Hourly rainfall (mm) per town; noise is added per seed.
+rainfall_mm:
+  coast: [0, 2, 6, 14, 22, 30, 26, 18, 10, 6, 3, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  wadi:  [0, 4, 12, 28, 40, 34, 20, 10, 5, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  hill:  [0, 3, 8, 18, 26, 22, 14, 8, 4, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+
+# The hill town's only road closes when the wadi zone floods past this depth.
+road_cutoff: {town: hill, via_zone: wadi-bed, depth_cm: 60}
+
+census:
+  languages: {ar: 0.35, en: 0.15, hi: 0.30, ur: 0.20}
+  share_vulnerable: 0.18      # elderly, disabled, or no car
+  share_calls_when_in_need: 0.85
+
+resources:
+  # stock is the TRUE stock; the believed stock can differ when a fault is injected.
+  - {id: pump, owner: civil_defence, stock: 6, mobilise_h: 1}
+  - {id: boat, owner: civil_defence, stock: 3, mobilise_h: 1}
+  - {id: ambulance, owner: health, stock: 4, mobilise_h: 0}
+
+# Standard operating procedures: the expected performance the learning loop assesses against.
+sop:
+  respond_within_h: 2          # a household in need should get help within 2 hours
+  approval:
+    pump: ops_room             # who approves release
+    boat: ops_room
+  shelter_open_when_households_in_need: 10
