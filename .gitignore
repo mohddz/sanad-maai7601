@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+.env
+# Generated exercise runs; publish selected runs via data/island/ instead.
+runs/
+# Raw downloads (inquiry PDFs); fetched by `just download-d2`.
+data/raw/*
+!data/raw/.gitkeep
