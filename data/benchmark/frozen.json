@@ -1,0 +1,40 @@
+{
+  "benchmark": "sanad-evidence-v1",
+  "contrast": "hybrid minus BM25 MRR@5 on answerable paraphrased questions",
+  "environment": "Python 3.12.11, macOS arm64 CPU",
+  "settings": {
+    "review_budget": 5,
+    "tie_breaker": "passage_id ascending",
+    "bm25": {
+      "k1": 1.2,
+      "b": 0.75
+    },
+    "bge": {
+      "model": "BAAI/bge-small-en-v1.5",
+      "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+      "query_prefix": "Represent this sentence for searching relevant passages: "
+    },
+    "rrf_constant": 60,
+    "dependencies": {
+      "numpy": "2.5.5",
+      "torch": "2.15.0",
+      "transformers": "5.23.0",
+      "tokenizers": "0.23.3"
+    }
+  },
+  "sha256": {
+    "data/benchmark/cases.yaml": "9163fca5253e883c5310860f501ca2170276ac80e9c44faa32db7d021f3f0af8",
+    "configs/faults.yaml": "48f852e233d4c05d6c6b27c44d421896c0f1ee43cea8ac1a92687d8e2bdc7716",
+    "configs/island.yaml": "761909c50e05b4c802be093ce7a7c9cbe90276be8fe23a03d7598a68fa9bc9ab",
+    "uv.lock": "ced1811dbd6fe2ccf5968cb66c4da04ebf69fea0151a918112b93e854d7c9e1a",
+    "src/sanad/benchmark.py": "e5e044b74c28f3090f100cae11bfb6f8d9ceb29a16dcff47945a1cd70eb2b41e",
+    "src/sanad/public.py": "74d470f57e6527e30d9f8b7be893ebace6975df49256db9e74ffcb0da057dc02",
+    "src/sanad/retrieval.py": "1d9d70903b9b3448d184d633257cc3fc7eb63633bb814fe3d4cd21fe81a8f594",
+    "src/sanad/evaluation/retrieval.py": "f22dfc44d603d5e0ab31498fc6daaef590ee23c172f0657957d5bf01078f6cb4",
+    "src/sanad/cli.py": "3be45c523869890c70045fd7158276680412d6c2b7d0bc461d830010edf61814",
+    "runs/benchmark/dev/public.json": "14989a3ebeac1d798aa8912f0b6742c7efcffeea87bea36913c4aea171a93c10",
+    "runs/benchmark/dev/gold.json": "b4e87b1826a1e3d6b7d6458497aca002f13aba914de42a156bd882ec11d991d3",
+    "runs/benchmark/test/public.json": "3757489b6f69867b0f4da692a617080bc7bdeb44cba6ac83f3ab132641971420",
+    "runs/benchmark/test/gold.json": "0f9571f2b0c84dc4e3300902d757a996c1e98a9ef9dcb659b1f0f8496b1e7ab8"
+  }
+}

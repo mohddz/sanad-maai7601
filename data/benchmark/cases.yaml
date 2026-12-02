@@ -1,0 +1,261 @@
+# Authored questions, supporting entries, and lookalikes for simulated cases.
+# Each scenario family belongs to a single split (see sanad.benchmark).
+cases:
+  - seed: 101
+    scenario: desk_recap
+    condition: inventory
+    operational: Why did the pump listed as available fail to dispatch for {ref}?
+    paraphrase: Why did {ref} hear equipment was coming when there was none to send?
+    evidence: Dispatch recap for {ref}. The register counted three free pumps, including units already signed out. The dispatcher withdrew the promise once the yard confirmed no spare.
+    distractor: The yard reported an unavailable pump on request {other}. Separately, dispatch confirmed the address for {ref}.
+  - seed: 102
+    scenario: desk_recap
+    condition: inventory
+    operational: Why did availability on the pump register fail to translate into release for {ref}?
+    paraphrase: How come staff told {ref} a unit could come and then couldn't send one?
+    evidence: The stock screen used an old shift's count when {ref} asked. Every pump it showed was already committed, so nothing could go out.
+    distractor: Dispatch left {ref} open in the queue after verifying the applicant's contact details.
+  - seed: 103
+    scenario: desk_recap
+    condition: approval
+    operational: What delayed authorization to release the boat for {ref}?
+    paraphrase: Why did the crew for {ref} have to stay at the dock after getting ready?
+    evidence: The crew for {ref} was ready at the dock. Duty staff applied a second sign-off and withheld launch until the district officer returned the signed release.
+    distractor: For {ref}, dock staff tested the radio while standing by. A separate launch authorization for {other} was declined.
+  - seed: 104
+    scenario: desk_recap
+    condition: approval
+    operational: Why was boat mobilization for {ref} held after the team was ready?
+    paraphrase: What stopped them setting off for {ref} as soon as they could?
+    evidence: Boat and crew for {ref} passed all readiness checks. The operations lead kept them ashore until a second approving officer sent confirmation.
+    distractor: Boat mobilization for {ref} was reported in the dispatch summary with the attendance time and crew roster.
+  - seed: 105
+    scenario: desk_recap
+    condition: routing
+    operational: What caused the initial pump request for {ref} to be returned rather than actioned?
+    paraphrase: Why did {ref}'s call have to be sent to someone else before help went out?
+    evidence: The municipal desk returned {ref} because its remit excluded pump dispatch. Civil Defence acted after the watch officer sent the request to the correct desk.
+    distractor: Municipal staff received an unrelated road complaint while the dispatcher confirmed the pump size for {ref}.
+  - seed: 106
+    scenario: desk_recap
+    condition: routing
+    operational: Why did dispatch for {ref} depend on reassigning the pump request?
+    paraphrase: How did the call for {ref} end up waiting between two teams?
+    evidence: The intake operator forwarded {ref} to the town office, which controls road closures and has no pumps. The office returned the request to be reassigned to the crew with pumps.
+    distractor: The duty operator checked which team recorded the original call. A pump was requested for {ref}.
+  - seed: 107
+    scenario: shift_brief
+    condition: inventory
+    operational: What accounts for the discrepancy between pump availability and release for {ref}?
+    paraphrase: What went wrong between the promise to {ref} and the moment a unit should have gone out?
+    evidence: For {ref}, the operator read a free slot on the resource sheet and promised a pump. That slot belonged to equipment still out on a job, which left no unit to send.
+    distractor: The shift lead briefed the yard about updating completed job entries and kept {ref} on the list for follow-up.
+  - seed: 108
+    scenario: shift_brief
+    condition: inventory
+    operational: Why was a pump recorded as free for {ref} when it could not be deployed?
+    paraphrase: Why couldn't the team send what it had just offered {ref}?
+    evidence: At shift change, {ref} had been offered the last pump shown green. The green entry was stale. The unit was in use across town and dispatch had to cancel the offer.
+    distractor: The shift report for {ref} lists a green access route and an expected arrival time, pending dispatch.
+  - seed: 109
+    scenario: shift_brief
+    condition: approval
+    operational: What imposed the extra release delay on the boat for {ref}?
+    paraphrase: What was the boat team still waiting on before it could go to {ref}?
+    evidence: Handover for {ref}. We had the boat at the jetty and a crew aboard. Ops insisted on an additional supervisor clearance. Departure stayed blocked until it arrived.
+    distractor: Crew assigned to {ref} waited at the jetty and reported readiness. Handover lists an updated ETA.
+  - seed: 110
+    scenario: shift_brief
+    condition: approval
+    operational: Why was the release decision for {ref} deferred after local authorization?
+    paraphrase: Why was a first go-ahead still not enough for the boat to leave for {ref}?
+    evidence: At the handover the local lead had cleared {ref}. The relief supervisor required permission from the regional duty desk too. The boat remained on hold until the second permission came in.
+    distractor: A local update confirmed the crew and docking point for {ref}. A first go-ahead was entered in the watch log.
+  - seed: 111
+    scenario: shift_brief
+    condition: routing
+    operational: What prompted the pump request for {ref} to be transferred before dispatch?
+    paraphrase: Why did the first office that got {ref}'s request send it back?
+    evidence: The first desk for {ref} had been selected from the roadworks call tree. The roadworks desk returned it because only Civil Defence could supply a pump. Dispatch followed that transfer.
+    distractor: The relief operator transferred {ref}'s message to the overnight record after a crew took the assignment.
+  - seed: 112
+    scenario: shift_brief
+    condition: routing
+    operational: Which dispatch authority issue held up the pump request for {ref}?
+    paraphrase: What happened at the first desk to stop {ref} getting someone sent straight out?
+    evidence: When {ref} reached the municipality, they sent it back marked outside equipment remit. The duty officer reopened it under Civil Defence before it could be dispatched.
+    distractor: The municipality attached a map to the completed record for {ref} after a route check.
+  - seed: 201
+    scenario: field_notebook
+    condition: inventory
+    matched: true
+    operational: Which record explains why {ref} was promised a pump that dispatch could not release?
+    paraphrase: What made staff tell {ref} a unit was coming even though there was nothing to send?
+    evidence: 'Bay check, {ref}: all the pumps are out. Office board still shows two on the pad. That was the count used to make the offer.'
+    distractor: 'Bay check, {other}: one offered pump turned out to be tied up. The inspection address for {ref} was confirmed.'
+  - seed: 202
+    scenario: field_notebook
+    condition: inventory
+    operational: Why did the pump allocation for {ref} get withdrawn as unavailable?
+    paraphrase: Why did the promised help for {ref} turn out to be something the team couldn't send?
+    evidence: Walked the pump row after {ref} was promised a unit. The assets shown as idle on paper were all registered at jobs in the field. No spare to load.
+    distractor: Walked the access route for {ref}. The yard team copied the standing queue times into the field notebook.
+  - seed: 203
+    scenario: field_notebook
+    condition: approval
+    matched: true
+    operational: What document explains why boat release for {ref} was delayed after readiness?
+    paraphrase: What was keeping the boat for {ref} at the water's edge when everyone was set to go?
+    evidence: 'Jetty notebook, {ref}: crew aboard, local check done. Still tied up. Regional duty officer requires a separate okay. Cast off once her message arrived.'
+    distractor: 'Jetty notebook, {other}: officer approval delayed cast-off. The assignment for {ref} still appears on the board.'
+  - seed: 204
+    scenario: field_notebook
+    condition: approval
+    operational: Why did the ready crew for {ref} wait for a release decision?
+    paraphrase: Why couldn't the boat take off for {ref} once all its preparations were done?
+    evidence: Crew in gear beside the boat for {ref}. Watch chief asked us to stay put after the local checks until the area controller endorsed the launch. Departure followed the call back.
+    distractor: Crew returned the preparation checklist for {ref} and logged personal equipment before departure.
+  - seed: 205
+    scenario: field_notebook
+    condition: routing
+    matched: true
+    operational: Why did the first recipient return the pump request for {ref} before dispatch?
+    paraphrase: What made {ref}'s call go back to the switchboard before anyone sent help?
+    evidence: 'Counter note, {ref}: district public works got the slip. No pump staff there, so it came back unworked. The duty dispatcher passed it to the rescue depot.'
+    distractor: 'Counter note, {other}: public works returned the wrong equipment slip. A dispatch number was pencilled next to {ref}.'
+  - seed: 206
+    scenario: field_notebook
+    condition: routing
+    operational: What routing problem prevented the initial desk from dispatching a pump for {ref}?
+    paraphrase: Why couldn't the people who first opened the request for {ref} send the equipment?
+    evidence: 'Note from {ref} intake: address put the request in the municipal queue by mistake. This desk has no pumps on its roster. Sent back to the dispatch desk for assignment.'
+    distractor: The dispatch desk attached a location correction to {ref} after a field officer checked the address.
+  - seed: 207
+    scenario: radio_digest
+    condition: inventory
+    matched: true
+    operational: Why did the dispatch team reverse the availability decision for {ref}?
+    paraphrase: Why did they offer {ref} a unit and then say they had no kit to send?
+    evidence: 'Ops to yard on {ref}: the screen says two free. Yard replies both serials are deployed. Ops retracts pump offer after hearing the actual count.'
+    distractor: 'Radio log {other}: operator reversed a pump availability decision after a stock check. The operator for {ref} checked in at shift change.'
+  - seed: 208
+    scenario: radio_digest
+    condition: inventory
+    operational: What accounts for the listed pump being unavailable for {ref}?
+    paraphrase: How did someone promise help to {ref} that the yard couldn't send?
+    evidence: 'Yard on radio for {ref}: those assets on the free column are still working at the levee. Dispatch replies that the column is what it used to tell the caller a pump was on its way.'
+    distractor: Yard asked the case handler for {ref} to confirm the number of hoses on the receiving pad.
+  - seed: 209
+    scenario: radio_digest
+    condition: approval
+    matched: true
+    operational: Why did the boat for {ref} wait an extra step for release?
+    paraphrase: What kept the crew at the dock before it could take the boat out for {ref}?
+    evidence: 'Boat call {ref}: ready to move. Control replies remain alongside, we need the regional controller to countersign. Later traffic clears the team to cast off after countersignature.'
+    distractor: 'Boat call {other}: standby for launch authorization. The channel also reports a later arrival time for {ref}.'
+  - seed: 210
+    scenario: radio_digest
+    condition: approval
+    operational: What held up the launch clearance for the boat assigned to {ref}?
+    paraphrase: What did people on the boat for {ref} need to hear back before they could set off?
+    evidence: 'Control to boat for {ref}: local approval received. Keep lines on until area command gives the second go-ahead. Area command later confirms and boat reports underway.'
+    distractor: 'Control to boat for {ref}: channel clear for routine checks. Confirm the names of the people aboard.'
+  - seed: 211
+    scenario: radio_digest
+    condition: routing
+    matched: true
+    operational: Why was pump dispatch for {ref} deferred until the incident was rerouted?
+    paraphrase: Why did the call for {ref} get handed back before the right crew heard about it?
+    evidence: 'Town desk to control: returning {ref}, our crew has no pump assets. Control reads back the reference and passes the job to the rescue service to send a pump.'
+    distractor: 'Town desk to control on {other}: cannot dispatch from our office, please reroute. Control then reports a new time estimate on {ref}.'
+  - seed: 212
+    scenario: radio_digest
+    condition: routing
+    operational: Which authority mismatch held up a first dispatch for {ref}?
+    paraphrase: Why did calling the first team send {ref} round in circles?
+    evidence: 'Repeating for dispatch: {ref} reached the town works channel. We handle streets only, there are no pumps on this channel. Send the case back to central for Civil Defence.'
+    distractor: Central asked the town works channel to confirm whether the street named in {ref} was accessible.
+  - seed: 213
+    scenario: dispatch_thread
+    condition: inventory
+    operational: What explains the stock discrepancy that blocked pump release for {ref}?
+    paraphrase: Why did the office think there was something to send to {ref} when the yard had nothing free?
+    evidence: 'Re {ref}. Ops booked the pump slot marked ready on the dispatch board. Yard checked the actual unit numbers and found both deployed. Ops pulled back the offer to the caller.'
+    distractor: 'Re {ref}. Sender asked whether dispatch would update the stock board after equipment checks on other requests.'
+  - seed: 214
+    scenario: dispatch_thread
+    condition: inventory
+    operational: Why did an initial pump availability confirmation for {ref} fail at collection?
+    paraphrase: How did {ref} get told yes when the team didn't have any units to hand out?
+    evidence: 'Reply to ticket {ref}: initial confirmation came from the spreadsheet. Its available rows refer to pumps working in the field. Yard reports zero to hand over for this ticket.'
+    distractor: 'Reply to ticket {ref}: the operator requested confirmation of the collection address and which crew should call on arrival.'
+  - seed: 215
+    scenario: dispatch_thread
+    condition: approval
+    operational: What clearance requirement delayed mobilization for boat case {ref}?
+    paraphrase: Why did the boat for {ref} stay put after the local crew said it was ready?
+    evidence: 'Ticket {ref}, reply from watch lead: the crew may be ready, but the regional officer must approve as well. Hold the boat until the second authorization arrives. Later reply confirms the hold was lifted.'
+    distractor: 'Ticket {ref}, reply from watch lead: record the latest estimated arrival and confirm crew readiness.'
+  - seed: 216
+    scenario: dispatch_thread
+    condition: approval
+    operational: What postponed departure following the first authorization for {ref}?
+    paraphrase: Why did getting one person's okay still leave the crew waiting to go to {ref}?
+    evidence: 'Follow-up for {ref}: municipal watch approved launch. Regional desk added a mandatory countersignature before departure. Ops kept the boat moored while that reply was pending.'
+    distractor: 'Follow-up for {ref}: regional desk requested a copy of the local crew roster for the incident file.'
+  - seed: 217
+    scenario: dispatch_thread
+    condition: routing
+    operational: Why did the dispatch ticket for {ref} have to be moved to another authority?
+    paraphrase: What stopped the people who got {ref} first from sending anyone?
+    evidence: 'Reply from municipal intake on {ref}: this queue has no pump crews. Your request is returned to central dispatch for forwarding to the Civil Defence duty team.'
+    distractor: 'Reply from municipal intake on {other}: returned to central, no equipment in this queue. Please confirm the map location for {ref}.'
+  - seed: 218
+    scenario: dispatch_thread
+    condition: routing
+    operational: What in the dispatch thread shows why {ref} was first rejected by the receiving desk?
+    paraphrase: Why did the request for {ref} have to go backward before it got moving?
+    evidence: 'Ticket {ref} entered the drainage advice inbox. Advice team replied that it cannot allocate pumps and bounced the job. Dispatch reassigned it to the response depot.'
+    distractor: 'Ticket {ref} was moved to the archived incident inbox after a crew had been allocated.'
+  - seed: 219
+    scenario: handover_card
+    condition: inventory
+    operational: What explains a pump promise followed by no release against {ref}?
+    paraphrase: What made the promise to {ref} fall through when it was time to send equipment?
+    evidence: 'Relief card {ref}. Promised from green rows on wall board. Every listed pump actually on loan at another scene. Call back to withdraw promise.'
+    distractor: 'Relief card {ref}. Return call finished. Write down the time and whether the access road has reopened.'
+  - seed: 220
+    scenario: handover_card
+    condition: inventory
+    operational: Why could dispatch not honor the pump inventory allocation for case {ref}?
+    paraphrase: Why was the unit offered to {ref} missing when the dispatcher went looking for it?
+    evidence: 'Shift card {ref}. Allocation was made against stock records that had never been cleared of outgoing units. Actual pump check found every slot empty. No release possible.'
+    distractor: 'Shift card {ref}. One officer corrected a contact number before the team checked other active jobs.'
+  - seed: 221
+    scenario: handover_card
+    condition: approval
+    operational: Why did the launch of the ready boat for {ref} slip?
+    paraphrase: What kept them ashore for {ref} after they had finished getting ready?
+    evidence: 'Open item {ref}. Boat set to go from local desk; area duty team required another decision before launch. Keep crew ashore until area duty signs.'
+    distractor: 'Open item {ref}. Ask crew about refuelling on return. Local desk recorded estimated time on scene.'
+  - seed: 222
+    scenario: handover_card
+    condition: approval
+    operational: What additional authorization held the dispatch of the boat for {ref}?
+    paraphrase: What did the relief shift have to wait for before it could send the boat to {ref}?
+    evidence: 'Relief note {ref}. Crew briefed and local release logged. Boat still at jetty pending duty manager endorsement, required in addition to local release.'
+    distractor: 'Relief note {ref}. Duty manager took a copy of the departure and arrival figures for the morning file.'
+  - seed: 223
+    scenario: handover_card
+    condition: routing
+    operational: What caused the pump dispatch request for {ref} to bounce between authorities?
+    paraphrase: Why did {ref} land back in the queue instead of getting a crew straight away?
+    evidence: 'Handover card {ref}. Wrong destination: municipal advice desk cannot turn out pump crews. Desk sent case back. Rescue operations given the reference for action.'
+    distractor: 'Handover card {ref}. Municipal advice desk supplied a street map after dispatch had accepted the request.'
+  - seed: 224
+    scenario: handover_card
+    condition: routing
+    operational: Why could the first duty office not action the pump request for {ref}?
+    paraphrase: What made the first office return {ref} instead of getting help out the door?
+    evidence: 'Night card {ref}. Clerks sent job to town administration. That office has neither pump crews nor dispatch authority, work item returned. Reopened at the response depot.'
+    distractor: 'Night card {ref}. Town administration received the after-action summary for filing once the response was under way.'

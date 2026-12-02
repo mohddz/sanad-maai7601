@@ -1,0 +1,1360 @@
+{
+  "dataset": "sanad-evidence-v1",
+  "split": "test",
+  "public_digest": "01a93929079a5de52e786fd954416bb67fbcb3ae0460c452adba471336ce5faa",
+  "summary": [
+    {
+      "method": "bge",
+      "wording": "operational",
+      "n": 24,
+      "mrr_at_5": 0.46944444444444444,
+      "hit_at_5": 0.75
+    },
+    {
+      "method": "bge",
+      "wording": "paraphrase",
+      "n": 24,
+      "mrr_at_5": 0.5041666666666667,
+      "hit_at_5": 0.7916666666666666
+    },
+    {
+      "method": "bm25",
+      "wording": "operational",
+      "n": 24,
+      "mrr_at_5": 0.5097222222222222,
+      "hit_at_5": 0.9166666666666666
+    },
+    {
+      "method": "bm25",
+      "wording": "paraphrase",
+      "n": 24,
+      "mrr_at_5": 0.6506944444444445,
+      "hit_at_5": 0.9583333333333334
+    },
+    {
+      "method": "hybrid",
+      "wording": "operational",
+      "n": 24,
+      "mrr_at_5": 0.5131944444444444,
+      "hit_at_5": 0.9166666666666666
+    },
+    {
+      "method": "hybrid",
+      "wording": "paraphrase",
+      "n": 24,
+      "mrr_at_5": 0.6173611111111111,
+      "hit_at_5": 0.9166666666666666
+    }
+  ],
+  "no_evidence_queries": 12,
+  "paired_hybrid_vs_bm25": {
+    "unit": "base incident, paraphrase",
+    "n": 24,
+    "mean_mrr_delta": -0.03333333333333333,
+    "bootstrap_95_percentile_interval": [
+      -0.17777777777777778,
+      0.1159722222222222
+    ],
+    "wins": 5,
+    "losses": 9,
+    "ties": 10
+  },
+  "queries": [
+    {
+      "method": "bm25",
+      "query_id": "46390c79d72fc54b",
+      "incident": "c4abe4e83bb35e2d",
+      "condition": "inventory",
+      "wording": "operational",
+      "first_sufficient_rank": 1,
+      "rr_at_5": 1.0
+    },
+    {
+      "method": "bge",
+      "query_id": "46390c79d72fc54b",
+      "incident": "c4abe4e83bb35e2d",
+      "condition": "inventory",
+      "wording": "operational",
+      "first_sufficient_rank": null,
+      "rr_at_5": 0.0
+    },
+    {
+      "method": "hybrid",
+      "query_id": "46390c79d72fc54b",
+      "incident": "c4abe4e83bb35e2d",
+      "condition": "inventory",
+      "wording": "operational",
+      "first_sufficient_rank": 4,
+      "rr_at_5": 0.25
+    },
+    {
+      "method": "bm25",
+      "query_id": "99af76aa4688af99",
+      "incident": "c4abe4e83bb35e2d",
+      "condition": "inventory",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 2,
+      "rr_at_5": 0.5
+    },
+    {
+      "method": "bge",
+      "query_id": "99af76aa4688af99",
+      "incident": "c4abe4e83bb35e2d",
+      "condition": "inventory",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 5,
+      "rr_at_5": 0.2
+    },
+    {
+      "method": "hybrid",
+      "query_id": "99af76aa4688af99",
+      "incident": "c4abe4e83bb35e2d",
+      "condition": "inventory",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 3,
+      "rr_at_5": 0.3333333333333333
+    },
+    {
+      "method": "bm25",
+      "query_id": "b6226de7b99e8e10",
+      "incident": "d8ff90c0171aba0f",
+      "condition": "inventory",
+      "wording": "operational",
+      "first_sufficient_rank": 1,
+      "rr_at_5": 1.0
+    },
+    {
+      "method": "bge",
+      "query_id": "b6226de7b99e8e10",
+      "incident": "d8ff90c0171aba0f",
+      "condition": "inventory",
+      "wording": "operational",
+      "first_sufficient_rank": null,
+      "rr_at_5": 0.0
+    },
+    {
+      "method": "hybrid",
+      "query_id": "b6226de7b99e8e10",
+      "incident": "d8ff90c0171aba0f",
+      "condition": "inventory",
+      "wording": "operational",
+      "first_sufficient_rank": null,
+      "rr_at_5": 0.0
+    },
+    {
+      "method": "bm25",
+      "query_id": "80afc6ee48815168",
+      "incident": "d8ff90c0171aba0f",
+      "condition": "inventory",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 2,
+      "rr_at_5": 0.5
+    },
+    {
+      "method": "bge",
+      "query_id": "80afc6ee48815168",
+      "incident": "d8ff90c0171aba0f",
+      "condition": "inventory",
+      "wording": "paraphrase",
+      "first_sufficient_rank": null,
+      "rr_at_5": 0.0
+    },
+    {
+      "method": "hybrid",
+      "query_id": "80afc6ee48815168",
+      "incident": "d8ff90c0171aba0f",
+      "condition": "inventory",
+      "wording": "paraphrase",
+      "first_sufficient_rank": null,
+      "rr_at_5": 0.0
+    },
+    {
+      "method": "bm25",
+      "query_id": "5820ec3781ba2755",
+      "incident": "1c1527b082b78ce4",
+      "condition": "approval",
+      "wording": "operational",
+      "first_sufficient_rank": null,
+      "rr_at_5": 0.0
+    },
+    {
+      "method": "bge",
+      "query_id": "5820ec3781ba2755",
+      "incident": "1c1527b082b78ce4",
+      "condition": "approval",
+      "wording": "operational",
+      "first_sufficient_rank": null,
+      "rr_at_5": 0.0
+    },
+    {
+      "method": "hybrid",
+      "query_id": "5820ec3781ba2755",
+      "incident": "1c1527b082b78ce4",
+      "condition": "approval",
+      "wording": "operational",
+      "first_sufficient_rank": null,
+      "rr_at_5": 0.0
+    },
+    {
+      "method": "bm25",
+      "query_id": "35a1eb51b51a87a8",
+      "incident": "1c1527b082b78ce4",
+      "condition": "approval",
+      "wording": "paraphrase",
+      "first_sufficient_rank": null,
+      "rr_at_5": 0.0
+    },
+    {
+      "method": "bge",
+      "query_id": "35a1eb51b51a87a8",
+      "incident": "1c1527b082b78ce4",
+      "condition": "approval",
+      "wording": "paraphrase",
+      "first_sufficient_rank": null,
+      "rr_at_5": 0.0
+    },
+    {
+      "method": "hybrid",
+      "query_id": "35a1eb51b51a87a8",
+      "incident": "1c1527b082b78ce4",
+      "condition": "approval",
+      "wording": "paraphrase",
+      "first_sufficient_rank": null,
+      "rr_at_5": 0.0
+    },
+    {
+      "method": "bm25",
+      "query_id": "f2bde950fa15cb37",
+      "incident": "bc2e00000ac73f95",
+      "condition": "approval",
+      "wording": "operational",
+      "first_sufficient_rank": 3,
+      "rr_at_5": 0.3333333333333333
+    },
+    {
+      "method": "bge",
+      "query_id": "f2bde950fa15cb37",
+      "incident": "bc2e00000ac73f95",
+      "condition": "approval",
+      "wording": "operational",
+      "first_sufficient_rank": 1,
+      "rr_at_5": 1.0
+    },
+    {
+      "method": "hybrid",
+      "query_id": "f2bde950fa15cb37",
+      "incident": "bc2e00000ac73f95",
+      "condition": "approval",
+      "wording": "operational",
+      "first_sufficient_rank": 1,
+      "rr_at_5": 1.0
+    },
+    {
+      "method": "bm25",
+      "query_id": "3e30272191968ce4",
+      "incident": "bc2e00000ac73f95",
+      "condition": "approval",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 1,
+      "rr_at_5": 1.0
+    },
+    {
+      "method": "bge",
+      "query_id": "3e30272191968ce4",
+      "incident": "bc2e00000ac73f95",
+      "condition": "approval",
+      "wording": "paraphrase",
+      "first_sufficient_rank": null,
+      "rr_at_5": 0.0
+    },
+    {
+      "method": "hybrid",
+      "query_id": "3e30272191968ce4",
+      "incident": "bc2e00000ac73f95",
+      "condition": "approval",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 5,
+      "rr_at_5": 0.2
+    },
+    {
+      "method": "bm25",
+      "query_id": "1ea9477455cde0a0",
+      "incident": "bc3ccadb8e452279",
+      "condition": "routing",
+      "wording": "operational",
+      "first_sufficient_rank": 3,
+      "rr_at_5": 0.3333333333333333
+    },
+    {
+      "method": "bge",
+      "query_id": "1ea9477455cde0a0",
+      "incident": "bc3ccadb8e452279",
+      "condition": "routing",
+      "wording": "operational",
+      "first_sufficient_rank": 5,
+      "rr_at_5": 0.2
+    },
+    {
+      "method": "hybrid",
+      "query_id": "1ea9477455cde0a0",
+      "incident": "bc3ccadb8e452279",
+      "condition": "routing",
+      "wording": "operational",
+      "first_sufficient_rank": 4,
+      "rr_at_5": 0.25
+    },
+    {
+      "method": "bm25",
+      "query_id": "59c39f80e4f19771",
+      "incident": "bc3ccadb8e452279",
+      "condition": "routing",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 1,
+      "rr_at_5": 1.0
+    },
+    {
+      "method": "bge",
+      "query_id": "59c39f80e4f19771",
+      "incident": "bc3ccadb8e452279",
+      "condition": "routing",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 3,
+      "rr_at_5": 0.3333333333333333
+    },
+    {
+      "method": "hybrid",
+      "query_id": "59c39f80e4f19771",
+      "incident": "bc3ccadb8e452279",
+      "condition": "routing",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 2,
+      "rr_at_5": 0.5
+    },
+    {
+      "method": "bm25",
+      "query_id": "2487474ea252aa77",
+      "incident": "9c21bb3f0fdc2a9d",
+      "condition": "routing",
+      "wording": "operational",
+      "first_sufficient_rank": 1,
+      "rr_at_5": 1.0
+    },
+    {
+      "method": "bge",
+      "query_id": "2487474ea252aa77",
+      "incident": "9c21bb3f0fdc2a9d",
+      "condition": "routing",
+      "wording": "operational",
+      "first_sufficient_rank": 1,
+      "rr_at_5": 1.0
+    },
+    {
+      "method": "hybrid",
+      "query_id": "2487474ea252aa77",
+      "incident": "9c21bb3f0fdc2a9d",
+      "condition": "routing",
+      "wording": "operational",
+      "first_sufficient_rank": 1,
+      "rr_at_5": 1.0
+    },
+    {
+      "method": "bm25",
+      "query_id": "3591502c4bbf3987",
+      "incident": "9c21bb3f0fdc2a9d",
+      "condition": "routing",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 1,
+      "rr_at_5": 1.0
+    },
+    {
+      "method": "bge",
+      "query_id": "3591502c4bbf3987",
+      "incident": "9c21bb3f0fdc2a9d",
+      "condition": "routing",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 3,
+      "rr_at_5": 0.3333333333333333
+    },
+    {
+      "method": "hybrid",
+      "query_id": "3591502c4bbf3987",
+      "incident": "9c21bb3f0fdc2a9d",
+      "condition": "routing",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 1,
+      "rr_at_5": 1.0
+    },
+    {
+      "method": "bm25",
+      "query_id": "dc64302dccef2a4c",
+      "incident": "d56a33510496f933",
+      "condition": "inventory",
+      "wording": "operational",
+      "first_sufficient_rank": 2,
+      "rr_at_5": 0.5
+    },
+    {
+      "method": "bge",
+      "query_id": "dc64302dccef2a4c",
+      "incident": "d56a33510496f933",
+      "condition": "inventory",
+      "wording": "operational",
+      "first_sufficient_rank": 2,
+      "rr_at_5": 0.5
+    },
+    {
+      "method": "hybrid",
+      "query_id": "dc64302dccef2a4c",
+      "incident": "d56a33510496f933",
+      "condition": "inventory",
+      "wording": "operational",
+      "first_sufficient_rank": 2,
+      "rr_at_5": 0.5
+    },
+    {
+      "method": "bm25",
+      "query_id": "55bb23b4c13cf24a",
+      "incident": "d56a33510496f933",
+      "condition": "inventory",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 1,
+      "rr_at_5": 1.0
+    },
+    {
+      "method": "bge",
+      "query_id": "55bb23b4c13cf24a",
+      "incident": "d56a33510496f933",
+      "condition": "inventory",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 4,
+      "rr_at_5": 0.25
+    },
+    {
+      "method": "hybrid",
+      "query_id": "55bb23b4c13cf24a",
+      "incident": "d56a33510496f933",
+      "condition": "inventory",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 2,
+      "rr_at_5": 0.5
+    },
+    {
+      "method": "bm25",
+      "query_id": "d4947579f4cd0a56",
+      "incident": "b44b597dbf905288",
+      "condition": "inventory",
+      "wording": "operational",
+      "first_sufficient_rank": 1,
+      "rr_at_5": 1.0
+    },
+    {
+      "method": "bge",
+      "query_id": "d4947579f4cd0a56",
+      "incident": "b44b597dbf905288",
+      "condition": "inventory",
+      "wording": "operational",
+      "first_sufficient_rank": null,
+      "rr_at_5": 0.0
+    },
+    {
+      "method": "hybrid",
+      "query_id": "d4947579f4cd0a56",
+      "incident": "b44b597dbf905288",
+      "condition": "inventory",
+      "wording": "operational",
+      "first_sufficient_rank": 4,
+      "rr_at_5": 0.25
+    },
+    {
+      "method": "bm25",
+      "query_id": "758491d8022a989c",
+      "incident": "b44b597dbf905288",
+      "condition": "inventory",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 2,
+      "rr_at_5": 0.5
+    },
+    {
+      "method": "bge",
+      "query_id": "758491d8022a989c",
+      "incident": "b44b597dbf905288",
+      "condition": "inventory",
+      "wording": "paraphrase",
+      "first_sufficient_rank": null,
+      "rr_at_5": 0.0
+    },
+    {
+      "method": "hybrid",
+      "query_id": "758491d8022a989c",
+      "incident": "b44b597dbf905288",
+      "condition": "inventory",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 4,
+      "rr_at_5": 0.25
+    },
+    {
+      "method": "bm25",
+      "query_id": "2e8e2af9ada0c2b8",
+      "incident": "89ed044143d15e63",
+      "condition": "approval",
+      "wording": "operational",
+      "first_sufficient_rank": 5,
+      "rr_at_5": 0.2
+    },
+    {
+      "method": "bge",
+      "query_id": "2e8e2af9ada0c2b8",
+      "incident": "89ed044143d15e63",
+      "condition": "approval",
+      "wording": "operational",
+      "first_sufficient_rank": 5,
+      "rr_at_5": 0.2
+    },
+    {
+      "method": "hybrid",
+      "query_id": "2e8e2af9ada0c2b8",
+      "incident": "89ed044143d15e63",
+      "condition": "approval",
+      "wording": "operational",
+      "first_sufficient_rank": 5,
+      "rr_at_5": 0.2
+    },
+    {
+      "method": "bm25",
+      "query_id": "6fbacd95a83e3c9d",
+      "incident": "89ed044143d15e63",
+      "condition": "approval",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 5,
+      "rr_at_5": 0.2
+    },
+    {
+      "method": "bge",
+      "query_id": "6fbacd95a83e3c9d",
+      "incident": "89ed044143d15e63",
+      "condition": "approval",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 5,
+      "rr_at_5": 0.2
+    },
+    {
+      "method": "hybrid",
+      "query_id": "6fbacd95a83e3c9d",
+      "incident": "89ed044143d15e63",
+      "condition": "approval",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 5,
+      "rr_at_5": 0.2
+    },
+    {
+      "method": "bm25",
+      "query_id": "b02df6013e7d894e",
+      "incident": "0fdd94619b7cea6c",
+      "condition": "approval",
+      "wording": "operational",
+      "first_sufficient_rank": 2,
+      "rr_at_5": 0.5
+    },
+    {
+      "method": "bge",
+      "query_id": "b02df6013e7d894e",
+      "incident": "0fdd94619b7cea6c",
+      "condition": "approval",
+      "wording": "operational",
+      "first_sufficient_rank": 5,
+      "rr_at_5": 0.2
+    },
+    {
+      "method": "hybrid",
+      "query_id": "b02df6013e7d894e",
+      "incident": "0fdd94619b7cea6c",
+      "condition": "approval",
+      "wording": "operational",
+      "first_sufficient_rank": 4,
+      "rr_at_5": 0.25
+    },
+    {
+      "method": "bm25",
+      "query_id": "c012881e964c1a28",
+      "incident": "0fdd94619b7cea6c",
+      "condition": "approval",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 2,
+      "rr_at_5": 0.5
+    },
+    {
+      "method": "bge",
+      "query_id": "c012881e964c1a28",
+      "incident": "0fdd94619b7cea6c",
+      "condition": "approval",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 5,
+      "rr_at_5": 0.2
+    },
+    {
+      "method": "hybrid",
+      "query_id": "c012881e964c1a28",
+      "incident": "0fdd94619b7cea6c",
+      "condition": "approval",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 3,
+      "rr_at_5": 0.3333333333333333
+    },
+    {
+      "method": "bm25",
+      "query_id": "3b254a9ada4848dc",
+      "incident": "a5bd4e5c9d032b36",
+      "condition": "routing",
+      "wording": "operational",
+      "first_sufficient_rank": 1,
+      "rr_at_5": 1.0
+    },
+    {
+      "method": "bge",
+      "query_id": "3b254a9ada4848dc",
+      "incident": "a5bd4e5c9d032b36",
+      "condition": "routing",
+      "wording": "operational",
+      "first_sufficient_rank": null,
+      "rr_at_5": 0.0
+    },
+    {
+      "method": "hybrid",
+      "query_id": "3b254a9ada4848dc",
+      "incident": "a5bd4e5c9d032b36",
+      "condition": "routing",
+      "wording": "operational",
+      "first_sufficient_rank": 3,
+      "rr_at_5": 0.3333333333333333
+    },
+    {
+      "method": "bm25",
+      "query_id": "d5c5e95801c52e91",
+      "incident": "a5bd4e5c9d032b36",
+      "condition": "routing",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 1,
+      "rr_at_5": 1.0
+    },
+    {
+      "method": "bge",
+      "query_id": "d5c5e95801c52e91",
+      "incident": "a5bd4e5c9d032b36",
+      "condition": "routing",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 1,
+      "rr_at_5": 1.0
+    },
+    {
+      "method": "hybrid",
+      "query_id": "d5c5e95801c52e91",
+      "incident": "a5bd4e5c9d032b36",
+      "condition": "routing",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 1,
+      "rr_at_5": 1.0
+    },
+    {
+      "method": "bm25",
+      "query_id": "34ca361494b2850e",
+      "incident": "7f3a7c8c93f19074",
+      "condition": "routing",
+      "wording": "operational",
+      "first_sufficient_rank": 2,
+      "rr_at_5": 0.5
+    },
+    {
+      "method": "bge",
+      "query_id": "34ca361494b2850e",
+      "incident": "7f3a7c8c93f19074",
+      "condition": "routing",
+      "wording": "operational",
+      "first_sufficient_rank": 2,
+      "rr_at_5": 0.5
+    },
+    {
+      "method": "hybrid",
+      "query_id": "34ca361494b2850e",
+      "incident": "7f3a7c8c93f19074",
+      "condition": "routing",
+      "wording": "operational",
+      "first_sufficient_rank": 1,
+      "rr_at_5": 1.0
+    },
+    {
+      "method": "bm25",
+      "query_id": "dd1a53fc0e8ed32d",
+      "incident": "7f3a7c8c93f19074",
+      "condition": "routing",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 2,
+      "rr_at_5": 0.5
+    },
+    {
+      "method": "bge",
+      "query_id": "dd1a53fc0e8ed32d",
+      "incident": "7f3a7c8c93f19074",
+      "condition": "routing",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 1,
+      "rr_at_5": 1.0
+    },
+    {
+      "method": "hybrid",
+      "query_id": "dd1a53fc0e8ed32d",
+      "incident": "7f3a7c8c93f19074",
+      "condition": "routing",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 1,
+      "rr_at_5": 1.0
+    },
+    {
+      "method": "bm25",
+      "query_id": "c7a5a1cf7c2d8d19",
+      "incident": "def0eea06f0472af",
+      "condition": "inventory",
+      "wording": "operational",
+      "first_sufficient_rank": 3,
+      "rr_at_5": 0.3333333333333333
+    },
+    {
+      "method": "bge",
+      "query_id": "c7a5a1cf7c2d8d19",
+      "incident": "def0eea06f0472af",
+      "condition": "inventory",
+      "wording": "operational",
+      "first_sufficient_rank": 2,
+      "rr_at_5": 0.5
+    },
+    {
+      "method": "hybrid",
+      "query_id": "c7a5a1cf7c2d8d19",
+      "incident": "def0eea06f0472af",
+      "condition": "inventory",
+      "wording": "operational",
+      "first_sufficient_rank": 3,
+      "rr_at_5": 0.3333333333333333
+    },
+    {
+      "method": "bm25",
+      "query_id": "293a5198cefa949c",
+      "incident": "def0eea06f0472af",
+      "condition": "inventory",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 1,
+      "rr_at_5": 1.0
+    },
+    {
+      "method": "bge",
+      "query_id": "293a5198cefa949c",
+      "incident": "def0eea06f0472af",
+      "condition": "inventory",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 1,
+      "rr_at_5": 1.0
+    },
+    {
+      "method": "hybrid",
+      "query_id": "293a5198cefa949c",
+      "incident": "def0eea06f0472af",
+      "condition": "inventory",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 1,
+      "rr_at_5": 1.0
+    },
+    {
+      "method": "bm25",
+      "query_id": "510fc7e7084036a5",
+      "incident": "687985b79057e129",
+      "condition": "inventory",
+      "wording": "operational",
+      "first_sufficient_rank": 2,
+      "rr_at_5": 0.5
+    },
+    {
+      "method": "bge",
+      "query_id": "510fc7e7084036a5",
+      "incident": "687985b79057e129",
+      "condition": "inventory",
+      "wording": "operational",
+      "first_sufficient_rank": null,
+      "rr_at_5": 0.0
+    },
+    {
+      "method": "hybrid",
+      "query_id": "510fc7e7084036a5",
+      "incident": "687985b79057e129",
+      "condition": "inventory",
+      "wording": "operational",
+      "first_sufficient_rank": 5,
+      "rr_at_5": 0.2
+    },
+    {
+      "method": "bm25",
+      "query_id": "5d731edd6cec5b49",
+      "incident": "687985b79057e129",
+      "condition": "inventory",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 1,
+      "rr_at_5": 1.0
+    },
+    {
+      "method": "bge",
+      "query_id": "5d731edd6cec5b49",
+      "incident": "687985b79057e129",
+      "condition": "inventory",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 1,
+      "rr_at_5": 1.0
+    },
+    {
+      "method": "hybrid",
+      "query_id": "5d731edd6cec5b49",
+      "incident": "687985b79057e129",
+      "condition": "inventory",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 1,
+      "rr_at_5": 1.0
+    },
+    {
+      "method": "bm25",
+      "query_id": "8fce3080f4f6ad87",
+      "incident": "dcb9e26bc61bbf65",
+      "condition": "approval",
+      "wording": "operational",
+      "first_sufficient_rank": null,
+      "rr_at_5": 0.0
+    },
+    {
+      "method": "bge",
+      "query_id": "8fce3080f4f6ad87",
+      "incident": "dcb9e26bc61bbf65",
+      "condition": "approval",
+      "wording": "operational",
+      "first_sufficient_rank": 2,
+      "rr_at_5": 0.5
+    },
+    {
+      "method": "hybrid",
+      "query_id": "8fce3080f4f6ad87",
+      "incident": "dcb9e26bc61bbf65",
+      "condition": "approval",
+      "wording": "operational",
+      "first_sufficient_rank": 4,
+      "rr_at_5": 0.25
+    },
+    {
+      "method": "bm25",
+      "query_id": "98c747098e3acb87",
+      "incident": "dcb9e26bc61bbf65",
+      "condition": "approval",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 1,
+      "rr_at_5": 1.0
+    },
+    {
+      "method": "bge",
+      "query_id": "98c747098e3acb87",
+      "incident": "dcb9e26bc61bbf65",
+      "condition": "approval",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 4,
+      "rr_at_5": 0.25
+    },
+    {
+      "method": "hybrid",
+      "query_id": "98c747098e3acb87",
+      "incident": "dcb9e26bc61bbf65",
+      "condition": "approval",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 2,
+      "rr_at_5": 0.5
+    },
+    {
+      "method": "bm25",
+      "query_id": "efaf90594945a3d8",
+      "incident": "60f5420a9ece13d4",
+      "condition": "approval",
+      "wording": "operational",
+      "first_sufficient_rank": 2,
+      "rr_at_5": 0.5
+    },
+    {
+      "method": "bge",
+      "query_id": "efaf90594945a3d8",
+      "incident": "60f5420a9ece13d4",
+      "condition": "approval",
+      "wording": "operational",
+      "first_sufficient_rank": 2,
+      "rr_at_5": 0.5
+    },
+    {
+      "method": "hybrid",
+      "query_id": "efaf90594945a3d8",
+      "incident": "60f5420a9ece13d4",
+      "condition": "approval",
+      "wording": "operational",
+      "first_sufficient_rank": 1,
+      "rr_at_5": 1.0
+    },
+    {
+      "method": "bm25",
+      "query_id": "675a3b887dbb892e",
+      "incident": "60f5420a9ece13d4",
+      "condition": "approval",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 4,
+      "rr_at_5": 0.25
+    },
+    {
+      "method": "bge",
+      "query_id": "675a3b887dbb892e",
+      "incident": "60f5420a9ece13d4",
+      "condition": "approval",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 3,
+      "rr_at_5": 0.3333333333333333
+    },
+    {
+      "method": "hybrid",
+      "query_id": "675a3b887dbb892e",
+      "incident": "60f5420a9ece13d4",
+      "condition": "approval",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 4,
+      "rr_at_5": 0.25
+    },
+    {
+      "method": "bm25",
+      "query_id": "1d0c6523d6061e63",
+      "incident": "86b25865ccd02740",
+      "condition": "routing",
+      "wording": "operational",
+      "first_sufficient_rank": 1,
+      "rr_at_5": 1.0
+    },
+    {
+      "method": "bge",
+      "query_id": "1d0c6523d6061e63",
+      "incident": "86b25865ccd02740",
+      "condition": "routing",
+      "wording": "operational",
+      "first_sufficient_rank": 1,
+      "rr_at_5": 1.0
+    },
+    {
+      "method": "hybrid",
+      "query_id": "1d0c6523d6061e63",
+      "incident": "86b25865ccd02740",
+      "condition": "routing",
+      "wording": "operational",
+      "first_sufficient_rank": 1,
+      "rr_at_5": 1.0
+    },
+    {
+      "method": "bm25",
+      "query_id": "fed63be85592d4e8",
+      "incident": "86b25865ccd02740",
+      "condition": "routing",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 2,
+      "rr_at_5": 0.5
+    },
+    {
+      "method": "bge",
+      "query_id": "fed63be85592d4e8",
+      "incident": "86b25865ccd02740",
+      "condition": "routing",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 2,
+      "rr_at_5": 0.5
+    },
+    {
+      "method": "hybrid",
+      "query_id": "fed63be85592d4e8",
+      "incident": "86b25865ccd02740",
+      "condition": "routing",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 2,
+      "rr_at_5": 0.5
+    },
+    {
+      "method": "bm25",
+      "query_id": "260ce252afecd586",
+      "incident": "d586e6232c128a69",
+      "condition": "routing",
+      "wording": "operational",
+      "first_sufficient_rank": 2,
+      "rr_at_5": 0.5
+    },
+    {
+      "method": "bge",
+      "query_id": "260ce252afecd586",
+      "incident": "d586e6232c128a69",
+      "condition": "routing",
+      "wording": "operational",
+      "first_sufficient_rank": 1,
+      "rr_at_5": 1.0
+    },
+    {
+      "method": "hybrid",
+      "query_id": "260ce252afecd586",
+      "incident": "d586e6232c128a69",
+      "condition": "routing",
+      "wording": "operational",
+      "first_sufficient_rank": 1,
+      "rr_at_5": 1.0
+    },
+    {
+      "method": "bm25",
+      "query_id": "0953c93957fea69f",
+      "incident": "d586e6232c128a69",
+      "condition": "routing",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 1,
+      "rr_at_5": 1.0
+    },
+    {
+      "method": "bge",
+      "query_id": "0953c93957fea69f",
+      "incident": "d586e6232c128a69",
+      "condition": "routing",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 1,
+      "rr_at_5": 1.0
+    },
+    {
+      "method": "hybrid",
+      "query_id": "0953c93957fea69f",
+      "incident": "d586e6232c128a69",
+      "condition": "routing",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 1,
+      "rr_at_5": 1.0
+    },
+    {
+      "method": "bm25",
+      "query_id": "21ae527fd94256b0",
+      "incident": "e6b0948283bc0663",
+      "condition": "inventory",
+      "wording": "operational",
+      "first_sufficient_rank": 2,
+      "rr_at_5": 0.5
+    },
+    {
+      "method": "bge",
+      "query_id": "21ae527fd94256b0",
+      "incident": "e6b0948283bc0663",
+      "condition": "inventory",
+      "wording": "operational",
+      "first_sufficient_rank": 1,
+      "rr_at_5": 1.0
+    },
+    {
+      "method": "hybrid",
+      "query_id": "21ae527fd94256b0",
+      "incident": "e6b0948283bc0663",
+      "condition": "inventory",
+      "wording": "operational",
+      "first_sufficient_rank": 1,
+      "rr_at_5": 1.0
+    },
+    {
+      "method": "bm25",
+      "query_id": "255e3b80a6d9729e",
+      "incident": "e6b0948283bc0663",
+      "condition": "inventory",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 2,
+      "rr_at_5": 0.5
+    },
+    {
+      "method": "bge",
+      "query_id": "255e3b80a6d9729e",
+      "incident": "e6b0948283bc0663",
+      "condition": "inventory",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 2,
+      "rr_at_5": 0.5
+    },
+    {
+      "method": "hybrid",
+      "query_id": "255e3b80a6d9729e",
+      "incident": "e6b0948283bc0663",
+      "condition": "inventory",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 1,
+      "rr_at_5": 1.0
+    },
+    {
+      "method": "bm25",
+      "query_id": "87cdeccb770dc179",
+      "incident": "bee9b92f20a60804",
+      "condition": "inventory",
+      "wording": "operational",
+      "first_sufficient_rank": 4,
+      "rr_at_5": 0.25
+    },
+    {
+      "method": "bge",
+      "query_id": "87cdeccb770dc179",
+      "incident": "bee9b92f20a60804",
+      "condition": "inventory",
+      "wording": "operational",
+      "first_sufficient_rank": 1,
+      "rr_at_5": 1.0
+    },
+    {
+      "method": "hybrid",
+      "query_id": "87cdeccb770dc179",
+      "incident": "bee9b92f20a60804",
+      "condition": "inventory",
+      "wording": "operational",
+      "first_sufficient_rank": 2,
+      "rr_at_5": 0.5
+    },
+    {
+      "method": "bm25",
+      "query_id": "02795f91851f5bb0",
+      "incident": "bee9b92f20a60804",
+      "condition": "inventory",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 3,
+      "rr_at_5": 0.3333333333333333
+    },
+    {
+      "method": "bge",
+      "query_id": "02795f91851f5bb0",
+      "incident": "bee9b92f20a60804",
+      "condition": "inventory",
+      "wording": "paraphrase",
+      "first_sufficient_rank": null,
+      "rr_at_5": 0.0
+    },
+    {
+      "method": "hybrid",
+      "query_id": "02795f91851f5bb0",
+      "incident": "bee9b92f20a60804",
+      "condition": "inventory",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 4,
+      "rr_at_5": 0.25
+    },
+    {
+      "method": "bm25",
+      "query_id": "c3eaeabf1d314256",
+      "incident": "21b22d60aeb5f3a4",
+      "condition": "approval",
+      "wording": "operational",
+      "first_sufficient_rank": 4,
+      "rr_at_5": 0.25
+    },
+    {
+      "method": "bge",
+      "query_id": "c3eaeabf1d314256",
+      "incident": "21b22d60aeb5f3a4",
+      "condition": "approval",
+      "wording": "operational",
+      "first_sufficient_rank": 3,
+      "rr_at_5": 0.3333333333333333
+    },
+    {
+      "method": "hybrid",
+      "query_id": "c3eaeabf1d314256",
+      "incident": "21b22d60aeb5f3a4",
+      "condition": "approval",
+      "wording": "operational",
+      "first_sufficient_rank": 4,
+      "rr_at_5": 0.25
+    },
+    {
+      "method": "bm25",
+      "query_id": "fcbd8c68e0ec2511",
+      "incident": "21b22d60aeb5f3a4",
+      "condition": "approval",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 2,
+      "rr_at_5": 0.5
+    },
+    {
+      "method": "bge",
+      "query_id": "fcbd8c68e0ec2511",
+      "incident": "21b22d60aeb5f3a4",
+      "condition": "approval",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 1,
+      "rr_at_5": 1.0
+    },
+    {
+      "method": "hybrid",
+      "query_id": "fcbd8c68e0ec2511",
+      "incident": "21b22d60aeb5f3a4",
+      "condition": "approval",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 1,
+      "rr_at_5": 1.0
+    },
+    {
+      "method": "bm25",
+      "query_id": "90a91635a3a7c618",
+      "incident": "c3f7998bf8ac6c34",
+      "condition": "approval",
+      "wording": "operational",
+      "first_sufficient_rank": 5,
+      "rr_at_5": 0.2
+    },
+    {
+      "method": "bge",
+      "query_id": "90a91635a3a7c618",
+      "incident": "c3f7998bf8ac6c34",
+      "condition": "approval",
+      "wording": "operational",
+      "first_sufficient_rank": 3,
+      "rr_at_5": 0.3333333333333333
+    },
+    {
+      "method": "hybrid",
+      "query_id": "90a91635a3a7c618",
+      "incident": "c3f7998bf8ac6c34",
+      "condition": "approval",
+      "wording": "operational",
+      "first_sufficient_rank": 4,
+      "rr_at_5": 0.25
+    },
+    {
+      "method": "bm25",
+      "query_id": "ea2660e078135219",
+      "incident": "c3f7998bf8ac6c34",
+      "condition": "approval",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 2,
+      "rr_at_5": 0.5
+    },
+    {
+      "method": "bge",
+      "query_id": "ea2660e078135219",
+      "incident": "c3f7998bf8ac6c34",
+      "condition": "approval",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 1,
+      "rr_at_5": 1.0
+    },
+    {
+      "method": "hybrid",
+      "query_id": "ea2660e078135219",
+      "incident": "c3f7998bf8ac6c34",
+      "condition": "approval",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 1,
+      "rr_at_5": 1.0
+    },
+    {
+      "method": "bm25",
+      "query_id": "38301b1122cd7a15",
+      "incident": "958b74996f0045ea",
+      "condition": "routing",
+      "wording": "operational",
+      "first_sufficient_rank": 3,
+      "rr_at_5": 0.3333333333333333
+    },
+    {
+      "method": "bge",
+      "query_id": "38301b1122cd7a15",
+      "incident": "958b74996f0045ea",
+      "condition": "routing",
+      "wording": "operational",
+      "first_sufficient_rank": 1,
+      "rr_at_5": 1.0
+    },
+    {
+      "method": "hybrid",
+      "query_id": "38301b1122cd7a15",
+      "incident": "958b74996f0045ea",
+      "condition": "routing",
+      "wording": "operational",
+      "first_sufficient_rank": 1,
+      "rr_at_5": 1.0
+    },
+    {
+      "method": "bm25",
+      "query_id": "9d2bdeb976ab16db",
+      "incident": "958b74996f0045ea",
+      "condition": "routing",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 3,
+      "rr_at_5": 0.3333333333333333
+    },
+    {
+      "method": "bge",
+      "query_id": "9d2bdeb976ab16db",
+      "incident": "958b74996f0045ea",
+      "condition": "routing",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 1,
+      "rr_at_5": 1.0
+    },
+    {
+      "method": "hybrid",
+      "query_id": "9d2bdeb976ab16db",
+      "incident": "958b74996f0045ea",
+      "condition": "routing",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 1,
+      "rr_at_5": 1.0
+    },
+    {
+      "method": "bm25",
+      "query_id": "258a560bd4221681",
+      "incident": "00b42e0a8c6a3ed4",
+      "condition": "routing",
+      "wording": "operational",
+      "first_sufficient_rank": 2,
+      "rr_at_5": 0.5
+    },
+    {
+      "method": "bge",
+      "query_id": "258a560bd4221681",
+      "incident": "00b42e0a8c6a3ed4",
+      "condition": "routing",
+      "wording": "operational",
+      "first_sufficient_rank": 2,
+      "rr_at_5": 0.5
+    },
+    {
+      "method": "hybrid",
+      "query_id": "258a560bd4221681",
+      "incident": "00b42e0a8c6a3ed4",
+      "condition": "routing",
+      "wording": "operational",
+      "first_sufficient_rank": 2,
+      "rr_at_5": 0.5
+    },
+    {
+      "method": "bm25",
+      "query_id": "30f0c92ea9c16dae",
+      "incident": "00b42e0a8c6a3ed4",
+      "condition": "routing",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 1,
+      "rr_at_5": 1.0
+    },
+    {
+      "method": "bge",
+      "query_id": "30f0c92ea9c16dae",
+      "incident": "00b42e0a8c6a3ed4",
+      "condition": "routing",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 1,
+      "rr_at_5": 1.0
+    },
+    {
+      "method": "hybrid",
+      "query_id": "30f0c92ea9c16dae",
+      "incident": "00b42e0a8c6a3ed4",
+      "condition": "routing",
+      "wording": "paraphrase",
+      "first_sufficient_rank": 1,
+      "rr_at_5": 1.0
+    }
+  ]
+}

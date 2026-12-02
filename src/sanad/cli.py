@@ -3,14 +3,20 @@
 from __future__ import annotations
 
 import json
+from importlib.metadata import version
 from pathlib import Path
+from typing import Literal
 
 import typer
 from rich.console import Console
 from rich.table import Table
 
+from sanad.benchmark import MANIFEST, GoldBundle, Split, build_benchmark
 from sanad.config import load_faults, load_island
+from sanad.evaluation.retrieval import score_run
 from sanad.island.exercise import run_exercise
+from sanad.public import PublicBundle
+from sanad.retrieval import BGE, METHODS, Run, rank_bundle
 from sanad.schema import ExerciseRecord
 
 app = typer.Typer(no_args_is_help=True, add_completion=False)
@@ -50,6 +56,54 @@ def _outcomes_table(record: ExerciseRecord) -> None:
     for k, v in record.truth.outcomes.items():
         table.add_row(k, f"{v:g}")
     console.print(table)
+
+
+@app.command("build-benchmark")
+def benchmark(out: Path = Path("runs/benchmark"), manifest: Path = MANIFEST) -> None:
+    """Build disjoint public and gold files for development and test."""
+    counts = build_benchmark(out, manifest)
+    console.print(f"Wrote {counts} cases to {out}")
+
+
+@app.command()
+def rank(
+    public: Path,
+    out: Path,
+    methods: Literal["all", "bm25"] = "all",
+    model_dir: Path | None = None,
+) -> None:
+    """Rank passages using the public JSON alone."""
+    bundle = PublicBundle.model_validate_json(public.read_text(encoding="utf-8"))
+    model = BGE(model_dir) if methods == "all" else None
+    run = rank_bundle(bundle, METHODS, model.encode) if model else rank_bundle(bundle, ("bm25",))
+    run.settings["dependencies"] = {"numpy": version("numpy")}
+    if model is not None:
+        run.settings["dependencies"].update(
+            {name: version(name) for name in ("torch", "transformers", "tokenizers")}
+        )
+    out.write_text(run.model_dump_json(indent=2) + "\n", encoding="utf-8")
+    console.print(f"Wrote {len(run.rankings)} rankings to {out}")
+
+
+@app.command()
+def score(rankings: Path, gold: Path, out: Path) -> None:
+    """Score a saved ranking file against separate gold labels."""
+    run = Run.model_validate_json(rankings.read_text(encoding="utf-8"))
+    labels = GoldBundle.model_validate_json(gold.read_text(encoding="utf-8"))
+    results = score_run(run, labels)
+    out.write_text(json.dumps(results, indent=2) + "\n", encoding="utf-8")
+    console.print(results["summary"])
+
+
+@app.command()
+def experiment(
+    split: Split = "dev", out: Path = Path("runs/benchmark"), model_dir: Path | None = None
+) -> None:
+    """Regenerate, rank and score one split with all three methods."""
+    benchmark(out, MANIFEST)
+    folder = out / split
+    rank(folder / "public.json", folder / "rankings.json", "all", model_dir)
+    score(folder / "rankings.json", folder / "gold.json", folder / "metrics.json")
 
 
 if __name__ == "__main__":

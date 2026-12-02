@@ -1,77 +1,35 @@
-# Sanad
+# Sanad: Finding Evidence in Flood Exercise Logs
 
-**An institutional-learning system for crisis management, verified on a simulated island.**
 MAAI7601 Applied Natural Language Processing, MBZUAI. Author: Mohamed Saqer Mohamed Saif Alzaabi.
 
-Crisis agencies write after-action reports, yet the same weaknesses recur. Sanad turns an exercise
-record (calls, requests, dispatches, logs) into evidence-linked findings, root causes, corrective
-actions and plan updates, then **verifies them by re-running the exercise**. Because real records
-are confidential, the exercises run on a simulated island whose ground truth, including deliberately
-**hidden faults** drawn from real flood inquiries, is known to the simulator and not to the analyst.
+Sanad helps an after-action reviewer locate passages about a particular request or decision in an English flood exercise record. Given the reviewer's question and the incident's visible logs, it returns up to five citations. The experiment asks whether combining lexical and semantic rankings surfaces sufficient evidence earlier on held-out paraphrased questions.
 
-```
-island exercise (world engine + residents + institutions + hidden faults)
-        │ events.jsonl (analyst view)          truth.json (hidden)
-        ▼                                             │
-learning loop: reconstruct → assess → causes → actions → plan updates
-        │                                             ▼
-        └──────── re-run with updated plans ──► evaluation vs. ground truth
-```
+The island simulator supplies background events. The benchmark adds authored dispatch, handover and field entries that make the mechanism observable. Evidence is judged by the visible text. Private simulator state and relevance labels stay out of the rankers. See the [evidence pilot](docs/evidence-pilot.md) and [benchmark data card](data/benchmark/README.md).
 
-## Status
+## Reproduce the experiment
 
-| Part | State |
-| --- | --- |
-| World engine (3 towns, flooding, road cut-off, resources) | working, deterministic per seed |
-| Synthesized census, rule-based resident behaviour | working |
-| Fault injection (inventory error, approval delay, wrong authority) | working, faults tagged in ground truth |
-| Exercise runner + CLI | working |
-| LLM resident agents (multilingual call transcripts) | planned |
-| Learning loop (`src/sanad/learning/`) | timeline baseline only; other stages stubbed |
-| Evaluation metrics | set P/R/F1 and outcome deltas |
-| D2 real-inquiry benchmark | planned |
-
-## Quick start
-
-Requires [uv](https://docs.astral.sh/uv/) and [just](https://just.systems/).
+From the repository root, use Python 3.12 and [uv](https://docs.astral.sh/uv/). The BGE model downloads on first use. Its [revision](https://huggingface.co/BAAI/bge-small-en-v1.5/tree/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a) is pinned in the code.
 
 ```bash
-just install                      # uv sync with dev tools
-just simulate                     # baseline exercise, seed 0
-just simulate-faults              # same seed with all three faults injected
-just test                         # pytest
-just lint                         # ruff
+uv run --locked --extra nlp sanad experiment --split dev
+uv run --locked --extra nlp sanad experiment --split test
 ```
 
-Runs are written to `runs/<exercise_id>/`: `events.jsonl` is what the learning loop may read;
-`truth.json` (faults, fault-to-event links, outcomes) is for evaluation only.
+Each command builds the benchmark, runs BM25, frozen BGE and equal-weight reciprocal rank fusion, and writes `public.json`, `gold.json`, `rankings.json` and `metrics.json` under `runs/benchmark/<split>/`. The output records the candidate-data digest, settings, dependencies and per-query ranks. To use a local copy of the pinned weights, pass `--model-dir <path>`. The `build-benchmark`, `rank` and `score` commands can also be run individually. The `rank` command takes a public JSON bundle and an output destination. It accepts `--methods bm25` for lexical retrieval without the NLP extra.
 
-## Layout
+The primary metric is MRR@5 for answerable paraphrased questions. Hit@5 and operationally worded questions are secondary. The test includes cases with the supporting passage removed for qualitative inspection of forced ranking. See the data card for the cohort and limits.
 
+## Code and checks
+
+- `src/sanad/benchmark.py` builds the public and gold files from the simulator and authored manifest.
+- `src/sanad/public.py` defines and validates the rankers' input.
+- `src/sanad/retrieval.py` implements BM25, BGE embeddings and rank fusion.
+- `src/sanad/evaluation/retrieval.py` joins saved rankings to labels and scores them.
+
+```bash
+uv run --locked pytest -q
+uv run --locked ruff check src tests
+uv run --locked ruff format --check src tests
 ```
-configs/island.yaml     towns, zones, rainfall, census, resources, SOP thresholds (design assumptions)
-configs/faults.yaml     hidden-fault catalogue with the inquiry each fault is drawn from
-src/sanad/schema.py     shared record schema (events, ground truth, findings, causes, actions)
-src/sanad/island/       world engine, population, faults, exercise runner
-src/sanad/learning/     the learning loop (O1–O5)
-src/sanad/evaluation/   metrics against ground truth
-tests/                  determinism, fault tagging, ground-truth isolation, metrics
-```
 
-## Data
-
-- **D1, the island:** generated by this code; selected runs used in the report will be published
-  under `data/island/` with their seeds.
-- **D2, real inquiries:** the Pitt Review of the 2007 UK floods (2008) and the Queensland Floods
-  Commission of Inquiry (2012), with government progress and implementation reports. Not
-  redistributed here; download links will be listed in `data/README.md`.
-
-## Secrets
-
-LLM access goes through an OpenAI-compatible endpoint configured in `.env` (see `.env.example`).
-`.env` is git-ignored; never commit keys.
-
-## Branches
-
-`main` holds what is submitted; `dev` is the integration branch. Work happens on feature branches
-merged into `dev`; only the author merges `dev` into `main`.
+`sanad simulate` still generates debugging records and simulator truth. Use `sanad build-benchmark` for ranking inputs. The original proposal's multilingual agents, broader learning loop and repeated-exercise verification are future work.
