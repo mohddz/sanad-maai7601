@@ -1,0 +1,61 @@
+{
+  "dataset": "sanad-evidence-v1",
+  "split": "dev",
+  "public_digest": "d3ddbe25c7edb280ad32890e4d893500ca6e9c502ea9ed9acc2655a27c0e0f41",
+  "summary": [
+    {
+      "method": "bge",
+      "wording": "operational",
+      "n": 12,
+      "mrr_at_5": 0.07777777777777778,
+      "hit_at_5": 0.3333333333333333
+    },
+    {
+      "method": "bge",
+      "wording": "paraphrase",
+      "n": 12,
+      "mrr_at_5": 0.3472222222222222,
+      "hit_at_5": 0.5
+    },
+    {
+      "method": "bm25",
+      "wording": "operational",
+      "n": 12,
+      "mrr_at_5": 0.5652777777777778,
+      "hit_at_5": 0.9166666666666666
+    },
+    {
+      "method": "bm25",
+      "wording": "paraphrase",
+      "n": 12,
+      "mrr_at_5": 0.7083333333333334,
+      "hit_at_5": 0.9166666666666666
+    },
+    {
+      "method": "hybrid",
+      "wording": "operational",
+      "n": 12,
+      "mrr_at_5": 0.17916666666666667,
+      "hit_at_5": 0.5
+    },
+    {
+      "method": "hybrid",
+      "wording": "paraphrase",
+      "n": 12,
+      "mrr_at_5": 0.4888888888888889,
+      "hit_at_5": 0.8333333333333334
+    }
+  ],
+  "paired_hybrid_vs_bm25": {
+    "unit": "base incident, paraphrase",
+    "n": 12,
+    "mean_mrr_delta": -0.21944444444444444,
+    "bootstrap_95_percentile_interval": [
+      -0.40972222222222227,
+      -0.03888888888888888
+    ],
+    "wins": 2,
+    "losses": 6,
+    "ties": 4
+  }
+}

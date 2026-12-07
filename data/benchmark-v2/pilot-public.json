@@ -1,0 +1,258 @@
+{
+  "cases": [
+    {
+      "case_id": "c101",
+      "passages": [
+        {
+          "passage_id": "2e2df16f7851fb79",
+          "text": "A public notice advised residents to leave the riverside parking area clear, since delivery vehicles needed turning space near the temporary collection point."
+        },
+        {
+          "passage_id": "df4d21693cc62771",
+          "text": "The supervisor signed the release form for K206 at the depot; that crew received its keys and departed before the morning shift changed."
+        },
+        {
+          "passage_id": "071f563a22354f98",
+          "text": "The K204 crew had loaded their equipment at the central shed, and a messenger carried a route sketch to the driver after breakfast."
+        },
+        {
+          "passage_id": "7a7f291b2571c12b",
+          "text": "The desk later recorded K204 as departed, with the receiving operator acknowledging the vehicle identifier and asking for an estimated return time."
+        },
+        {
+          "passage_id": "bc987e48d5f9727e",
+          "text": "A radio check for K204 completed without interference, and the operator asked the receiving crew to confirm the assembly point before the next scheduled call."
+        },
+        {
+          "passage_id": "52442057e5784f54",
+          "text": "Request K204 remained parked because the release form lacked the duty superintendent’s signature; dispatch could not issue the keys."
+        },
+        {
+          "passage_id": "0efc3e24c84401f0",
+          "text": "The early desk count listed three launches, while the harbour crew reported two on duty and another undergoing scheduled inspection at the slipway."
+        },
+        {
+          "passage_id": "7a855050ab6c3c27",
+          "text": "Request K205 was waiting for the finance clerk to confirm an external hire charge before any vehicle could leave the depot."
+        }
+      ]
+    },
+    {
+      "case_id": "c102",
+      "passages": [
+        {
+          "passage_id": "025567d2167c2bc3",
+          "text": "The duty officer checked the afternoon roster and found that the relief driver had acknowledged the shift handover before arriving at the vehicle bay."
+        },
+        {
+          "passage_id": "35451354b04a4c9f",
+          "text": "A clerk found a loose authorization sheet beside the printer, but neither a request number nor a vehicle reference was written on the page."
+        },
+        {
+          "passage_id": "e2a39dd006470519",
+          "text": "The K318 departure entry was entered after the scheduled time, with no reason supplied in the remarks column of the transport sheet."
+        },
+        {
+          "passage_id": "aa0e393c0629b537",
+          "text": "At handover the dispatcher noted several late departures, including K318, and asked the next shift to obtain explanations from the relevant teams."
+        },
+        {
+          "passage_id": "5adc83376276b898",
+          "text": "The K318 crew reported a completed equipment check, and the radio operator repeated the destination to make sure both teams had the same location."
+        },
+        {
+          "passage_id": "660ffbe4ae0a39a1",
+          "text": "The passenger list for K318 was copied into the reception book, where the final column contained only the initials of the person receiving it."
+        },
+        {
+          "passage_id": "2dd8ba366b7284a2",
+          "text": "Request K319 required a second signature after its destination changed; the approving officer returned the document to the desk before departure."
+        },
+        {
+          "passage_id": "14a1c0c474cb8741",
+          "text": "The garage reported normal fuel availability for the shift and asked crews to return unused containers to the marked cabinet after their assignments."
+        }
+      ]
+    },
+    {
+      "case_id": "c103",
+      "passages": [
+        {
+          "passage_id": "77e6f8a7eb13b870",
+          "text": "M552 returned because its form reached the public enquiry office, which could answer callers but could not assign pumping equipment."
+        },
+        {
+          "passage_id": "5707bcea9b6d6345",
+          "text": "Request M553 was returned from the garage because the nominated driver lacked the required licence for the trailer attached to that particular vehicle."
+        },
+        {
+          "passage_id": "c24be00d13a5349a",
+          "text": "The enquiry clerk told Operations that M552 needed a dispatch allocation; their desk had received it by mistake and was returning the original form."
+        },
+        {
+          "passage_id": "bef6e8d0c4314591",
+          "text": "The evening clerk acknowledged receiving M552 at Operations and asked the equipment supervisor to add an assignment reference when a unit became available."
+        },
+        {
+          "passage_id": "f92111c35f95aa4b",
+          "text": "The central desk wrote M552 into the afternoon register and left the equipment column empty while a runner fetched another set of blank forms."
+        },
+        {
+          "passage_id": "de3478f7140be0a6",
+          "text": "The equipment supervisor counted two pumps beside the loading gate and sent the count to the central desk before the incoming shift took over."
+        },
+        {
+          "passage_id": "b6095decb6bc94c4",
+          "text": "The M552 folder contained a printed street plan, a contact number and a delivery location, all copied from the initial telephone message."
+        },
+        {
+          "passage_id": "f3d2cf649dcf1dc0",
+          "text": "A caller asked whether the local office could supply bottled water, and the receptionist provided the number for the community collection point instead."
+        }
+      ]
+    },
+    {
+      "case_id": "c104",
+      "passages": [
+        {
+          "passage_id": "1953d65254454d58",
+          "text": "Request M608 had reached the wrong team and was redirected to the vehicle coordinator, who was responsible for allocating transport rather than handling enquiries."
+        },
+        {
+          "passage_id": "9e55f256f5e4e6e1",
+          "text": "A routing guide beside the telephone listed the facilities office for building repairs and the central desk for equipment requests during the afternoon shift."
+        },
+        {
+          "passage_id": "b592b39092147902",
+          "text": "A supervisor requested clearer office labels after visitors repeatedly asked the reception staff where equipment enquiries should be taken during the evening shift."
+        },
+        {
+          "passage_id": "fd575261b87e6237",
+          "text": "A receptionist said an unnamed form had been delivered twice, but could not identify the sender or connect either copy to an entry in the register."
+        },
+        {
+          "passage_id": "5158f1d8c0968320",
+          "text": "The M607 caller phoned again near closing time, and the operator promised to ask the originating desk for a status update the following morning."
+        },
+        {
+          "passage_id": "50247469e404801c",
+          "text": "The M607 folder carried a delivery address and the caller’s preferred contact hours, with a handwritten note asking the next clerk to confirm receipt."
+        },
+        {
+          "passage_id": "f527bd76ed0ee1bf",
+          "text": "The originating desk received the M607 folder back at noon, and the receiving clerk recorded the return without adding a reason."
+        },
+        {
+          "passage_id": "fbccde1e871b8db8",
+          "text": "The messenger completed the scheduled circuit between offices and left several sealed folders in the central tray before taking the outgoing mail upstairs."
+        }
+      ]
+    },
+    {
+      "case_id": "c105",
+      "passages": [
+        {
+          "passage_id": "d526c83d38510fac",
+          "text": "P731 had no pump to collect: the ledger counted one machine twice, so its promised spare did not exist."
+        },
+        {
+          "passage_id": "da19981287dc242a",
+          "text": "The stock controller corrected a duplicated inventory line after checking serial numbers; the extra unit promised to P731 was only a duplicate entry."
+        },
+        {
+          "passage_id": "766bad7361ecc818",
+          "text": "A newly delivered hose reel was entered separately from the pumps, with its packaging left beside the receiving desk for disposal after the stock check."
+        },
+        {
+          "passage_id": "d59853838572f51c",
+          "text": "The afternoon ledger listed several items awaiting return, and the equipment clerk asked each crew to confirm its expected arrival before the next shift."
+        },
+        {
+          "passage_id": "316deb5411b1ce96",
+          "text": "The central desk telephoned the P731 caller after the yard check, recorded that collection had not occurred and requested a later update from the equipment office."
+        },
+        {
+          "passage_id": "8fcf1e088ea1ee6d",
+          "text": "The loading crew checked the P731 collection slip against the yard markings and waited beside the gate while the desk reviewed its morning paperwork."
+        },
+        {
+          "passage_id": "18a8f3931af0ff88",
+          "text": "The P731 driver brought the required trailer and tied down the empty loading straps while a colleague checked the address written on the collection form."
+        },
+        {
+          "passage_id": "6552cc2acf54c426",
+          "text": "Request P732 was held because the coupling on its allocated pump failed inspection, and the workshop asked for another test before releasing that machine."
+        }
+      ]
+    },
+    {
+      "case_id": "c106",
+      "passages": [
+        {
+          "passage_id": "ecffa00548988d16",
+          "text": "The P844 collection form named the depot gate and a contact person, with the equipment reference copied from the stock sheet used during the previous shift."
+        },
+        {
+          "passage_id": "851bed954e7bf781",
+          "text": "A supervisor asked for clearer labels on the serviceable and repair shelves, since incoming staff were unfamiliar with the temporary storage arrangement beside the workshop."
+        },
+        {
+          "passage_id": "cfacbfbf495c119b",
+          "text": "The P844 crew waited near the marked loading lane while the gate attendant checked the collection reference and directed a delivery van around the parked vehicles."
+        },
+        {
+          "passage_id": "d9c21521c398cbd6",
+          "text": "The repair driver had left a signed receipt in the service tray before the morning count, and the clerk attached it to the workshop transport folder."
+        },
+        {
+          "passage_id": "28ee9ef5d017a361",
+          "text": "P844’s listed spare was unavailable because the count included a unit already sent for repair, leaving no serviceable spare at the depot."
+        },
+        {
+          "passage_id": "c82e8e260531c7ef",
+          "text": "The outgoing shift left P844 on the unfulfilled list, with a note asking the next operator to telephone the caller once another unit could be identified."
+        },
+        {
+          "passage_id": "89ecaa69c485440a",
+          "text": "Request P845 could not collect its trailer because another team had not returned it; the desk asked that team to provide a revised arrival time."
+        },
+        {
+          "passage_id": "cd20fcca16e01943",
+          "text": "The depot received a shipment of protective gloves, and the receiving clerk counted each carton before asking the storekeeper where the boxes should be placed."
+        }
+      ]
+    }
+  ],
+  "queries": [
+    {
+      "query_id": "q101",
+      "case_id": "c101",
+      "text": "What explains the postponed release for request K204?"
+    },
+    {
+      "query_id": "q102",
+      "case_id": "c102",
+      "text": "Why did request K318 leave later than planned?"
+    },
+    {
+      "query_id": "q103",
+      "case_id": "c103",
+      "text": "What caused request M552 to be sent back before equipment was assigned?"
+    },
+    {
+      "query_id": "q104",
+      "case_id": "c104",
+      "text": "Why was request M607 returned to the originating desk?"
+    },
+    {
+      "query_id": "q105",
+      "case_id": "c105",
+      "text": "What prevented the promised equipment for request P731 from being released?"
+    },
+    {
+      "query_id": "q106",
+      "case_id": "c106",
+      "text": "Why could the depot not supply the unit listed for request P844?"
+    }
+  ]
+}

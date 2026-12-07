@@ -1,0 +1,68 @@
+{
+  "analysis": "post_hoc_query_blind_shortcut_diagnostics",
+  "status": "Post hoc; descriptive controls, not preregistered primary results.",
+  "dataset": "sanad-evidence-v1",
+  "split": "test",
+  "public_digest": "01a93929079a5de52e786fd954416bb67fbcb3ae0460c452adba471336ce5faa",
+  "review_budget": 5,
+  "length_unit": "Existing TOKEN regex matches on casefolded passage text",
+  "tie_breaker": "passage_id ascending",
+  "random_definition": "Uniform random permutation; exact first-gold-rank expectation",
+  "summary": [
+    {
+      "method": "descending_token_length",
+      "wording": "operational",
+      "n": 24,
+      "mrr_at_5": 1.0,
+      "hit_at_5": 1.0
+    },
+    {
+      "method": "descending_token_length",
+      "wording": "paraphrase",
+      "n": 24,
+      "mrr_at_5": 1.0,
+      "hit_at_5": 1.0
+    },
+    {
+      "method": "uniform_random_expected",
+      "wording": "operational",
+      "n": 24,
+      "mrr_at_5": 0.08565210509654954,
+      "hit_at_5": 0.18755935422602088
+    },
+    {
+      "method": "uniform_random_expected",
+      "wording": "paraphrase",
+      "n": 24,
+      "mrr_at_5": 0.08565210509654954,
+      "hit_at_5": 0.18755935422602088
+    }
+  ],
+  "excluded_no_evidence_queries": {
+    "operational": 6,
+    "paraphrase": 6
+  },
+  "cases": {
+    "total": 30,
+    "answerable": 24,
+    "no_evidence": 6,
+    "unique_longest_is_sufficient": 24,
+    "grouping": "Public case; gold IDs unioned across its question variants",
+    "mixed_answerability_cases": 0
+  },
+  "passage_token_lengths": {
+    "sufficient": {
+      "n": 24,
+      "min": 23,
+      "max": 36,
+      "mean": 27.458333333333332
+    },
+    "insufficient": {
+      "n": 770,
+      "min": 4,
+      "max": 22,
+      "mean": 8.001298701298701
+    },
+    "grouping": "Each passage once per public case; gold union across question variants"
+  }
+}
