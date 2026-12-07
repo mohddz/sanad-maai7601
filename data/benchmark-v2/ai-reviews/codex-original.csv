@@ -1,0 +1,49 @@
+query_id,case_id,passage_id,sufficiency,rationale
+q101,c101,2e2df16f7851fb79,insufficient,The notice concerns parking and delivery turning space; it does not identify K204 or explain its postponed release.
+q101,c101,df4d21693cc62771,insufficient,"The signed release and departure concern K206, not K204."
+q101,c101,071f563a22354f98,insufficient,K204 equipment loading and delivery of a route sketch do not establish why release was postponed.
+q101,c101,7a7f291b2571c12b,insufficient,The later departure entry for K204 gives no reason for the earlier postponement.
+q101,c101,bc987e48d5f9727e,insufficient,The successful K204 radio check and assembly-point confirmation do not explain the postponed release.
+q101,c101,52442057e5784f54,sufficient,"K204 remained parked because the release form lacked the duty superintendent’s signature, preventing dispatch from issuing the keys."
+q101,c101,0efc3e24c84401f0,insufficient,The launch count and inspection status identify neither K204 nor a reason for its postponed release.
+q101,c101,7a855050ab6c3c27,insufficient,"The unresolved external hire charge concerns K205, not K204."
+q102,c102,025567d2167c2bc3,insufficient,The roster and driver handover do not identify K318 or state a cause of late departure.
+q102,c102,35451354b04a4c9f,insufficient,"The loose authorization sheet has no request or vehicle reference, so it cannot establish a cause of K318’s late departure."
+q102,c102,e2a39dd006470519,insufficient,The K318 entry documents a late departure but explicitly supplies no reason.
+q102,c102,aa0e393c0629b537,insufficient,"K318 is among the late departures, but the dispatcher requests explanations rather than providing one."
+q102,c102,5adc83376276b898,insufficient,K318’s completed equipment check and repeated destination contain no documented cause of lateness.
+q102,c102,660ffbe4ae0a39a1,insufficient,The K318 passenger list and receiving initials do not explain when or why it departed late.
+q102,c102,2dd8ba366b7284a2,insufficient,"The second-signature requirement concerns K319, not K318."
+q102,c102,14a1c0c474cb8741,insufficient,Normal fuel availability does not identify K318 or establish a cause of its late departure.
+q103,c103,77e6f8a7eb13b870,sufficient,"M552 returned because its form went to the public enquiry office, which could not assign pumping equipment."
+q103,c103,5707bcea9b6d6345,insufficient,"The driver-licence problem and return concern M553, not M552."
+q103,c103,c24be00d13a5349a,sufficient,"The enquiry clerk identifies M552, says their desk received it by mistake, and is returning the form because it needs dispatch allocation."
+q103,c103,bef6e8d0c4314591,insufficient,Receipt of M552 at Operations and a request for a future assignment reference do not state why it had been sent back.
+q103,c103,f92111c35f95aa4b,insufficient,"The empty M552 equipment column indicates no assignment recorded, but supplies no cause for return."
+q103,c103,de3478f7140be0a6,insufficient,The pump count does not identify M552 or explain its return.
+q103,c103,b6095decb6bc94c4,insufficient,"The M552 folder contents provide location and contact information, not the reason it was sent back."
+q103,c103,f3d2cf649dcf1dc0,insufficient,The bottled-water enquiry does not identify M552 or explain its return.
+q104,c104,1953d65254454d58,insufficient,"The wrong-team routing explanation concerns M608, not M607."
+q104,c104,9e55f256f5e4e6e1,insufficient,The generic routing guide does not identify M607 or show why its folder was returned.
+q104,c104,b592b39092147902,insufficient,The request for clearer office labels does not link a routing problem to M607’s return.
+q104,c104,fd575261b87e6237,insufficient,The delivered form is unnamed and unconnected to a register entry; the passage neither identifies M607 nor explains its return.
+q104,c104,5158f1d8c0968320,insufficient,The M607 follow-up call and promised status enquiry provide no reason for return to the originating desk.
+q104,c104,50247469e404801c,insufficient,"M607’s address, contact hours and receipt-confirmation note do not explain its return."
+q104,c104,f527bd76ed0ee1bf,insufficient,The passage confirms M607 returned to the originating desk but explicitly says no reason was recorded.
+q104,c104,fbccde1e871b8db8,insufficient,The messenger’s office circuit and sealed folders do not identify M607 or establish the cause of its return.
+q105,c105,d526c83d38510fac,sufficient,P731 had no pump to collect because the ledger counted one machine twice and the promised spare did not exist.
+q105,c105,da19981287dc242a,sufficient,"The controller’s serial-number check shows that the extra unit promised to P731 was only a duplicate inventory entry, establishing why it could not be supplied."
+q105,c105,766bad7361ecc818,insufficient,The hose-reel entry does not identify P731 or explain failure to release its promised equipment.
+q105,c105,d59853838572f51c,insufficient,The generic list of items awaiting return does not connect equipment availability to P731.
+q105,c105,316deb5411b1ce96,insufficient,"The passage records that P731 collection did not occur and requests an update, but states no cause."
+q105,c105,8fcf1e088ea1ee6d,insufficient,P731’s crew waiting while paperwork is reviewed does not establish what prevented equipment release.
+q105,c105,18a8f3931af0ff88,insufficient,The P731 driver’s trailer and address check do not explain why the promised equipment could not be released.
+q105,c105,6552cc2acf54c426,insufficient,"The failed pump-coupling inspection concerns P732, not P731."
+q106,c106,ecffa00548988d16,insufficient,P844’s collection details and copied stock reference do not establish why the listed unit could not be supplied.
+q106,c106,851bed954e7bf781,insufficient,The generic shelf-labelling issue does not identify P844 or establish that its listed unit was unavailable.
+q106,c106,cfacbfbf495c119b,insufficient,P844’s waiting crew and the gate check describe collection activity without giving a cause of non-supply.
+q106,c106,d9c21521c398cbd6,insufficient,The repair receipt has no P844 or unit reference and cannot explain why its listed unit could not be supplied.
+q106,c106,28ee9ef5d017a361,sufficient,"P844’s count included a unit already sent for repair, leaving no serviceable spare at the depot."
+q106,c106,c82e8e260531c7ef,insufficient,P844’s unfulfilled status and need to identify another unit do not establish why the listed unit could not be supplied.
+q106,c106,89ecaa69c485440a,insufficient,"The unreturned trailer and collection problem concern P845, not P844."
+q106,c106,cd20fcca16e01943,insufficient,The protective-glove delivery does not identify P844 or explain the unavailability of its listed unit.

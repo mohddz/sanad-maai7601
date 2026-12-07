@@ -1,0 +1,408 @@
+{
+  "public_digest": "ff92e7303598d2c280c941bc705e00f07184248a5745ccab670152b868535054",
+  "metadata": {
+    "status": "AI-only exploratory development pilot; not human validation or held-out test",
+    "reviewed_on": "2026-12-07",
+    "adjudicator": "Codex docs agent, gpt-6.1-sol",
+    "prior_exposure": "This agent authored the synthetic pilot packet and its provisional author expectations earlier in this session. This adjudication is not blind or independent of authorship. All 48 pairs were reconsidered against the explicit strict rule without reading ranker outputs.",
+    "human_review_completed": false,
+    "ranker_outputs_read": false,
+    "packet_edited": false,
+    "rule": "A sufficient passage must itself identify the target request, state the observed outcome or status at issue, and connect it to an explanation. The question's presupposition cannot supply a missing outcome. Within-passage reference resolution and ordinary semantic paraphrase are allowed; facts from other passages, simulator truth and author intent are not.",
+    "ambiguity_policy": "Any ambiguous pair excludes its whole question from scored cohorts. Ambiguity is not converted to a negative. No pair remains ambiguous under this explicitly chosen rule; lack of a required premise is insufficient, not inherently ambiguous.",
+    "counts": {
+      "sufficient": 5,
+      "insufficient": 43,
+      "ambiguous": 0
+    },
+    "sufficient_per_query": {
+      "q101": 1,
+      "q102": 0,
+      "q103": 2,
+      "q104": 0,
+      "q105": 1,
+      "q106": 1
+    },
+    "excluded_query_ids": [],
+    "changed_from_both_initial_ai_reviews": [
+      {
+        "query_id": "q105",
+        "passage_id": "da19981287dc242a",
+        "previous_label": "sufficient",
+        "label": "insufficient",
+        "reason": "The passage establishes a duplicate promised inventory entry but does not itself state non-release, non-collection or non-supply. Inferring that status from the question is disallowed by the newly explicit rule."
+      }
+    ],
+    "borderline_resolutions": [
+      {
+        "query_id": "q101",
+        "passage_id": "52442057e5784f54",
+        "label": "sufficient",
+        "reason": "Remained parked and could not issue the keys explicitly state a held release, with the missing signature explicitly linked as its cause. Eventual departure is not needed to explain the observed hold."
+      },
+      {
+        "query_id": "q103",
+        "passage_id": "c24be00d13a5349a",
+        "label": "sufficient",
+        "reason": "M552 is named; returning the original form states the outcome, and received it by mistake supplies the misdelivery explanation in the same reported account. Needed a dispatch allocation identifies an unfulfilled allocation status. The label does not require another passage or a causal keyword."
+      },
+      {
+        "query_id": "q102",
+        "passage_id": "e2a39dd006470519",
+        "label": "insufficient",
+        "reason": "Entered after the scheduled time can concern entry timing rather than actual departure timing. Either reading still lacks an explanation, so the pair is insufficient rather than ambiguous."
+      }
+    ],
+    "source_sha256": {
+      "data/benchmark-v2/pilot-public.json": "80da353201d089944848989e06a1447859537b0e777806ef2148b2fcf1c03f8d",
+      "data/benchmark-v2/annotation-guide.md": "b1d6ead735f0dca823f3a60e6d2e32daab2fc1ec8842a6eba52506ac48874d59",
+      "runs/review/pilot-agent-review.csv": "182dff01a1480eb3944fa0df6b642be7f76736778c692e52a489640de2931c3c",
+      "runs/review/pilot-fable-independent.csv": "75d7df568f967b744adaf5b3d30731e91d009e46935d1de990a2ebed707fe051",
+      "runs/review/pilot-fable-review.json": "2d4cf8cb4b91a0bc985e5ed525f2d3af98bcf714c2257ae0a883f52b945c451f"
+    },
+    "limitations": [
+      "AI authorship and AI-only review can share errors; apparent agreement is not human inter-annotator agreement.",
+      "The original independent-human and public-window collection gates for the full v2 benchmark remain unmet.",
+      "Six constructed incidents are an exploratory development sample, not a held-out effectiveness test.",
+      "This adjudication is complete, but public_digest must be populated and the complete artifact frozen before ranking."
+    ]
+  },
+  "items": [
+    {
+      "query_id": "q101",
+      "case_id": "c101",
+      "passage_id": "2e2df16f7851fb79",
+      "label": "insufficient",
+      "rationale": "The parking notice neither identifies K204 nor describes a held release and its explanation."
+    },
+    {
+      "query_id": "q101",
+      "case_id": "c101",
+      "passage_id": "df4d21693cc62771",
+      "label": "insufficient",
+      "rationale": "The signed form, keys and departure concern K206; no K204 hold is explained."
+    },
+    {
+      "query_id": "q101",
+      "case_id": "c101",
+      "passage_id": "071f563a22354f98",
+      "label": "insufficient",
+      "rationale": "K204 loading and delivery of a route sketch establish preparation, not an outcome and reason for postponement."
+    },
+    {
+      "query_id": "q101",
+      "case_id": "c101",
+      "passage_id": "7a7f291b2571c12b",
+      "label": "insufficient",
+      "rationale": "K204 is recorded as departed, but the passage gives no explanation for a preceding hold."
+    },
+    {
+      "query_id": "q101",
+      "case_id": "c101",
+      "passage_id": "bc987e48d5f9727e",
+      "label": "insufficient",
+      "rationale": "The successful radio check for K204 states no blocked release or explanatory link."
+    },
+    {
+      "query_id": "q101",
+      "case_id": "c101",
+      "passage_id": "52442057e5784f54",
+      "label": "sufficient",
+      "rationale": "K204 remained parked because its release form lacked the signature; inability to issue keys states the held-release status directly. No later-departure premise is required."
+    },
+    {
+      "query_id": "q101",
+      "case_id": "c101",
+      "passage_id": "0efc3e24c84401f0",
+      "label": "insufficient",
+      "rationale": "The harbour count has no K204 reference and does not explain a postponed release."
+    },
+    {
+      "query_id": "q101",
+      "case_id": "c101",
+      "passage_id": "7a855050ab6c3c27",
+      "label": "insufficient",
+      "rationale": "The financial confirmation condition concerns K205, not the target K204."
+    },
+    {
+      "query_id": "q102",
+      "case_id": "c102",
+      "passage_id": "025567d2167c2bc3",
+      "label": "insufficient",
+      "rationale": "A roster and relief-driver handover name no K318 request or causal late-departure status."
+    },
+    {
+      "query_id": "q102",
+      "case_id": "c102",
+      "passage_id": "35451354b04a4c9f",
+      "label": "insufficient",
+      "rationale": "The authorization sheet explicitly lacks request and vehicle references; it cannot identify K318 or explain its departure."
+    },
+    {
+      "query_id": "q102",
+      "case_id": "c102",
+      "passage_id": "e2a39dd006470519",
+      "label": "insufficient",
+      "rationale": "The passage says the departure entry was entered after the scheduled time, which need not establish an actual late departure. Either reading explicitly supplies no reason."
+    },
+    {
+      "query_id": "q102",
+      "case_id": "c102",
+      "passage_id": "aa0e393c0629b537",
+      "label": "insufficient",
+      "rationale": "K318 is among late departures, but the next shift is asked to obtain explanations; none is supplied here."
+    },
+    {
+      "query_id": "q102",
+      "case_id": "c102",
+      "passage_id": "5adc83376276b898",
+      "label": "insufficient",
+      "rationale": "K318 equipment checks and destination repetition are routine actions, with no stated causal link to a late departure."
+    },
+    {
+      "query_id": "q102",
+      "case_id": "c102",
+      "passage_id": "660ffbe4ae0a39a1",
+      "label": "insufficient",
+      "rationale": "Copying K318 passenger details gives neither a late-departure status nor an explanation."
+    },
+    {
+      "query_id": "q102",
+      "case_id": "c102",
+      "passage_id": "2dd8ba366b7284a2",
+      "label": "insufficient",
+      "rationale": "The second-signature requirement refers to K319; it cannot explain K318's departure."
+    },
+    {
+      "query_id": "q102",
+      "case_id": "c102",
+      "passage_id": "14a1c0c474cb8741",
+      "label": "insufficient",
+      "rationale": "Normal fuel availability identifies no target request or reason for a late departure."
+    },
+    {
+      "query_id": "q103",
+      "case_id": "c103",
+      "passage_id": "77e6f8a7eb13b870",
+      "label": "sufficient",
+      "rationale": "M552 returned because the form reached an enquiry office unable to assign pumping equipment; target, return and causal explanation are explicit."
+    },
+    {
+      "query_id": "q103",
+      "case_id": "c103",
+      "passage_id": "5707bcea9b6d6345",
+      "label": "insufficient",
+      "rationale": "The licence problem explains M553's return, not M552's."
+    },
+    {
+      "query_id": "q103",
+      "case_id": "c103",
+      "passage_id": "c24be00d13a5349a",
+      "label": "sufficient",
+      "rationale": "The clerk's account names M552, states that it still needed dispatch allocation, and links mistaken receipt by the desk to returning the original form. Those premises occur within this passage; a causal keyword is unnecessary."
+    },
+    {
+      "query_id": "q103",
+      "case_id": "c103",
+      "passage_id": "bef6e8d0c4314591",
+      "label": "insufficient",
+      "rationale": "Acknowledging M552 at Operations and requesting a later assignment reference supplies no explanation for its return."
+    },
+    {
+      "query_id": "q103",
+      "case_id": "c103",
+      "passage_id": "f92111c35f95aa4b",
+      "label": "insufficient",
+      "rationale": "The empty equipment column shows no recorded assignment for M552, but does not explain a return."
+    },
+    {
+      "query_id": "q103",
+      "case_id": "c103",
+      "passage_id": "de3478f7140be0a6",
+      "label": "insufficient",
+      "rationale": "A loading-gate pump count has no M552 reference, return status or explanation."
+    },
+    {
+      "query_id": "q103",
+      "case_id": "c103",
+      "passage_id": "b6095decb6bc94c4",
+      "label": "insufficient",
+      "rationale": "M552 folder contents provide administrative context without a return and its cause."
+    },
+    {
+      "query_id": "q103",
+      "case_id": "c103",
+      "passage_id": "f3d2cf649dcf1dc0",
+      "label": "insufficient",
+      "rationale": "The bottled-water enquiry does not identify M552 or explain its return."
+    },
+    {
+      "query_id": "q104",
+      "case_id": "c104",
+      "passage_id": "1953d65254454d58",
+      "label": "insufficient",
+      "rationale": "Misrouting and redirection concern M608, not M607. The visible identifier cannot be treated as a typo."
+    },
+    {
+      "query_id": "q104",
+      "case_id": "c104",
+      "passage_id": "9e55f256f5e4e6e1",
+      "label": "insufficient",
+      "rationale": "The general office routing guide says nothing about M607's return."
+    },
+    {
+      "query_id": "q104",
+      "case_id": "c104",
+      "passage_id": "b592b39092147902",
+      "label": "insufficient",
+      "rationale": "A request for clearer office labels does not connect a specific routing error or return to M607."
+    },
+    {
+      "query_id": "q104",
+      "case_id": "c104",
+      "passage_id": "fd575261b87e6237",
+      "label": "insufficient",
+      "rationale": "The unnamed form cannot be linked to a register entry or M607; repeated delivery alone supplies no reason for M607's return."
+    },
+    {
+      "query_id": "q104",
+      "case_id": "c104",
+      "passage_id": "5158f1d8c0968320",
+      "label": "insufficient",
+      "rationale": "M607's follow-up call and promised update give no reason for return to the originating desk."
+    },
+    {
+      "query_id": "q104",
+      "case_id": "c104",
+      "passage_id": "50247469e404801c",
+      "label": "insufficient",
+      "rationale": "M607 address, contact hours and receipt note do not establish a return or explanatory mechanism."
+    },
+    {
+      "query_id": "q104",
+      "case_id": "c104",
+      "passage_id": "f527bd76ed0ee1bf",
+      "label": "insufficient",
+      "rationale": "M607's return is explicit, but the passage explicitly records no reason."
+    },
+    {
+      "query_id": "q104",
+      "case_id": "c104",
+      "passage_id": "fbccde1e871b8db8",
+      "label": "insufficient",
+      "rationale": "The messenger's circuit does not identify M607 or explain its return."
+    },
+    {
+      "query_id": "q105",
+      "case_id": "c105",
+      "passage_id": "d526c83d38510fac",
+      "label": "sufficient",
+      "rationale": "P731 had no pump to collect, explicitly linked to double-counting a machine and the resulting nonexistent promised spare."
+    },
+    {
+      "query_id": "q105",
+      "case_id": "c105",
+      "passage_id": "da19981287dc242a",
+      "label": "insufficient",
+      "rationale": "The promised P731 unit is described as a duplicate entry, but non-release, non-collection or non-supply is not stated. The question cannot supply that missing outcome under the strict rule."
+    },
+    {
+      "query_id": "q105",
+      "case_id": "c105",
+      "passage_id": "766bad7361ecc818",
+      "label": "insufficient",
+      "rationale": "The separate hose-reel entry does not identify P731 or explain a failure to release equipment."
+    },
+    {
+      "query_id": "q105",
+      "case_id": "c105",
+      "passage_id": "d59853838572f51c",
+      "label": "insufficient",
+      "rationale": "Items awaiting return are not linked to P731 or to the release of its promised equipment."
+    },
+    {
+      "query_id": "q105",
+      "case_id": "c105",
+      "passage_id": "316deb5411b1ce96",
+      "label": "insufficient",
+      "rationale": "P731 collection did not occur, but the yard check and request for a later update give no explanation."
+    },
+    {
+      "query_id": "q105",
+      "case_id": "c105",
+      "passage_id": "8fcf1e088ea1ee6d",
+      "label": "insufficient",
+      "rationale": "P731 crew waiting during a paperwork review does not state what prevented release; causality cannot be inferred from sequence."
+    },
+    {
+      "query_id": "q105",
+      "case_id": "c105",
+      "passage_id": "18a8f3931af0ff88",
+      "label": "insufficient",
+      "rationale": "P731 trailer preparation and address checking do not explain a release failure."
+    },
+    {
+      "query_id": "q105",
+      "case_id": "c105",
+      "passage_id": "6552cc2acf54c426",
+      "label": "insufficient",
+      "rationale": "The failed coupling inspection explains a hold for P732, not P731."
+    },
+    {
+      "query_id": "q106",
+      "case_id": "c106",
+      "passage_id": "ecffa00548988d16",
+      "label": "insufficient",
+      "rationale": "A copied stock-sheet reference for P844 does not state that the stock record was wrong or why supply failed."
+    },
+    {
+      "query_id": "q106",
+      "case_id": "c106",
+      "passage_id": "851bed954e7bf781",
+      "label": "insufficient",
+      "rationale": "The shelf-label request identifies no P844 unit, supply failure or causal link."
+    },
+    {
+      "query_id": "q106",
+      "case_id": "c106",
+      "passage_id": "cfacbfbf495c119b",
+      "label": "insufficient",
+      "rationale": "P844 crew waiting at the gate supplies neither non-supply nor its explanation."
+    },
+    {
+      "query_id": "q106",
+      "case_id": "c106",
+      "passage_id": "d9c21521c398cbd6",
+      "label": "insufficient",
+      "rationale": "The repair receipt has no P844 or corresponding unit reference; linking it would require an unstated premise."
+    },
+    {
+      "query_id": "q106",
+      "case_id": "c106",
+      "passage_id": "28ee9ef5d017a361",
+      "label": "sufficient",
+      "rationale": "P844's spare is explicitly unavailable because the count included a unit sent for repair, leaving no serviceable spare. Target, outcome and explanation are all stated."
+    },
+    {
+      "query_id": "q106",
+      "case_id": "c106",
+      "passage_id": "c82e8e260531c7ef",
+      "label": "insufficient",
+      "rationale": "P844's unfulfilled status is explicit, but needing another unit does not explain why the originally listed unit could not be supplied."
+    },
+    {
+      "query_id": "q106",
+      "case_id": "c106",
+      "passage_id": "89ecaa69c485440a",
+      "label": "insufficient",
+      "rationale": "The unreturned trailer and resulting collection problem concern P845, not P844."
+    },
+    {
+      "query_id": "q106",
+      "case_id": "c106",
+      "passage_id": "cd20fcca16e01943",
+      "label": "insufficient",
+      "rationale": "The glove delivery does not identify P844 or explain its equipment supply failure."
+    }
+  ]
+}

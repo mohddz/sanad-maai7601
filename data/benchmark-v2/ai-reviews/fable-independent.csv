@@ -1,0 +1,49 @@
+case_id,query_id,passage_id,sufficiency,rationale
+c101,q101,2e2df16f7851fb79,insufficient,Public parking notice; never names K204 and gives no reason for any held release.
+c101,q101,df4d21693cc62771,insufficient,"Concerns K206 (signed form, keys issued, departed), a different request; says nothing about K204's release."
+c101,q101,071f563a22354f98,insufficient,Names K204 but only describes loading and a route sketch being carried; no hold or reason is stated.
+c101,q101,7a7f291b2571c12b,insufficient,Names K204 and records it as later departed; states an outcome but no reason for the earlier postponement.
+c101,q101,bc987e48d5f9727e,insufficient,"K204 radio check completed without interference; routine status, no release hold or cause."
+c101,q101,52442057e5784f54,sufficient,"Names K204 and states the cause directly: it 'remained parked because the release form lacked the duty superintendent's signature; dispatch could not issue the keys'. Passage says 'remained parked' rather than 'postponed', which I read as the same held release."
+c101,q101,0efc3e24c84401f0,insufficient,Launch count at the harbour; no request named and unrelated to K204's release.
+c101,q101,7a855050ab6c3c27,insufficient,"Gives a hold reason (external hire charge confirmation) but for K205, not the target K204."
+c102,q102,025567d2167c2bc3,insufficient,Roster and relief-driver handover; no request named and no statement that anything caused a late departure.
+c102,q102,35451354b04a4c9f,insufficient,Loose authorization sheet explicitly carries 'neither a request number nor a vehicle reference'; cannot be tied to K318 from visible text.
+c102,q102,e2a39dd006470519,insufficient,"Names K318 and records lateness but says 'no reason supplied in the remarks column'; outcome only, explicitly no cause."
+c102,q102,aa0e393c0629b537,insufficient,"Lists K318 among late departures and asks the next shift 'to obtain explanations'; confirms lateness, reason explicitly still unknown."
+c102,q102,5adc83376276b898,insufficient,"K318 equipment check completed and destination repeated; neither is presented as a cause of delay. Reading the repeated destination as confusion that delayed departure would be inference, not stated."
+c102,q102,660ffbe4ae0a39a1,insufficient,"K318 passenger list copied with receiver's initials; clerical detail, no delay or reason."
+c102,q102,2dd8ba366b7284a2,insufficient,"States a plausible delay mechanism (second signature after destination change) but for K319, not K318."
+c102,q102,14a1c0c474cb8741,insufficient,"Garage reports normal fuel availability; no request named, no delay cause."
+c103,q103,77e6f8a7eb13b870,sufficient,"Names M552 and states the cause: it 'returned because its form reached the public enquiry office, which ... could not assign pumping equipment'. Target, outcome and reason all in the one passage."
+c103,q103,5707bcea9b6d6345,insufficient,"Explains a return (driver lacked trailer licence) but for M553, a different request."
+c103,q103,c24be00d13a5349a,sufficient,"Names M552, states the outcome ('was returning the original form') and the reason ('their desk had received it by mistake'; it 'needed a dispatch allocation'). Close call: the reason is reported speech and 'their desk' needs resolving to the enquiry clerk's desk, but either resolution gives misdelivery as the stated reason for the return."
+c103,q103,bef6e8d0c4314591,insufficient,"M552 acknowledged at Operations with a request to add an assignment reference later; describes handling after the return, not why it was sent back."
+c103,q103,f92111c35f95aa4b,insufficient,M552 entered in the register with the equipment column empty; shows equipment not yet assigned but gives no reason for a return.
+c103,q103,de3478f7140be0a6,insufficient,"Pump count at the loading gate; no request named, no return or cause."
+c103,q103,b6095decb6bc94c4,insufficient,"Contents of the M552 folder (street plan, contact, location); no return or cause."
+c103,q103,f3d2cf649dcf1dc0,insufficient,Bottled-water enquiry; unrelated to M552.
+c104,q104,1953d65254454d58,insufficient,"States a misrouting reason ('reached the wrong team') but for request M608, not the target M607; it also describes redirection to the vehicle coordinator, not a return to the originating desk. I judge on the visible ID and do not treat M608 as a typo."
+c104,q104,9e55f256f5e4e6e1,insufficient,General routing guide by the telephone; no request named and no statement about any return.
+c104,q104,b592b39092147902,insufficient,"Request for clearer office labels because visitors ask where to take enquiries; background condition only, not tied to M607 or to a return."
+c104,q104,fd575261b87e6237,insufficient,Unnamed form delivered twice that could not be linked to any register entry; explicitly not connectable to M607.
+c104,q104,5158f1d8c0968320,insufficient,M607 caller phoned again and a status update was promised; no return or reason.
+c104,q104,50247469e404801c,insufficient,M607 folder contents and a note to confirm receipt; no return or reason.
+c104,q104,f527bd76ed0ee1bf,insufficient,"Names M607 and confirms the return to the originating desk, but the clerk 'recorded the return without adding a reason'; outcome only."
+c104,q104,fbccde1e871b8db8,insufficient,"Messenger's office circuit and sealed folders; no request named, no cause."
+c105,q105,d526c83d38510fac,sufficient,"Names P731 and states the cause: 'the ledger counted one machine twice, so its promised spare did not exist'; it 'had no pump to collect'."
+c105,q105,da19981287dc242a,sufficient,"Names P731 and states that 'the extra unit promised to P731 was only a duplicate entry' in a duplicated inventory line. Close call: the passage does not itself say the equipment was not released; I accept it because a promised unit that is only a duplicate entry directly answers what prevented release, with no premise from another passage. A reader requiring the outcome to be stated in the passage would mark this insufficient."
+c105,q105,766bad7361ecc818,insufficient,"Hose reel entered separately from pumps; no request named, no release problem."
+c105,q105,d59853838572f51c,insufficient,"Ledger of items awaiting return and a request for arrival times; no request named, no cause for P731."
+c105,q105,316deb5411b1ce96,insufficient,"Names P731 and records 'collection had not occurred' after a yard check; outcome only, the reason is deferred to a later update."
+c105,q105,8fcf1e088ea1ee6d,insufficient,"P731 loading crew checked the slip and waited while paperwork was reviewed; shows waiting, not why the equipment was not released."
+c105,q105,18a8f3931af0ff88,insufficient,P731 driver brought the trailer and checked the address; no release problem or cause.
+c105,q105,6552cc2acf54c426,insufficient,"Gives a hold reason (pump coupling failed inspection) but for P732, not P731."
+c106,q106,ecffa00548988d16,insufficient,P844 collection form details; notes the equipment reference was 'copied from the stock sheet used during the previous shift' but does not say the sheet was wrong or that supply failed. Suggestive only.
+c106,q106,851bed954e7bf781,insufficient,"Request for clearer labels on serviceable and repair shelves; background condition, no request named and no supply failure stated."
+c106,q106,cfacbfbf495c119b,insufficient,P844 crew waited while the reference was checked; no reason the unit could not be supplied.
+c106,q106,d9c21521c398cbd6,insufficient,Repair driver's receipt filed in the workshop folder; no request named and no link to P844's unit.
+c106,q106,28ee9ef5d017a361,sufficient,"Names P844 and states the cause: its 'listed spare was unavailable because the count included a unit already sent for repair, leaving no serviceable spare at the depot'."
+c106,q106,c82e8e260531c7ef,insufficient,P844 left on the unfulfilled list pending another unit; confirms the outcome but gives no reason.
+c106,q106,89ecaa69c485440a,insufficient,"Gives a reason (trailer not returned by another team) but for P845, not P844."
+c106,q106,cd20fcca16e01943,insufficient,Delivery of protective gloves; unrelated.

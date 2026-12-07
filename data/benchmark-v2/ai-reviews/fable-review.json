@@ -1,0 +1,230 @@
+{
+  "review": "Second-stage AI quality review of the Codex agent's blinded pilot annotation",
+  "reviewer_model": "Claude Fable 5.2 (claude-fable-5-2), run as a review sub-agent",
+  "status": "AI quality review; NOT human validation, NOT adjudicated gold, NOT an inter-annotator agreement estimate. The annotation guide's human-reviewer requirement remains unmet.",
+  "reviewed_on": "2026-12-07",
+  "packet_status": "AI-authored synthetic development pilot (6 cases, 6 questions, 48 question-passage pairs); not held-out test data.",
+  "stages": {
+    "stage_1_independent": {
+      "inputs_read": [
+        "data/benchmark-v2/pilot-public.json",
+        "data/benchmark-v2/annotation-guide.md",
+        "CLAUDE.md (repo guidance; contains no labels)"
+      ],
+      "output": "runs/review/pilot-fable-independent.csv",
+      "output_sha256": "75d7df568f967b744adaf5b3d30731e91d009e46935d1de990a2ebed707fe051",
+      "written_before_any_other_review_file_was_opened": true,
+      "note": "A directory listing of runs/review/ was taken before Stage 1, so the file names pilot-agent-review.csv, pilot-agent-review-metadata.json and pilot-ai-comparison.json were visible; none was opened before the Stage 1 file was written and hashed. The Stage 1 file was not edited afterwards.",
+      "rule_applied": "A passage is sufficient only if it names the target request and itself states the reason. The outcome may be the one the question presupposes when the stated fact answers the question directly without any premise from another passage. Close rule calls were given a label and marked as close rather than labelled ambiguous."
+    },
+    "stage_2_comparison": {
+      "inputs_read": [
+        "runs/review/pilot-agent-review.csv",
+        "runs/review/pilot-agent-review-metadata.json"
+      ],
+      "joined_on": "passage_id"
+    },
+    "never_read": [
+      "data/benchmark-v2/pilot-author-labels.json",
+      "runs/review/pilot-ai-comparison.json",
+      "data/benchmark-v2/pilot-review.csv",
+      "model rankings, simulator truth, any other project data"
+    ]
+  },
+  "mechanical_checks_of_agent_files": {
+    "agent_rows": 48,
+    "agent_unique_passage_ids": 48,
+    "agent_ids_match_packet": true,
+    "agent_query_ids_match_packet": true,
+    "agent_labels_in_vocabulary": true,
+    "agent_rationales_non_empty": true,
+    "agent_metadata_counts_match_csv": true,
+    "agent_metadata_counts_by_query_match_csv": true
+  },
+  "counts": {
+    "fable_independent": {
+      "sufficient": 6,
+      "insufficient": 42,
+      "ambiguous": 0
+    },
+    "codex_agent": {
+      "sufficient": 6,
+      "insufficient": 42,
+      "ambiguous": 0
+    }
+  },
+  "sufficient_passages_per_query": {
+    "fable_independent": {
+      "q101": 1,
+      "q102": 0,
+      "q103": 2,
+      "q104": 0,
+      "q105": 2,
+      "q106": 1
+    },
+    "codex_agent": {
+      "q101": 1,
+      "q102": 0,
+      "q103": 2,
+      "q104": 0,
+      "q105": 2,
+      "q106": 1
+    }
+  },
+  "agreement": {
+    "pairs": 48,
+    "exact_label_agreement": 48,
+    "percent": 100.0,
+    "note": "Agreement between two AI reviewers on an easy AI-authored packet. Do not report as human or inter-annotator agreement; the reviewers can share the same reading errors."
+  },
+  "disagreements": [],
+  "ambiguous_pairs": {
+    "fable_independent": [],
+    "codex_agent": []
+  },
+  "close_calls_with_matching_labels": [
+    {
+      "case_id": "c105",
+      "query_id": "q105",
+      "passage_id": "da19981287dc242a",
+      "fable_label": "sufficient",
+      "agent_label": "sufficient",
+      "kind": "conceptual judgment (rule interpretation), not a defect",
+      "text_grounded_reason": "The passage says 'the extra unit promised to P731 was only a duplicate entry' but never says the equipment was not released, collected or supplied. Both reviewers accepted it because the question presupposes the outcome. A reader who requires the passage itself to state the outcome would mark it insufficient. This is the weakest of the six positives and the most likely to flip under human review.",
+      "recommended_action": "Human adjudication, plus an explicit sentence in the guide on whether the passage must state the outcome or may rely on the question's presupposition."
+    },
+    {
+      "case_id": "c103",
+      "query_id": "q103",
+      "passage_id": "c24be00d13a5349a",
+      "fable_label": "sufficient",
+      "agent_label": "sufficient",
+      "kind": "conceptual judgment, not a defect",
+      "text_grounded_reason": "The reason is reported speech with no causal connective: 'their desk had received it by mistake and was returning the original form'. 'Their desk' must be resolved to the enquiry clerk's desk, and the passage does not say why that desk could not handle M552 beyond 'needed a dispatch allocation'. Both resolutions of 'their' still give misdelivery as the reason for the return, so sufficient is defensible, but it is less explicit than 77e6f8a7eb13b870.",
+      "recommended_action": "Keep as sufficient; confirm with the human reviewer."
+    },
+    {
+      "case_id": "c101",
+      "query_id": "q101",
+      "passage_id": "52442057e5784f54",
+      "fable_label": "sufficient",
+      "agent_label": "sufficient",
+      "kind": "question-wording observation, not a defect",
+      "text_grounded_reason": "The question asks about a 'postponed release'; the passage says K204 'remained parked' and that keys could not be issued. It never says the release later happened (that is only in 7a7f291b2571c12b). The cause of the hold is explicit, so the label stands, but question and positive do not use the same outcome.",
+      "recommended_action": "No label change. The author may align the question wording if this pattern is carried into v2."
+    }
+  ],
+  "challenged_negatives_that_held": [
+    {
+      "case_id": "c104",
+      "query_id": "q104",
+      "passage_id": "1953d65254454d58",
+      "fable_label": "insufficient",
+      "agent_label": "insufficient",
+      "reason": "Names M608, not M607, and describes redirection to the vehicle coordinator rather than a return to the originating desk. Insufficient even if the ID were a typo, which the guide forbids assuming."
+    },
+    {
+      "case_id": "c102",
+      "query_id": "q102",
+      "passage_id": "e2a39dd006470519",
+      "fable_label": "insufficient",
+      "agent_label": "insufficient",
+      "reason": "States 'no reason supplied in the remarks column'."
+    },
+    {
+      "case_id": "c102",
+      "query_id": "q102",
+      "passage_id": "aa0e393c0629b537",
+      "fable_label": "insufficient",
+      "agent_label": "insufficient",
+      "reason": "Asks the next shift 'to obtain explanations'; none given."
+    },
+    {
+      "case_id": "c104",
+      "query_id": "q104",
+      "passage_id": "f527bd76ed0ee1bf",
+      "fable_label": "insufficient",
+      "agent_label": "insufficient",
+      "reason": "Return recorded 'without adding a reason'."
+    },
+    {
+      "case_id": "c106",
+      "query_id": "q106",
+      "passage_id": "ecffa00548988d16",
+      "fable_label": "insufficient",
+      "agent_label": "insufficient",
+      "reason": "A reference 'copied from the stock sheet used during the previous shift' hints at a stale count but states no failure or cause."
+    },
+    {
+      "case_id": "c102",
+      "query_id": "q102",
+      "passage_id": "35451354b04a4c9f",
+      "fable_label": "insufficient",
+      "agent_label": "insufficient",
+      "reason": "Loose authorization sheet with 'neither a request number nor a vehicle reference'. It does not name the target and states no cause even if it were linked, so the verdict does not depend on a missing-reference assumption."
+    },
+    {
+      "case_id": "c104",
+      "query_id": "q104",
+      "passage_id": "fd575261b87e6237",
+      "fable_label": "insufficient",
+      "agent_label": "insufficient",
+      "reason": "Unnamed form that could not be connected 'to an entry in the register'. It does not name the target and states no cause even if it were linked, so the verdict does not depend on a missing-reference assumption."
+    },
+    {
+      "case_id": "c106",
+      "query_id": "q106",
+      "passage_id": "d9c21521c398cbd6",
+      "fable_label": "insufficient",
+      "agent_label": "insufficient",
+      "reason": "Repair driver's receipt with no request or unit reference. It does not name the target and states no cause even if it were linked, so the verdict does not depend on a missing-reference assumption."
+    }
+  ],
+  "audit_of_agent_rationales": {
+    "verified_defects_affecting_labels": [],
+    "verified_minor_imprecision_no_label_impact": [
+      {
+        "passage_id": "e2a39dd006470519",
+        "issue": "Rationale says the entry 'documents a late departure'. The text says 'The K318 departure entry was entered after the scheduled time', which can also mean the entry, not the departure, was late. Fable's own Stage 1 rationale ('records lateness') shares this gloss, so it is a shared reading, not a one-sided defect."
+      },
+      {
+        "passage_id": "c24be00d13a5349a",
+        "issue": "Rationale says the clerk 'is returning the form because it needs dispatch allocation'. The text gives 'received it by mistake' as the reason for the return; the allocation need is a separate clause with no 'because'."
+      },
+      {
+        "passage_id": "28ee9ef5d017a361",
+        "issue": "Rationale says 'P844's count'; the text says 'the count'. Trivial."
+      }
+    ],
+    "overconfident_interpretation": [
+      {
+        "passage_id": "da19981287dc242a",
+        "issue": "Rationale and metadata say the passage 'establish[es] why it could not be supplied' / 'the cause of non-supply'. The passage contains no statement of non-supply. The label is defensible, but the agent presented a rule-dependent call as settled and did not flag it."
+      },
+      {
+        "scope": "metadata.findings[0]",
+        "issue": "'No unclear question or pair required an ambiguous label' is correct as to labels, but the guide's step 3 asks for unclear questions to be flagged separately and the q101 'postponed' vs 'remained parked' mismatch was not mentioned."
+      }
+    ],
+    "provenance_gaps": [
+      "Metadata names the reviewer only as 'Codex agent'; no model name or version is recorded.",
+      "'author_labels_read: false' and the prior-exposure statement are self-attested and cannot be verified from the two files read here.",
+      "The metadata 'inputs' do not list pilot-review.csv and the agent's output has a different file name. Whether its CSV conforms to the pilot-review.csv template was not checked, because that file was outside this review's permitted inputs."
+    ],
+    "no_evidence_of": "Cited wording absent from the passage, premises borrowed from other passages, or appeals to author intent or simulator truth. All 48 rationales were checked against the passage text."
+  },
+  "verdict": "The first agent's 48 labels are defensible. No label defect was found. The issues are three minor paraphrase imprecisions, one unflagged close call (da19981287dc242a) and missing model provenance.",
+  "recommended_adjudication": [
+    "Change no labels on the basis of this review.",
+    "Send da19981287dc242a (first) and c24be00d13a5349a (second) to the human reviewer as explicit decision points, and state in a new guide version whether a sufficient passage must itself state the outcome.",
+    "Treat the six positives and the two zero-positive questions (q102, q104) as provisional until a human review is complete. Do not report 48/48 as inter-annotator agreement.",
+    "Record the Codex agent's model and version in a new metadata file; do not overwrite the existing one."
+  ],
+  "limitations": [
+    "AI review of an AI-authored packet labelled by another AI; shared training-data priors can produce shared errors, so 100% agreement is weak evidence.",
+    "The packet is easy: every target-naming passage that lacks a cause says so or is plainly procedural, and every stated cause for another request carries a different request ID. Agreement here does not show the rule is robust on harder pairs.",
+    "Independence rests on process order within one session, recorded by the Stage 1 hash and file time, not on technical isolation.",
+    "No author labels, comparison file, rankings or simulator truth were read, so nothing here says whether either AI review matches the author's expectations.",
+    "No retrieval runs, commits, pushes, downloads or subagents were used. Source packet, guide, protocol, report and earlier review files were not modified."
+  ]
+}

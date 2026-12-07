@@ -1,0 +1,19 @@
+{
+  "status": "AI-only quality review; not human annotation validation or human inter-annotator agreement",
+  "codex": {
+    "configured_model": "gpt-6.1-sol",
+    "provenance": "Native subagent inherited parent configuration; no independent executed-model receipt recorded",
+    "blinding": "Self-attested access to pilot public packet and annotation guide only before labeling"
+  },
+  "fable": {
+    "configured_model": "claude-fable-5-2",
+    "provenance": "T3 delegated model request and reviewer self-report",
+    "blinding": "Independent CSV saved before Codex labels were read, per reviewer process record"
+  },
+  "human_review": "Unavailable as confirmed by project author",
+  "files": {
+    "fable-review.json": "2d4cf8cb4b91a0bc985e5ed525f2d3af98bcf714c2257ae0a883f52b945c451f",
+    "fable-independent.csv": "75d7df568f967b744adaf5b3d30731e91d009e46935d1de990a2ebed707fe051",
+    "codex-original.csv": "182dff01a1480eb3944fa0df6b642be7f76736778c692e52a489640de2931c3c"
+  }
+}
