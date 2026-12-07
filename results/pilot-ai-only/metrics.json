@@ -1,0 +1,133 @@
+{
+  "analysis": "ai_only_exploratory_development_pilot",
+  "status": "Exploratory development evidence only; no primary or confirmatory claims.",
+  "public_digest": "ff92e7303598d2c280c941bc705e00f07184248a5745ccab670152b868535054",
+  "review_budget": 5,
+  "label_source": "AI-only adjudication; not independent human validation",
+  "counts": {
+    "questions": 6,
+    "pairs": 48,
+    "answerable_questions": 4,
+    "ambiguous_questions": 0,
+    "no_positive_questions": 2
+  },
+  "exclusion_policy": "Ambiguity excludes whole question first; zero-positive remainder qualitative only",
+  "controls": {
+    "length": "Existing TOKEN regex match counts; ascending opaque ID breaks ties",
+    "operational_ids": "Case-insensitive letter+digits tokens; distinct query/passage ID overlap",
+    "random": "Exact uniform permutation expectation; supports multiple sufficient passages"
+  },
+  "summary": [
+    {
+      "method": "bm25",
+      "n": 4,
+      "mrr_at_5": 0.625,
+      "hit_at_5": 1.0
+    },
+    {
+      "method": "bge",
+      "n": 4,
+      "mrr_at_5": 0.75,
+      "hit_at_5": 1.0
+    },
+    {
+      "method": "hybrid",
+      "n": 4,
+      "mrr_at_5": 0.6666666666666666,
+      "hit_at_5": 1.0
+    },
+    {
+      "method": "descending_token_length",
+      "n": 4,
+      "mrr_at_5": 0.25,
+      "hit_at_5": 0.25
+    },
+    {
+      "method": "ascending_token_length",
+      "n": 4,
+      "mrr_at_5": 0.3333333333333333,
+      "hit_at_5": 1.0
+    },
+    {
+      "method": "operational_id_overlap",
+      "n": 4,
+      "mrr_at_5": 0.6875,
+      "hit_at_5": 1.0
+    },
+    {
+      "method": "opaque_id_order",
+      "n": 4,
+      "mrr_at_5": 0.4375,
+      "hit_at_5": 0.75
+    },
+    {
+      "method": "uniform_random_expected",
+      "n": 4,
+      "mrr_at_5": 0.3325148809523809,
+      "hit_at_5": 0.6919642857142857
+    }
+  ],
+  "queries": [
+    {
+      "query_id": "q101",
+      "case_id": "c101",
+      "candidate_count": 8,
+      "sufficient_count": 1,
+      "first_sufficient_rank": {
+        "bm25": 1,
+        "bge": 1,
+        "hybrid": 1,
+        "descending_token_length": null,
+        "ascending_token_length": 3,
+        "operational_id_overlap": 2,
+        "opaque_id_order": 4
+      }
+    },
+    {
+      "query_id": "q103",
+      "case_id": "c103",
+      "candidate_count": 8,
+      "sufficient_count": 2,
+      "first_sufficient_rank": {
+        "bm25": 4,
+        "bge": 2,
+        "hybrid": 3,
+        "descending_token_length": 1,
+        "ascending_token_length": 3,
+        "operational_id_overlap": 1,
+        "opaque_id_order": 2
+      }
+    },
+    {
+      "query_id": "q105",
+      "case_id": "c105",
+      "candidate_count": 8,
+      "sufficient_count": 1,
+      "first_sufficient_rank": {
+        "bm25": 4,
+        "bge": 2,
+        "hybrid": 3,
+        "descending_token_length": null,
+        "ascending_token_length": 3,
+        "operational_id_overlap": 4,
+        "opaque_id_order": null
+      }
+    },
+    {
+      "query_id": "q106",
+      "case_id": "c106",
+      "candidate_count": 8,
+      "sufficient_count": 1,
+      "first_sufficient_rank": {
+        "bm25": 1,
+        "bge": 1,
+        "hybrid": 1,
+        "descending_token_length": null,
+        "ascending_token_length": 3,
+        "operational_id_overlap": 1,
+        "opaque_id_order": 1
+      }
+    }
+  ],
+  "uncertainty": "No confidence intervals: this is a tiny exploratory development pilot."
+}

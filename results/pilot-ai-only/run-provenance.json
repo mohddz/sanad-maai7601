@@ -1,0 +1,54 @@
+{
+  "status": "exploratory AI-only",
+  "interpretation": "Exploratory AI-only pilot; not independent human validation",
+  "started_at_utc": "2026-12-07T17:34:54.637504+00:00",
+  "completed_at_utc": "2026-12-07T17:35:15.858192+00:00",
+  "elapsed_seconds": 21.2205387079739,
+  "timing_scope": "Freeze validation, local model loading, ranking and scoring; excludes output writes",
+  "timing_guarantee": false,
+  "python": "3.12.11",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "dependencies": {
+    "numpy": "2.5.5",
+    "torch": "2.15.0",
+    "transformers": "5.23.0",
+    "tokenizers": "0.23.3",
+    "pydantic": "2.14.3"
+  },
+  "freeze_sha256": "54306364fc9857d178921f4d3e50e98fd5bd780f66d1b889a03683f111d3ddc0",
+  "frozen_files": {
+    "data/benchmark-v2/ai-reviews/codex-original.csv": "182dff01a1480eb3944fa0df6b642be7f76736778c692e52a489640de2931c3c",
+    "data/benchmark-v2/ai-reviews/fable-independent.csv": "75d7df568f967b744adaf5b3d30731e91d009e46935d1de990a2ebed707fe051",
+    "data/benchmark-v2/ai-reviews/fable-review.json": "2d4cf8cb4b91a0bc985e5ed525f2d3af98bcf714c2257ae0a883f52b945c451f",
+    "data/benchmark-v2/ai-reviews/provenance.json": "0fb1a1228f56f7b19e1890a5c9d6fb8138ada83e0b8e8edc06fb4e01dd6381f5",
+    "data/benchmark-v2/pilot-adjudication.json": "d8c45d96f40f874fc7fdc99a53ded7449d352392d5e2cb05df636e23cf9c8d75",
+    "data/benchmark-v2/pilot-public.json": "80da353201d089944848989e06a1447859537b0e777806ef2148b2fcf1c03f8d",
+    "docs/pilot-ai-only-addendum.md": "d634b82cdfb1b3ffd1560df14850896c24eeb9712e15d3f9c7cb9de5dbc3f0cb",
+    "src/sanad/evaluation/diagnostics.py": "fdbd3e1a3893b0ec27888a3cecf3a5b8026ba1f5032923acc79ee1d3cb29d6c2",
+    "src/sanad/evaluation/pilot.py": "9411e2e1dac0e1fe53850d7c415c79a05bd5f117000f17b0dedd5aee136e9bd3",
+    "src/sanad/evaluation/pilot_run.py": "b0cbece2adda028200e9c089c0e128b638784988a49e2f2f0cf6dd6b7ca993a5",
+    "src/sanad/public.py": "74d470f57e6527e30d9f8b7be893ebace6975df49256db9e74ffcb0da057dc02",
+    "src/sanad/retrieval.py": "1d9d70903b9b3448d184d633257cc3fc7eb63633bb814fe3d4cd21fe81a8f594",
+    "uv.lock": "ced1811dbd6fe2ccf5968cb66c4da04ebf69fea0151a918112b93e854d7c9e1a"
+  },
+  "public_digest": "ff92e7303598d2c280c941bc705e00f07184248a5745ccab670152b868535054",
+  "methods": [
+    "bm25",
+    "bge",
+    "hybrid"
+  ],
+  "settings": {
+    "review_budget": 5,
+    "tie_breaker": "passage_id ascending",
+    "bm25": {
+      "k1": 1.2,
+      "b": 0.75
+    },
+    "bge": {
+      "model": "BAAI/bge-small-en-v1.5",
+      "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+      "query_prefix": "Represent this sentence for searching relevant passages: "
+    },
+    "rrf_constant": 60
+  }
+}
