@@ -68,10 +68,13 @@ def analyze_ties(public: PublicBundle, labels: PilotLabels, run: Run, metadata: 
     return {
         "status": "Post hoc exact tie expectation, not a new ranker run or primary result",
         "public_digest": public.digest(),
-        "definition": "Hold identifier-overlap scores fixed; uniformly permute within each tied score group",
+        "definition": (
+            "Hold identifier-overlap scores fixed; uniformly permute within each tied score group"
+        ),
         "interpretation": (
             "Identifier and opaque-order controls share a tie-breaker and are not independent. "
-            "This calculation does not replace frozen deterministic rankings or validate ID randomness."
+            "This calculation does not replace frozen deterministic rankings "
+            "or validate ID randomness."
         ),
         "summary": summary,
         "queries": rows,
