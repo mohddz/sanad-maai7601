@@ -1,0 +1,200 @@
+{
+  "status": "Post hoc exact tie expectation, not a new ranker run or primary result",
+  "public_digest": "c086e3c0926f40b32a5458db3e69134bfe7831eee9756e0d239ace5f022f47d5",
+  "definition": "Hold identifier-overlap scores fixed; uniformly permute within each tied score group",
+  "interpretation": "Identifier and opaque-order controls share a tie-breaker and are not independent. This calculation does not replace frozen deterministic rankings or validate ID randomness.",
+  "summary": [
+    {
+      "wording": "operational",
+      "n": 8,
+      "opaque_gold_first_count": 5,
+      "id_random_tie_expected_mrr_at_5": 0.2746780303030303,
+      "id_random_tie_expected_hit_at_5": 0.5738636363636364
+    },
+    {
+      "wording": "ordinary-language",
+      "n": 8,
+      "opaque_gold_first_count": 5,
+      "id_random_tie_expected_mrr_at_5": 0.2746780303030303,
+      "id_random_tie_expected_hit_at_5": 0.5738636363636364
+    }
+  ],
+  "queries": [
+    {
+      "query_id": "q_760e091c8ae543",
+      "case_id": "c_639df41e626d",
+      "wording": "operational",
+      "bucket_size": 11,
+      "gold_in_bucket": 1,
+      "higher_score_negatives": 0,
+      "opaque_first_is_sufficient": true,
+      "expected_mrr_at_5": 0.20757575757575758,
+      "expected_hit_at_5": 0.4545454545454546
+    },
+    {
+      "query_id": "q_19b6a70bc6e44d",
+      "case_id": "c_639df41e626d",
+      "wording": "ordinary-language",
+      "bucket_size": 11,
+      "gold_in_bucket": 1,
+      "higher_score_negatives": 0,
+      "opaque_first_is_sufficient": true,
+      "expected_mrr_at_5": 0.20757575757575758,
+      "expected_hit_at_5": 0.4545454545454546
+    },
+    {
+      "query_id": "q_a3fa3c62753f48",
+      "case_id": "c_d44a896fc6af",
+      "wording": "operational",
+      "bucket_size": 10,
+      "gold_in_bucket": 1,
+      "higher_score_negatives": 0,
+      "opaque_first_is_sufficient": false,
+      "expected_mrr_at_5": 0.22833333333333333,
+      "expected_hit_at_5": 0.5
+    },
+    {
+      "query_id": "q_9b8305ac76944e",
+      "case_id": "c_0e9abd814823",
+      "wording": "operational",
+      "bucket_size": 10,
+      "gold_in_bucket": 1,
+      "higher_score_negatives": 0,
+      "opaque_first_is_sufficient": true,
+      "expected_mrr_at_5": 0.22833333333333333,
+      "expected_hit_at_5": 0.5
+    },
+    {
+      "query_id": "q_a3fabd8645794c",
+      "case_id": "c_e9ae17ce7647",
+      "wording": "ordinary-language",
+      "bucket_size": 11,
+      "gold_in_bucket": 2,
+      "higher_score_negatives": 0,
+      "opaque_first_is_sufficient": true,
+      "expected_mrr_at_5": 0.3657575757575757,
+      "expected_hit_at_5": 0.7272727272727273
+    },
+    {
+      "query_id": "q_7fed1c1395a647",
+      "case_id": "c_65593a44d7f3",
+      "wording": "ordinary-language",
+      "bucket_size": 10,
+      "gold_in_bucket": 1,
+      "higher_score_negatives": 0,
+      "opaque_first_is_sufficient": true,
+      "expected_mrr_at_5": 0.22833333333333333,
+      "expected_hit_at_5": 0.5
+    },
+    {
+      "query_id": "q_ad435e3a3eee4d",
+      "case_id": "c_e9ae17ce7647",
+      "wording": "operational",
+      "bucket_size": 11,
+      "gold_in_bucket": 2,
+      "higher_score_negatives": 0,
+      "opaque_first_is_sufficient": true,
+      "expected_mrr_at_5": 0.3657575757575757,
+      "expected_hit_at_5": 0.7272727272727273
+    },
+    {
+      "query_id": "q_8cb28756772745",
+      "case_id": "c_d41c8336e869",
+      "wording": "operational",
+      "bucket_size": 11,
+      "gold_in_bucket": 2,
+      "higher_score_negatives": 0,
+      "opaque_first_is_sufficient": true,
+      "expected_mrr_at_5": 0.3657575757575757,
+      "expected_hit_at_5": 0.7272727272727273
+    },
+    {
+      "query_id": "q_659c86b915834e",
+      "case_id": "c_65593a44d7f3",
+      "wording": "operational",
+      "bucket_size": 10,
+      "gold_in_bucket": 1,
+      "higher_score_negatives": 0,
+      "opaque_first_is_sufficient": true,
+      "expected_mrr_at_5": 0.22833333333333333,
+      "expected_hit_at_5": 0.5
+    },
+    {
+      "query_id": "q_2d9eef339a6e48",
+      "case_id": "c_d41c8336e869",
+      "wording": "ordinary-language",
+      "bucket_size": 11,
+      "gold_in_bucket": 2,
+      "higher_score_negatives": 0,
+      "opaque_first_is_sufficient": true,
+      "expected_mrr_at_5": 0.3657575757575757,
+      "expected_hit_at_5": 0.7272727272727273
+    },
+    {
+      "query_id": "q_cd6c9515318646",
+      "case_id": "c_7390d9734d8e",
+      "wording": "ordinary-language",
+      "bucket_size": 11,
+      "gold_in_bucket": 2,
+      "higher_score_negatives": 0,
+      "opaque_first_is_sufficient": false,
+      "expected_mrr_at_5": 0.3657575757575757,
+      "expected_hit_at_5": 0.7272727272727273
+    },
+    {
+      "query_id": "q_831c9cccf2aa4c",
+      "case_id": "c_0e9abd814823",
+      "wording": "ordinary-language",
+      "bucket_size": 10,
+      "gold_in_bucket": 1,
+      "higher_score_negatives": 0,
+      "opaque_first_is_sufficient": true,
+      "expected_mrr_at_5": 0.22833333333333333,
+      "expected_hit_at_5": 0.5
+    },
+    {
+      "query_id": "q_048e12d5f3e645",
+      "case_id": "c_421d09346716",
+      "wording": "operational",
+      "bucket_size": 11,
+      "gold_in_bucket": 1,
+      "higher_score_negatives": 0,
+      "opaque_first_is_sufficient": false,
+      "expected_mrr_at_5": 0.20757575757575758,
+      "expected_hit_at_5": 0.4545454545454546
+    },
+    {
+      "query_id": "q_957b77d1521542",
+      "case_id": "c_d44a896fc6af",
+      "wording": "ordinary-language",
+      "bucket_size": 10,
+      "gold_in_bucket": 1,
+      "higher_score_negatives": 0,
+      "opaque_first_is_sufficient": false,
+      "expected_mrr_at_5": 0.22833333333333333,
+      "expected_hit_at_5": 0.5
+    },
+    {
+      "query_id": "q_70247aeec8444a",
+      "case_id": "c_7390d9734d8e",
+      "wording": "operational",
+      "bucket_size": 11,
+      "gold_in_bucket": 2,
+      "higher_score_negatives": 0,
+      "opaque_first_is_sufficient": false,
+      "expected_mrr_at_5": 0.3657575757575757,
+      "expected_hit_at_5": 0.7272727272727273
+    },
+    {
+      "query_id": "q_6521a39713e044",
+      "case_id": "c_421d09346716",
+      "wording": "ordinary-language",
+      "bucket_size": 11,
+      "gold_in_bucket": 1,
+      "higher_score_negatives": 0,
+      "opaque_first_is_sufficient": false,
+      "expected_mrr_at_5": 0.20757575757575758,
+      "expected_hit_at_5": 0.4545454545454546
+    }
+  ]
+}

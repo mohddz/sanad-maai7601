@@ -45,3 +45,15 @@ uv run --locked python -m sanad.evaluation.pilot_run --public data/prospective-a
 ```
 
 Then run the stress scorer on `runs/stress-reproduction/raw/rankings.json`. The output folder must be new. No parameter selection is allowed. The runner validates every frozen file before model construction; accompanying source/metadata never enters the ranker. The strict labels are AI judgments; independent human validation was unavailable.
+
+## Post hoc tie-break interpretation
+
+`id-tie-audit.json` holds identifier scores fixed and calculates the exact expected first-sufficient rank under uniform ordering within each score tie. Ordinary-language expected MRR@5 is 0.274678 and expected Hit@5 is 0.573864, compared with the frozen deterministic ID-control values 0.691667 and 0.875. Opaque citation order puts support first on five of eight incidents. The two controls therefore share a favourable tie-break and are not independent shortcut findings. Neither original deterministic row is changed.
+
+`data/prospective-ai-audit/id-provenance.json` records the author's subsequent account: IDs came from truncated `uuid.uuid4()` calls without label inputs, after prose and intentions were written. A seeded RNG shuffled the completed cases/queries, not IDs. No generator script or entropy state was saved; the account is self-attested. The favourable ordering remains unexplained. No anomaly probability, selection allegation or confirmatory randomness claim is asserted. IDs must not be regenerated after seeing this diagnostic.
+
+Reproduce without retrieval:
+
+```bash
+uv run --locked python -m sanad.evaluation.tie_audit --public data/prospective-ai-audit/public.json --labels data/prospective-ai-audit/adjudication.json --rankings results/prospective-ai-audit/raw/rankings.json --metadata data/prospective-ai-audit/collection-metadata.json --out runs/id-ties.json
+```

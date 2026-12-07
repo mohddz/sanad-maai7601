@@ -1,0 +1,15 @@
+{
+  "status": "Post hoc author account from original authoring transcript; not independently verified or a reproducible entropy record",
+  "reported_by": "Fresh audit author agent, without reading scores/reviews during clarification",
+  "assignment_timing": "After outlines, support intentions and prose were written; IDs assigned before reviewers or retrieval",
+  "case_id_expression": "'c_' + uuid.uuid4().hex[:12]",
+  "base_incident_id_expression": "'b_' + uuid.uuid4().hex[:12]",
+  "passage_id_expression": "'p_' + uuid.uuid4().hex[:14]",
+  "query_id_expression": "'q_' + uuid.uuid4().hex[:14]",
+  "order": "Outline order; case/base first, passages in source-record order, operational then ordinary-language queries; intended support indices mapped afterward",
+  "uuid_seed_or_input_strings": null,
+  "public_list_shuffle": "random.Random(620731), shuffled completed cases then queries; not used for IDs",
+  "saved_generator_script": false,
+  "saved_entropy_state": false,
+  "limitations": "No committed artifact recreates these UUIDs. Public frozen IDs reproduce scoring, not the ID-generation event. Favourable citation-order performance is not explained or validated by this self-report. No IDs or records were changed after scores."
+}
