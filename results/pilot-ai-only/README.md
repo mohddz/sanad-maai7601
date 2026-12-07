@@ -31,3 +31,9 @@ uv run --locked python -m sanad.evaluation.pilot_run --public data/benchmark-v2/
 ```
 
 The output folder must not contain previous artifacts. The runner checks every frozen file and unchanged settings before loading BGE and records actual runtime versions and times. Reproduction after publication is allowed; no result-dependent model selection is permitted. Some platforms can change floating-point scores; compare ranked citations and metrics and report any difference. This run used Python 3.12.11 with the exact dependencies in the saved provenance. An explicit `PYTHONPATH=src` prefix works around this machine's intermittent editable-package hidden-file issue.
+
+## Review artifact availability and identifier-control limits
+
+The historical review records mention `runs/review/pilot-agent-review.csv` and `runs/review/pilot-fable-independent.csv`. Their byte-identical published copies are `data/benchmark-v2/ai-reviews/codex-original.csv` and `fable-independent.csv`; provenance hashes identify the same bytes. The provisional AI-author expectations are now published as `data/benchmark-v2/pilot-author-labels.json`, preserving their original non-gold status. Final adjudicated labels remain separate and frozen.
+
+Every sufficient pilot passage names the target operational identifier. Each answerable query has only four or five ID-matching candidates, so the ID-only rule guarantees Hit@5 on these four questions. Its reciprocal-rank value additionally depends on opaque-ID tie-breaking; it is not a semantic baseline or evidence that relevance ordering has been learned. A reviewer also noticed a target-ID-plus-causal-word cue after seeing this tiny packet and its labels; this is a fitted post hoc observation, not an independently validated rule.

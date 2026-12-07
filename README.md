@@ -6,6 +6,12 @@ Sanad helps an after-action reviewer locate passages about a particular request 
 
 The island simulator supplies background events. The benchmark adds authored dispatch, handover and field entries that make the mechanism observable. Evidence is judged by the visible text. Private simulator state and relevance labels stay out of the rankers. See the [evidence pilot](docs/evidence-pilot.md) and [benchmark data card](data/benchmark/README.md).
 
+## Interpretation and validity audit
+
+The original comparison is descriptive within a small synthetic benchmark, not evidence of explanation recognition or real-world benefit. A post hoc audit found the designated support uniquely longest in every answerable case; query-blind longest-passage ranking scores MRR@5 = 1.000. Candidate windows were also selected around a simulator-truth target. See the [reproducible audit](results/audit/README.md).
+
+A separate [AI-only exploratory development pilot](results/pilot-ai-only/README.md) uses explicit pair judgments and preserved cross-model reviews. It has four answerable questions, no human validation, and a competitive identifier-only control. It is not a new held-out test. The original data and primary results remain unchanged.
+
 ## Reproduce the experiment
 
 From the repository root, use Python 3.12 and [uv](https://docs.astral.sh/uv/). The BGE model downloads on first use. Its [revision](https://huggingface.co/BAAI/bge-small-en-v1.5/tree/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a) is pinned in the code.

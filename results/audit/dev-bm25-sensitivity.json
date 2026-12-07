@@ -1,0 +1,79 @@
+{
+  "analysis": "post_hoc_bm25_length_normalization_sensitivity",
+  "status": "Descriptive post-hoc sensitivity only; not retuning, a new held-out test, or a replacement freeze.",
+  "dataset": "sanad-evidence-v1",
+  "split": "dev",
+  "public_digest": "d3ddbe25c7edb280ad32890e4d893500ca6e9c502ea9ed9acc2655a27c0e0f41",
+  "review_budget": 5,
+  "tie_breaker": "passage_id ascending",
+  "tokenizer": "Existing TOKEN on casefolded text",
+  "implementation": "Original BM25 class; b=0 sets index.norm to constant k1 per passage, leaving k1, IDF, tokenization and ties unchanged.",
+  "results": [
+    {
+      "k1": 1.2,
+      "b": 0.75,
+      "summary": [
+        {
+          "method": "bm25",
+          "wording": "operational",
+          "n": 12,
+          "mrr_at_5": 0.5652777777777778,
+          "hit_at_5": 0.9166666666666666
+        },
+        {
+          "method": "bm25",
+          "wording": "paraphrase",
+          "n": 12,
+          "mrr_at_5": 0.7083333333333334,
+          "hit_at_5": 0.9166666666666666
+        }
+      ],
+      "no_evidence_queries": 0
+    },
+    {
+      "k1": 1.2,
+      "b": 0.0,
+      "summary": [
+        {
+          "method": "bm25",
+          "wording": "operational",
+          "n": 12,
+          "mrr_at_5": 0.7361111111111112,
+          "hit_at_5": 1
+        },
+        {
+          "method": "bm25",
+          "wording": "paraphrase",
+          "n": 12,
+          "mrr_at_5": 0.875,
+          "hit_at_5": 1
+        }
+      ],
+      "no_evidence_queries": 0
+    }
+  ],
+  "passage_token_lengths": {
+    "sufficient": {
+      "n": 12,
+      "min": 22,
+      "max": 32,
+      "mean": 27.5
+    },
+    "insufficient": {
+      "n": 308,
+      "min": 4,
+      "max": 20,
+      "mean": 8.142857142857142
+    },
+    "grouping": "Each passage once per public case; gold union across question variants"
+  },
+  "cases": {
+    "total": 12,
+    "answerable": 12,
+    "no_evidence": 0,
+    "unique_longest_is_sufficient": 12,
+    "grouping": "Public case; gold IDs unioned across its question variants",
+    "mixed_answerability_cases": 0
+  },
+  "interpretation": "Any change diagnoses sensitivity to length normalization; it does not validate the benchmark or establish generalization."
+}

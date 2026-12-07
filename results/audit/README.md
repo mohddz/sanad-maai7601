@@ -19,3 +19,13 @@ This cue limits what retrieval success establishes. Equal inputs make the origin
 `dev-summary.json` preserves the existing development aggregate metrics. Its public digest must match `dev-diagnostics.json`; its values are not a new ranking run. Development paraphrase MRR@5 was 0.708 BM25, 0.347 BGE, 0.489 fusion. All methods scored higher on paraphrased questions than operational questions in both splits. Paraphrases were not demonstrably a harder lexical condition.
 
 The incident-level bootstrap is conditional on a small set of authored styles. Its uncertainty does not cover transfer to independent authors, corpora or annotation practices. Human validation is pending; prospective v2 materials must not be described as an evaluated dataset.
+
+## Post hoc BM25 normalization sensitivity
+
+`sensitivity.py` reuses the original BM25 implementation, keeping k1, IDF, tokenization and tie-breaking fixed. It separately compares the original b=0.75 to b=0 (constant normalization k1), without editing or replacing the frozen ranker/settings/results. On test paraphrases, MRR@5 changes from 0.651 to 0.826; operational MRR@5 changes from 0.510 to 0.771. This supports the concern that passage length affects the original comparison. It is an exploratory sensitivity, not validation of explanation recognition or a development-selected improvement. No fusion or BGE rerun was selected to exploit this result.
+
+```bash
+uv run --locked python -m sanad.evaluation.sensitivity --public runs/benchmark/test/public.json --gold runs/benchmark/test/gold.json --out runs/benchmark/test/sensitivity.json
+```
+
+Development and test aggregates are saved separately. The original b=0.75 rows reproduce the saved BM25 summaries; all primary results remain unchanged.

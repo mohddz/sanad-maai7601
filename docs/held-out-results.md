@@ -1,5 +1,7 @@
 # Held-out retrieval results
 
+**Post hoc validity caveat.** The [shortcut audit](../results/audit/README.md) found that query-blind passage length perfectly identifies the designated support in all answerable v1 cases. These results are a descriptive method comparison within prepared synthetic windows; they do not establish explanation-sensitive retrieval. The [AI-only development pilot](../results/pilot-ai-only/README.md) is separate, exploratory and not human validated. Original metrics and rankings below remain unchanged.
+
 The comparison asked whether equal-weight fusion of BM25 and BGE moved sufficient passages earlier than BM25 when reviewers paraphrased their questions. BM25 led on the primary metric. The experiment used the [frozen benchmark and settings](../data/benchmark/frozen.json) and verified the hashes and run settings against that record.
 
 | Method | Paraphrase MRR@5 | Paraphrase Hit@5 | Operational MRR@5 | Operational Hit@5 |

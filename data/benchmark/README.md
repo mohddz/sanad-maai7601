@@ -2,6 +2,10 @@
 
 This is a controlled synthetic passage retrieval benchmark. It measures how early a retriever surfaces a record that answers an investigator's question about a specific operational outcome. Each case belongs to one English flood exercise.
 
+## Post hoc validity finding
+
+The [audit](../../results/audit/README.md) found that the designated support is uniquely longest in all 12 development and 24 answerable test cases. Descending passage length alone yields MRR@5 = 1.000. Simulator truth also selects the affected dispatch before candidate-window construction. These data support a descriptive comparison within prepared synthetic collections; retrieval success cannot establish explanation recognition independently of length, authoring style or target-window selection. Original source data and results are unchanged. A separate AI-only development pilot does not constitute a replacement held-out test or human validation.
+
 ## Source and preparation
 
 - [cases.yaml](cases.yaml) specifies the authored questions, support entries, distractors, seeds and scenario families. The entries and evidence labels were developed with AI assistance. They describe simulated incidents and should be treated as synthetic records.

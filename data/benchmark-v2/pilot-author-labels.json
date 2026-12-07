@@ -1,0 +1,293 @@
+{
+  "status": "AI-authored provisional author expectations; NOT human judgments or adjudicated gold",
+  "items": [
+    {
+      "query_id": "q101",
+      "case_id": "c101",
+      "passage_id": "2e2df16f7851fb79",
+      "author_proposed_sufficiency": "insufficient"
+    },
+    {
+      "query_id": "q101",
+      "case_id": "c101",
+      "passage_id": "df4d21693cc62771",
+      "author_proposed_sufficiency": "insufficient"
+    },
+    {
+      "query_id": "q101",
+      "case_id": "c101",
+      "passage_id": "071f563a22354f98",
+      "author_proposed_sufficiency": "insufficient"
+    },
+    {
+      "query_id": "q101",
+      "case_id": "c101",
+      "passage_id": "7a7f291b2571c12b",
+      "author_proposed_sufficiency": "insufficient"
+    },
+    {
+      "query_id": "q101",
+      "case_id": "c101",
+      "passage_id": "bc987e48d5f9727e",
+      "author_proposed_sufficiency": "insufficient"
+    },
+    {
+      "query_id": "q101",
+      "case_id": "c101",
+      "passage_id": "52442057e5784f54",
+      "author_proposed_sufficiency": "sufficient"
+    },
+    {
+      "query_id": "q101",
+      "case_id": "c101",
+      "passage_id": "0efc3e24c84401f0",
+      "author_proposed_sufficiency": "insufficient"
+    },
+    {
+      "query_id": "q101",
+      "case_id": "c101",
+      "passage_id": "7a855050ab6c3c27",
+      "author_proposed_sufficiency": "insufficient"
+    },
+    {
+      "query_id": "q102",
+      "case_id": "c102",
+      "passage_id": "025567d2167c2bc3",
+      "author_proposed_sufficiency": "insufficient"
+    },
+    {
+      "query_id": "q102",
+      "case_id": "c102",
+      "passage_id": "35451354b04a4c9f",
+      "author_proposed_sufficiency": "insufficient"
+    },
+    {
+      "query_id": "q102",
+      "case_id": "c102",
+      "passage_id": "e2a39dd006470519",
+      "author_proposed_sufficiency": "insufficient"
+    },
+    {
+      "query_id": "q102",
+      "case_id": "c102",
+      "passage_id": "aa0e393c0629b537",
+      "author_proposed_sufficiency": "insufficient"
+    },
+    {
+      "query_id": "q102",
+      "case_id": "c102",
+      "passage_id": "5adc83376276b898",
+      "author_proposed_sufficiency": "insufficient"
+    },
+    {
+      "query_id": "q102",
+      "case_id": "c102",
+      "passage_id": "660ffbe4ae0a39a1",
+      "author_proposed_sufficiency": "insufficient"
+    },
+    {
+      "query_id": "q102",
+      "case_id": "c102",
+      "passage_id": "2dd8ba366b7284a2",
+      "author_proposed_sufficiency": "insufficient"
+    },
+    {
+      "query_id": "q102",
+      "case_id": "c102",
+      "passage_id": "14a1c0c474cb8741",
+      "author_proposed_sufficiency": "insufficient"
+    },
+    {
+      "query_id": "q103",
+      "case_id": "c103",
+      "passage_id": "77e6f8a7eb13b870",
+      "author_proposed_sufficiency": "sufficient"
+    },
+    {
+      "query_id": "q103",
+      "case_id": "c103",
+      "passage_id": "5707bcea9b6d6345",
+      "author_proposed_sufficiency": "insufficient"
+    },
+    {
+      "query_id": "q103",
+      "case_id": "c103",
+      "passage_id": "c24be00d13a5349a",
+      "author_proposed_sufficiency": "sufficient"
+    },
+    {
+      "query_id": "q103",
+      "case_id": "c103",
+      "passage_id": "bef6e8d0c4314591",
+      "author_proposed_sufficiency": "insufficient"
+    },
+    {
+      "query_id": "q103",
+      "case_id": "c103",
+      "passage_id": "f92111c35f95aa4b",
+      "author_proposed_sufficiency": "insufficient"
+    },
+    {
+      "query_id": "q103",
+      "case_id": "c103",
+      "passage_id": "de3478f7140be0a6",
+      "author_proposed_sufficiency": "insufficient"
+    },
+    {
+      "query_id": "q103",
+      "case_id": "c103",
+      "passage_id": "b6095decb6bc94c4",
+      "author_proposed_sufficiency": "insufficient"
+    },
+    {
+      "query_id": "q103",
+      "case_id": "c103",
+      "passage_id": "f3d2cf649dcf1dc0",
+      "author_proposed_sufficiency": "insufficient"
+    },
+    {
+      "query_id": "q104",
+      "case_id": "c104",
+      "passage_id": "1953d65254454d58",
+      "author_proposed_sufficiency": "insufficient"
+    },
+    {
+      "query_id": "q104",
+      "case_id": "c104",
+      "passage_id": "9e55f256f5e4e6e1",
+      "author_proposed_sufficiency": "insufficient"
+    },
+    {
+      "query_id": "q104",
+      "case_id": "c104",
+      "passage_id": "b592b39092147902",
+      "author_proposed_sufficiency": "insufficient"
+    },
+    {
+      "query_id": "q104",
+      "case_id": "c104",
+      "passage_id": "fd575261b87e6237",
+      "author_proposed_sufficiency": "insufficient"
+    },
+    {
+      "query_id": "q104",
+      "case_id": "c104",
+      "passage_id": "5158f1d8c0968320",
+      "author_proposed_sufficiency": "insufficient"
+    },
+    {
+      "query_id": "q104",
+      "case_id": "c104",
+      "passage_id": "50247469e404801c",
+      "author_proposed_sufficiency": "insufficient"
+    },
+    {
+      "query_id": "q104",
+      "case_id": "c104",
+      "passage_id": "f527bd76ed0ee1bf",
+      "author_proposed_sufficiency": "insufficient"
+    },
+    {
+      "query_id": "q104",
+      "case_id": "c104",
+      "passage_id": "fbccde1e871b8db8",
+      "author_proposed_sufficiency": "insufficient"
+    },
+    {
+      "query_id": "q105",
+      "case_id": "c105",
+      "passage_id": "d526c83d38510fac",
+      "author_proposed_sufficiency": "sufficient"
+    },
+    {
+      "query_id": "q105",
+      "case_id": "c105",
+      "passage_id": "da19981287dc242a",
+      "author_proposed_sufficiency": "sufficient"
+    },
+    {
+      "query_id": "q105",
+      "case_id": "c105",
+      "passage_id": "766bad7361ecc818",
+      "author_proposed_sufficiency": "insufficient"
+    },
+    {
+      "query_id": "q105",
+      "case_id": "c105",
+      "passage_id": "d59853838572f51c",
+      "author_proposed_sufficiency": "insufficient"
+    },
+    {
+      "query_id": "q105",
+      "case_id": "c105",
+      "passage_id": "316deb5411b1ce96",
+      "author_proposed_sufficiency": "insufficient"
+    },
+    {
+      "query_id": "q105",
+      "case_id": "c105",
+      "passage_id": "8fcf1e088ea1ee6d",
+      "author_proposed_sufficiency": "insufficient"
+    },
+    {
+      "query_id": "q105",
+      "case_id": "c105",
+      "passage_id": "18a8f3931af0ff88",
+      "author_proposed_sufficiency": "insufficient"
+    },
+    {
+      "query_id": "q105",
+      "case_id": "c105",
+      "passage_id": "6552cc2acf54c426",
+      "author_proposed_sufficiency": "insufficient"
+    },
+    {
+      "query_id": "q106",
+      "case_id": "c106",
+      "passage_id": "ecffa00548988d16",
+      "author_proposed_sufficiency": "insufficient"
+    },
+    {
+      "query_id": "q106",
+      "case_id": "c106",
+      "passage_id": "851bed954e7bf781",
+      "author_proposed_sufficiency": "insufficient"
+    },
+    {
+      "query_id": "q106",
+      "case_id": "c106",
+      "passage_id": "cfacbfbf495c119b",
+      "author_proposed_sufficiency": "insufficient"
+    },
+    {
+      "query_id": "q106",
+      "case_id": "c106",
+      "passage_id": "d9c21521c398cbd6",
+      "author_proposed_sufficiency": "insufficient"
+    },
+    {
+      "query_id": "q106",
+      "case_id": "c106",
+      "passage_id": "28ee9ef5d017a361",
+      "author_proposed_sufficiency": "sufficient"
+    },
+    {
+      "query_id": "q106",
+      "case_id": "c106",
+      "passage_id": "c82e8e260531c7ef",
+      "author_proposed_sufficiency": "insufficient"
+    },
+    {
+      "query_id": "q106",
+      "case_id": "c106",
+      "passage_id": "89ecaa69c485440a",
+      "author_proposed_sufficiency": "insufficient"
+    },
+    {
+      "query_id": "q106",
+      "case_id": "c106",
+      "passage_id": "cd20fcca16e01943",
+      "author_proposed_sufficiency": "insufficient"
+    }
+  ]
+}
