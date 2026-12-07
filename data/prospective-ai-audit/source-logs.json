@@ -1,0 +1,2511 @@
+{
+  "format_version": 1,
+  "collection": "Prospective AI-only synthetic flood-exercise stress audit",
+  "provenance": {
+    "author": "AI author session",
+    "human_authored": false,
+    "real_records": false,
+    "author_context": "Read only docs/prospective-ai-audit-protocol.md; did not inspect earlier examples, data, labels, scores, reviews or ranker output.",
+    "creation_date": "2026-12-07",
+    "timezone": "Asia/Dubai",
+    "method": "Incident outlines, named visible anchors and whole-incident record length/style plans fixed before source prose. Source messages independently authored from those outlines; window extraction uses time only."
+  },
+  "incidents": [
+    {
+      "base_incident_id": "b_534d4630d5d6",
+      "case_id": "c_1d20db1385e7",
+      "synthetic": true,
+      "outline_fixed_before_messages": {
+        "mechanism": "inventory",
+        "request": "QF-247",
+        "date": "2026-11-02",
+        "anchor": "14:10",
+        "event": "Release of 30 of 60 requested blanket packs",
+        "summary": "A ferry landing requests sixty blanket packs. A half load leaves; the record never supplies the reason for its quantity. A gate delay and a missing receipt concern other outcomes for this request.",
+        "record_plan": [
+          {
+            "source_sequence": 1,
+            "planned_prose_length": "short",
+            "planned_style": "dispatch entry"
+          },
+          {
+            "source_sequence": 2,
+            "planned_prose_length": "medium",
+            "planned_style": "handover note"
+          },
+          {
+            "source_sequence": 3,
+            "planned_prose_length": "long",
+            "planned_style": "desk note"
+          },
+          {
+            "source_sequence": 4,
+            "planned_prose_length": "short",
+            "planned_style": "radio transcription"
+          },
+          {
+            "source_sequence": 5,
+            "planned_prose_length": "medium",
+            "planned_style": "dispatch entry"
+          },
+          {
+            "source_sequence": 6,
+            "planned_prose_length": "short",
+            "planned_style": "handover note"
+          },
+          {
+            "source_sequence": 7,
+            "planned_prose_length": "medium",
+            "planned_style": "desk note"
+          },
+          {
+            "source_sequence": 8,
+            "planned_prose_length": "short",
+            "planned_style": "radio transcription"
+          },
+          {
+            "source_sequence": 9,
+            "planned_prose_length": "short",
+            "planned_style": "dispatch entry"
+          },
+          {
+            "source_sequence": 10,
+            "planned_prose_length": "medium",
+            "planned_style": "handover note"
+          },
+          {
+            "source_sequence": 11,
+            "planned_prose_length": "long",
+            "planned_style": "desk note"
+          },
+          {
+            "source_sequence": 12,
+            "planned_prose_length": "short",
+            "planned_style": "radio transcription"
+          },
+          {
+            "source_sequence": 13,
+            "planned_prose_length": "medium",
+            "planned_style": "dispatch entry"
+          },
+          {
+            "source_sequence": 14,
+            "planned_prose_length": "short",
+            "planned_style": "handover note"
+          },
+          {
+            "source_sequence": 15,
+            "planned_prose_length": "medium",
+            "planned_style": "desk note"
+          },
+          {
+            "source_sequence": 16,
+            "planned_prose_length": "short",
+            "planned_style": "radio transcription"
+          }
+        ],
+        "anchor_chosen_before_messages": true,
+        "anchor_timestamp": "2026-11-02T14:10:00+04:00",
+        "anchor_record_id": "p_19554e80127640",
+        "anchor_request": "QF-247"
+      },
+      "records": [
+        {
+          "source_sequence": 1,
+          "record_id": "p_4fec5ca19b4d46",
+          "timestamp": "2026-11-02T11:44:00+04:00",
+          "actor": "Ferry Liaison",
+          "prose": "QF-247 opened for sixty blanket packs at Ferry Landing. A passenger count is being checked."
+        },
+        {
+          "source_sequence": 2,
+          "record_id": "p_9ad4453030e943",
+          "timestamp": "2026-11-02T12:12:00+04:00",
+          "actor": "Store Desk",
+          "prose": "QF-247 is on the afternoon board for sixty blanket packs. Please use the landing name, not the old boathouse name, on the transfer slip."
+        },
+        {
+          "source_sequence": 3,
+          "record_id": "p_9d5eed93c23046",
+          "timestamp": "2026-11-02T12:29:00+04:00",
+          "actor": "Dispatch",
+          "prose": "The forklift aisle at the west shed is being cleaned after a pallet of bottled water split during the exercise. Keep foot traffic behind the cones until the store lead reopens it. This applies to staff collecting stationery as well as loading teams. The east door remains available, the first-aid box has moved to the desk, and the damaged pallet has already been photographed for the exercise log."
+        },
+        {
+          "source_sequence": 4,
+          "record_id": "p_0e0071d1d21f48",
+          "timestamp": "2026-11-02T12:46:00+04:00",
+          "actor": "Ferry Liaison",
+          "prose": "QF-247: the landing reports that the waiting group is cold."
+        },
+        {
+          "source_sequence": 5,
+          "record_id": "p_daaaf86e24624f",
+          "timestamp": "2026-11-02T13:07:00+04:00",
+          "actor": "Dispatch",
+          "prose": "QF-247 departure is delayed because the assigned driver is at the gate correcting an expired visitor pass. The vehicle is still in its marked space; no load has left."
+        },
+        {
+          "source_sequence": 6,
+          "record_id": "p_9794546fbf444a",
+          "timestamp": "2026-11-02T13:22:00+04:00",
+          "actor": "Store Desk",
+          "prose": "LG-112 can receive only ten blanket packs because its remaining packs are wet."
+        },
+        {
+          "source_sequence": 7,
+          "record_id": "p_0cd83e72710d41",
+          "timestamp": "2026-11-02T13:39:00+04:00",
+          "actor": "Ferry Liaison",
+          "prose": "For QF-247, keep the signed receipt with the driver. The landing printer is offline, so a paper receipt will be used there rather than a printed copy."
+        },
+        {
+          "source_sequence": 8,
+          "record_id": "p_445fdcf1e45149",
+          "timestamp": "2026-11-02T13:58:00+04:00",
+          "actor": "Store Desk",
+          "prose": "QF-247 transfer slip shows thirty blanket packs."
+        },
+        {
+          "source_sequence": 9,
+          "record_id": "p_19554e80127640",
+          "timestamp": "2026-11-02T14:10:00+04:00",
+          "actor": "Dispatch",
+          "prose": "QF-247 released: thirty blanket packs, against sixty requested. Van moving to Ferry Landing."
+        },
+        {
+          "source_sequence": 10,
+          "record_id": "p_ac767b6effbe47",
+          "timestamp": "2026-11-02T14:28:00+04:00",
+          "actor": "Ferry Liaison",
+          "prose": "QF-247 van has passed the market junction. The landing marshal asks for a call before the van reaches the bollards so the pedestrian lane can be opened."
+        },
+        {
+          "source_sequence": 11,
+          "record_id": "p_e92f6c9142c44f",
+          "timestamp": "2026-11-02T14:46:00+04:00",
+          "actor": "Dispatch",
+          "prose": "Handover for the western ferry sector: the floating walkway is in service and the exercise crew has fitted temporary handrails at the lower step. The reserve crew should use the upper access path when bringing refreshments. No change is requested to the passenger assembly area. The radio battery charger and spare tabards are in the control cabin, with a paper map under the lid of the equipment box."
+        },
+        {
+          "source_sequence": 12,
+          "record_id": "p_aa46e44a37c04a",
+          "timestamp": "2026-11-02T15:04:00+04:00",
+          "actor": "Store Desk",
+          "prose": "QF-247 receiving signature is still outstanding."
+        },
+        {
+          "source_sequence": 13,
+          "record_id": "p_058694d131d542",
+          "timestamp": "2026-11-02T15:29:00+04:00",
+          "actor": "Ferry Liaison",
+          "prose": "QF-247 receipt is late because the receiving marshal left the clipboard in the van. The driver has been asked to bring it to the control desk at the next stop."
+        },
+        {
+          "source_sequence": 14,
+          "record_id": "p_6686e3adf0ec4c",
+          "timestamp": "2026-11-02T15:51:00+04:00",
+          "actor": "Dispatch",
+          "prose": "QF-247 quantity remains thirty on the transfer board."
+        },
+        {
+          "source_sequence": 15,
+          "record_id": "p_541f762cf6ef43",
+          "timestamp": "2026-11-02T16:09:00+04:00",
+          "actor": "Store Desk",
+          "prose": "Evening handover: the QF-247 slip and the ferry receipt envelope are clipped together. The quantities have been transcribed exactly as shown. No other update to this request has reached this desk."
+        },
+        {
+          "source_sequence": 16,
+          "record_id": "p_04ef302ce06c4b",
+          "timestamp": "2026-11-02T16:33:00+04:00",
+          "actor": "Ferry Liaison",
+          "prose": "Ferry Landing closes the receiving point for the exercise."
+        }
+      ]
+    },
+    {
+      "base_incident_id": "b_d416718b3151",
+      "case_id": "c_0af9de34c753",
+      "synthetic": true,
+      "outline_fixed_before_messages": {
+        "mechanism": "inventory",
+        "request": "MN-583",
+        "date": "2026-11-03",
+        "anchor": "09:35",
+        "event": "Release of 18 of 24 drinking-water cases",
+        "summary": "The store has twenty-four water cases, but six have failed seal inspection. Eighteen leave. Other notes explain the request's late van and delayed receipt, while a different request has a count discrepancy.",
+        "record_plan": [
+          {
+            "source_sequence": 1,
+            "planned_prose_length": "short",
+            "planned_style": "handover note"
+          },
+          {
+            "source_sequence": 2,
+            "planned_prose_length": "long",
+            "planned_style": "desk note"
+          },
+          {
+            "source_sequence": 3,
+            "planned_prose_length": "short",
+            "planned_style": "radio transcription"
+          },
+          {
+            "source_sequence": 4,
+            "planned_prose_length": "medium",
+            "planned_style": "dispatch entry"
+          },
+          {
+            "source_sequence": 5,
+            "planned_prose_length": "medium",
+            "planned_style": "handover note"
+          },
+          {
+            "source_sequence": 6,
+            "planned_prose_length": "short",
+            "planned_style": "desk note"
+          },
+          {
+            "source_sequence": 7,
+            "planned_prose_length": "long",
+            "planned_style": "radio transcription"
+          },
+          {
+            "source_sequence": 8,
+            "planned_prose_length": "short",
+            "planned_style": "dispatch entry"
+          },
+          {
+            "source_sequence": 9,
+            "planned_prose_length": "medium",
+            "planned_style": "handover note"
+          },
+          {
+            "source_sequence": 10,
+            "planned_prose_length": "short",
+            "planned_style": "desk note"
+          },
+          {
+            "source_sequence": 11,
+            "planned_prose_length": "medium",
+            "planned_style": "radio transcription"
+          },
+          {
+            "source_sequence": 12,
+            "planned_prose_length": "long",
+            "planned_style": "dispatch entry"
+          },
+          {
+            "source_sequence": 13,
+            "planned_prose_length": "short",
+            "planned_style": "handover note"
+          },
+          {
+            "source_sequence": 14,
+            "planned_prose_length": "medium",
+            "planned_style": "desk note"
+          },
+          {
+            "source_sequence": 15,
+            "planned_prose_length": "short",
+            "planned_style": "radio transcription"
+          }
+        ],
+        "anchor_chosen_before_messages": true,
+        "anchor_timestamp": "2026-11-03T09:35:00+04:00",
+        "anchor_record_id": "p_7ba030ed8f914a",
+        "anchor_request": "MN-583"
+      },
+      "records": [
+        {
+          "source_sequence": 1,
+          "record_id": "p_28934fc2126c49",
+          "timestamp": "2026-11-03T07:16:00+04:00",
+          "actor": "North Store",
+          "prose": "MN-583 request received for twenty-four drinking-water cases."
+        },
+        {
+          "source_sequence": 2,
+          "record_id": "p_4dd753077cba47",
+          "timestamp": "2026-11-03T07:36:00+04:00",
+          "actor": "Transport Desk",
+          "prose": "The morning vehicle board has two vans allocated to the northern shelters and one maintenance pickup kept for radio repairs. Do not exchange their magnetic route boards: the fuel cards and the driver's contact numbers are attached to those boards. The relief crew can collect spare keys from the north gate. A separate school visit is expected, and its coach needs to remain outside the marked loading lanes during the demonstration."
+        },
+        {
+          "source_sequence": 3,
+          "record_id": "p_bf82e871a15949",
+          "timestamp": "2026-11-03T07:59:00+04:00",
+          "actor": "Shelter Liaison",
+          "prose": "MN-583 asks whether its water can be ready before the breakfast queue."
+        },
+        {
+          "source_sequence": 4,
+          "record_id": "p_f8594d967e8947",
+          "timestamp": "2026-11-03T08:20:00+04:00",
+          "actor": "North Store",
+          "prose": "MN-583 has twenty-four cases on the shelf count. The seal check has started; the checker has put a yellow tray beside the trolley for any rejected cases."
+        },
+        {
+          "source_sequence": 5,
+          "record_id": "p_ab42f0fcada148",
+          "timestamp": "2026-11-03T08:41:00+04:00",
+          "actor": "Transport Desk",
+          "prose": "MN-583 van is late because the driver was sent to the wrong gate. The gate marshal has redirected the driver to the store entrance."
+        },
+        {
+          "source_sequence": 6,
+          "record_id": "p_8852534a305140",
+          "timestamp": "2026-11-03T09:03:00+04:00",
+          "actor": "North Store",
+          "prose": "MN-583 issued eighteen of twenty-four water cases: six cases failed the seal check."
+        },
+        {
+          "source_sequence": 7,
+          "record_id": "p_a3cfb89a4e2748",
+          "timestamp": "2026-11-03T09:18:00+04:00",
+          "actor": "Shelter Liaison",
+          "prose": "For the gym shelter, the receiving team has moved its table away from the entrance doors so people using mobility aids can pass without joining the supply queue. The two empty wheeled cages should be returned after unloading, with their straps folded inside. This arrangement also applies to the bread delivery booked later today. The exercise observer will stand near the ramp and should not be counted as a member of the receiving team."
+        },
+        {
+          "source_sequence": 8,
+          "record_id": "p_7ba030ed8f914a",
+          "timestamp": "2026-11-03T09:35:00+04:00",
+          "actor": "Transport Desk",
+          "prose": "MN-583 release recorded: eighteen water cases loaded and van cleared out."
+        },
+        {
+          "source_sequence": 9,
+          "record_id": "p_4f52bf4a34f44e",
+          "timestamp": "2026-11-03T09:51:00+04:00",
+          "actor": "North Store",
+          "prose": "QJ-890 has a six-case shortage because its last pallet was sent to the annex. Its remaining stock will be counted after the MN-583 vehicle clears the ramp."
+        },
+        {
+          "source_sequence": 10,
+          "record_id": "p_067ede3efaf142",
+          "timestamp": "2026-11-03T10:12:00+04:00",
+          "actor": "Shelter Liaison",
+          "prose": "MN-583 arrived at the gym loading area."
+        },
+        {
+          "source_sequence": 11,
+          "record_id": "p_dce0f2ec96824c",
+          "timestamp": "2026-11-03T10:37:00+04:00",
+          "actor": "Transport Desk",
+          "prose": "MN-583 receipt is delayed because the shelter tablet has no charge. The liaison will send the paper receipt after the next radio check; the driver need not remain there."
+        },
+        {
+          "source_sequence": 12,
+          "record_id": "p_d34dc78a7bf641",
+          "timestamp": "2026-11-03T11:06:00+04:00",
+          "actor": "North Store",
+          "prose": "A store handover note for tomorrow: empty cardboard sleeves are to be flattened in the covered cage, not placed in the fire exit. We have enough ties for the exercise but need another refuse sack for the office bin. The shelf labels above aisle three are hard to read from a seated position; the accessibility observer requested larger copies. Record any replacement label with the same shelf number so the stock team can reconcile its map."
+        },
+        {
+          "source_sequence": 13,
+          "record_id": "p_e1687588548543",
+          "timestamp": "2026-11-03T11:28:00+04:00",
+          "actor": "Shelter Liaison",
+          "prose": "MN-583: eighteen cases acknowledged by receiving marshal."
+        },
+        {
+          "source_sequence": 14,
+          "record_id": "p_921620c4df3d45",
+          "timestamp": "2026-11-03T11:35:00+04:00",
+          "actor": "Transport Desk",
+          "prose": "MN-583 paper receipt has been placed in the completed tray. The liaison has also corrected the contact telephone number for future deliveries to the gym; the earlier number reached the sports office."
+        },
+        {
+          "source_sequence": 15,
+          "record_id": "p_448c21d1e1e440",
+          "timestamp": "2026-11-03T12:00:00+04:00",
+          "actor": "North Store",
+          "prose": "North Store ends this exercise shift."
+        }
+      ]
+    },
+    {
+      "base_incident_id": "b_2695d57e8df0",
+      "case_id": "c_639df41e626d",
+      "synthetic": true,
+      "outline_fixed_before_messages": {
+        "mechanism": "inventory",
+        "request": "HV-916",
+        "date": "2026-11-04",
+        "anchor": "16:20",
+        "event": "Hold of the pump kit request at stores",
+        "summary": "A kit lacks the matching suction coupling; the store holds the request. A complete-looking kit and an available vehicle are recorded separately. The staging move has a separate reason.",
+        "record_plan": [
+          {
+            "source_sequence": 1,
+            "planned_prose_length": "medium",
+            "planned_style": "desk note"
+          },
+          {
+            "source_sequence": 2,
+            "planned_prose_length": "short",
+            "planned_style": "radio transcription"
+          },
+          {
+            "source_sequence": 3,
+            "planned_prose_length": "long",
+            "planned_style": "dispatch entry"
+          },
+          {
+            "source_sequence": 4,
+            "planned_prose_length": "medium",
+            "planned_style": "handover note"
+          },
+          {
+            "source_sequence": 5,
+            "planned_prose_length": "short",
+            "planned_style": "desk note"
+          },
+          {
+            "source_sequence": 6,
+            "planned_prose_length": "medium",
+            "planned_style": "radio transcription"
+          },
+          {
+            "source_sequence": 7,
+            "planned_prose_length": "short",
+            "planned_style": "dispatch entry"
+          },
+          {
+            "source_sequence": 8,
+            "planned_prose_length": "long",
+            "planned_style": "handover note"
+          },
+          {
+            "source_sequence": 9,
+            "planned_prose_length": "short",
+            "planned_style": "desk note"
+          },
+          {
+            "source_sequence": 10,
+            "planned_prose_length": "medium",
+            "planned_style": "radio transcription"
+          },
+          {
+            "source_sequence": 11,
+            "planned_prose_length": "short",
+            "planned_style": "dispatch entry"
+          },
+          {
+            "source_sequence": 12,
+            "planned_prose_length": "medium",
+            "planned_style": "handover note"
+          },
+          {
+            "source_sequence": 13,
+            "planned_prose_length": "long",
+            "planned_style": "desk note"
+          },
+          {
+            "source_sequence": 14,
+            "planned_prose_length": "short",
+            "planned_style": "radio transcription"
+          },
+          {
+            "source_sequence": 15,
+            "planned_prose_length": "medium",
+            "planned_style": "dispatch entry"
+          },
+          {
+            "source_sequence": 16,
+            "planned_prose_length": "short",
+            "planned_style": "handover note"
+          }
+        ],
+        "anchor_chosen_before_messages": true,
+        "anchor_timestamp": "2026-11-04T16:20:00+04:00",
+        "anchor_record_id": "p_7bd433fd3f004e",
+        "anchor_request": "HV-916"
+      },
+      "records": [
+        {
+          "source_sequence": 1,
+          "record_id": "p_90c2d129679d46",
+          "timestamp": "2026-11-04T13:51:00+04:00",
+          "actor": "Pump Store",
+          "prose": "HV-916 requests one pump kit for the clinic sump. The caller lists a pump body, suction hose, coupling and outlet hose; the packing check will use that list."
+        },
+        {
+          "source_sequence": 2,
+          "record_id": "p_d388c00e0c874d",
+          "timestamp": "2026-11-04T14:20:00+04:00",
+          "actor": "Clinic Liaison",
+          "prose": "HV-916 pickup team is available."
+        },
+        {
+          "source_sequence": 3,
+          "record_id": "p_3656fa53b5434d",
+          "timestamp": "2026-11-04T14:37:00+04:00",
+          "actor": "Dispatch",
+          "prose": "The practice clinic is continuing its evacuation walk-through while the store prepares equipment. Drivers should avoid the temporary triage lane even if no cones are visible: the observers move the cones between exercise rounds. Staff with mobility aids can enter through the garden door, where a volunteer is stationed. The spare trolley belongs to the clinic pharmacy and must stay there after equipment is carried to the sump entrance."
+        },
+        {
+          "source_sequence": 4,
+          "record_id": "p_9f6e834590ee42",
+          "timestamp": "2026-11-04T14:59:00+04:00",
+          "actor": "Pump Store",
+          "prose": "HV-916 pump body and hoses are on trolley six. The trolley card has been rewritten because the old card used the clinic's former entrance name."
+        },
+        {
+          "source_sequence": 5,
+          "record_id": "p_a03e1560572244",
+          "timestamp": "2026-11-04T15:15:00+04:00",
+          "actor": "Dispatch",
+          "prose": "HV-916 vehicle is ready at the store."
+        },
+        {
+          "source_sequence": 6,
+          "record_id": "p_921ab460058b41",
+          "timestamp": "2026-11-04T15:37:00+04:00",
+          "actor": "Pump Store",
+          "prose": "HV-916 trolley moved under the awning because the loading apron is being washed. This is a staging move; the equipment is still within the store boundary."
+        },
+        {
+          "source_sequence": 7,
+          "record_id": "p_5fa820dd650840",
+          "timestamp": "2026-11-04T15:54:00+04:00",
+          "actor": "Clinic Liaison",
+          "prose": "HV-916 team reports rising water around the sump cover."
+        },
+        {
+          "source_sequence": 8,
+          "record_id": "p_32f9a9d504664b",
+          "timestamp": "2026-11-04T16:11:00+04:00",
+          "actor": "Pump Store",
+          "prose": "Kit inspection instructions for the next shift: use the printed checklist rather than the picture above the bench, which shows a retired pump model. Hose threads that look similar can have different pitches. Keep the gauge with the bench so it is not taken on a deployment. Record the part number actually fitted rather than copying the number from the box. Any questionable fittings should remain on the inspection mat until the equipment lead has checked them."
+        },
+        {
+          "source_sequence": 9,
+          "record_id": "p_7bd433fd3f004e",
+          "timestamp": "2026-11-04T16:20:00+04:00",
+          "actor": "Dispatch",
+          "prose": "HV-916 held at stores. Pickup vehicle remains outside the loading bay."
+        },
+        {
+          "source_sequence": 10,
+          "record_id": "p_1c314a7413bf43",
+          "timestamp": "2026-11-04T16:42:00+04:00",
+          "actor": "Pump Store",
+          "prose": "HV-916 is held at stores because the suction coupling that fits its pump is missing. The body and hoses cannot form a usable kit without that coupling, so the trolley has not been cleared for dispatch."
+        },
+        {
+          "source_sequence": 11,
+          "record_id": "p_d24b7723c6ad49",
+          "timestamp": "2026-11-04T16:59:00+04:00",
+          "actor": "Clinic Liaison",
+          "prose": "HV-916 team will wait at the clinic entrance."
+        },
+        {
+          "source_sequence": 12,
+          "record_id": "p_dd3d8d0a07bf41",
+          "timestamp": "2026-11-04T17:17:00+04:00",
+          "actor": "Dispatch",
+          "prose": "LS-608 pump kit is held because its fuel cap is cracked. Do not transfer the cap from HV-916's trolley; the store lead has said it is a different model."
+        },
+        {
+          "source_sequence": 13,
+          "record_id": "p_23acce0e085e4a",
+          "timestamp": "2026-11-04T17:38:00+04:00",
+          "actor": "Clinic Liaison",
+          "prose": "At the clinic entrance, two volunteers have been reassigned from guiding visitors to carrying empty chairs into the meeting room. The exercise controller asked that a clear aisle be kept from the reception desk to the garden door. The pharmacy team still has a wheeled cage waiting for collection. None of these movements changes the sump team's location; the liaison should continue calling that team on the same channel used this morning."
+        },
+        {
+          "source_sequence": 14,
+          "record_id": "p_b53d79dc7a514d",
+          "timestamp": "2026-11-04T17:59:00+04:00",
+          "actor": "Pump Store",
+          "prose": "HV-916 still shows hold on the board."
+        },
+        {
+          "source_sequence": 15,
+          "record_id": "p_20ec2186f89a41",
+          "timestamp": "2026-11-04T18:17:00+04:00",
+          "actor": "Dispatch",
+          "prose": "The replacement pickup driver has been given the clinic map and the duty phone. HV-916 remains on the store board; the driver should check with the desk before entering the loading lane."
+        },
+        {
+          "source_sequence": 16,
+          "record_id": "p_0060faa51a3a45",
+          "timestamp": "2026-11-04T18:40:00+04:00",
+          "actor": "Pump Store",
+          "prose": "Pump Store shutters lowered for the exercise pause."
+        }
+      ]
+    },
+    {
+      "base_incident_id": "b_26b87c98d18b",
+      "case_id": "c_d41c8336e869",
+      "synthetic": true,
+      "outline_fixed_before_messages": {
+        "mechanism": "inventory",
+        "request": "JL-362",
+        "date": "2026-11-05",
+        "anchor": "11:50",
+        "event": "Release of 8 of 12 lantern sets",
+        "summary": "Four of twelve sets lack charged batteries, leaving eight issuable sets. A brief dispatch note and a longer handover independently connect the missing batteries with the reduced issue. Delivery delay and return packaging are separate.",
+        "record_plan": [
+          {
+            "source_sequence": 1,
+            "planned_prose_length": "short",
+            "planned_style": "radio transcription"
+          },
+          {
+            "source_sequence": 2,
+            "planned_prose_length": "long",
+            "planned_style": "dispatch entry"
+          },
+          {
+            "source_sequence": 3,
+            "planned_prose_length": "medium",
+            "planned_style": "handover note"
+          },
+          {
+            "source_sequence": 4,
+            "planned_prose_length": "short",
+            "planned_style": "desk note"
+          },
+          {
+            "source_sequence": 5,
+            "planned_prose_length": "medium",
+            "planned_style": "radio transcription"
+          },
+          {
+            "source_sequence": 6,
+            "planned_prose_length": "short",
+            "planned_style": "dispatch entry"
+          },
+          {
+            "source_sequence": 7,
+            "planned_prose_length": "short",
+            "planned_style": "handover note"
+          },
+          {
+            "source_sequence": 8,
+            "planned_prose_length": "long",
+            "planned_style": "desk note"
+          },
+          {
+            "source_sequence": 9,
+            "planned_prose_length": "short",
+            "planned_style": "radio transcription"
+          },
+          {
+            "source_sequence": 10,
+            "planned_prose_length": "medium",
+            "planned_style": "dispatch entry"
+          },
+          {
+            "source_sequence": 11,
+            "planned_prose_length": "long",
+            "planned_style": "handover note"
+          },
+          {
+            "source_sequence": 12,
+            "planned_prose_length": "short",
+            "planned_style": "desk note"
+          },
+          {
+            "source_sequence": 13,
+            "planned_prose_length": "medium",
+            "planned_style": "radio transcription"
+          },
+          {
+            "source_sequence": 14,
+            "planned_prose_length": "short",
+            "planned_style": "dispatch entry"
+          },
+          {
+            "source_sequence": 15,
+            "planned_prose_length": "short",
+            "planned_style": "handover note"
+          }
+        ],
+        "anchor_chosen_before_messages": true,
+        "anchor_timestamp": "2026-11-05T11:50:00+04:00",
+        "anchor_record_id": "p_e899ade7f37c46",
+        "anchor_request": "JL-362"
+      },
+      "records": [
+        {
+          "source_sequence": 1,
+          "record_id": "p_c0180a72b4cc43",
+          "timestamp": "2026-11-05T09:28:00+04:00",
+          "actor": "Island Desk",
+          "prose": "JL-362 requests twelve lantern sets for the island rest point."
+        },
+        {
+          "source_sequence": 2,
+          "record_id": "p_056c0851cbf94e",
+          "timestamp": "2026-11-05T09:54:00+04:00",
+          "actor": "Store Lead",
+          "prose": "The island rest point has moved its registration table to the side of the hall, leaving the main entrance free for the exercise evacuation. Supply vehicles can use the same unloading door as before. The observers have asked that staff avoid stacking empty boxes beside the fire extinguishers. Spare tape, pens and the visitor register are in a labelled drawer under the table, and the caretaker has the key to the adjacent cupboard."
+        },
+        {
+          "source_sequence": 3,
+          "record_id": "p_3833567aaa8a42",
+          "timestamp": "2026-11-05T10:16:00+04:00",
+          "actor": "Dispatch",
+          "prose": "JL-362 is on the first island shuttle manifest for twelve lantern sets. The driver has the new unloading map and will call when the ferry ramp opens."
+        },
+        {
+          "source_sequence": 4,
+          "record_id": "p_abef208f815b40",
+          "timestamp": "2026-11-05T10:37:00+04:00",
+          "actor": "Store Lead",
+          "prose": "JL-362 battery tray check has started."
+        },
+        {
+          "source_sequence": 5,
+          "record_id": "p_56d95c58390543",
+          "timestamp": "2026-11-05T10:58:00+04:00",
+          "actor": "Island Desk",
+          "prose": "JL-362 delivery time moved back because the ferry crew is carrying out a ramp drill. The rest point team has been told to keep someone by the loading door."
+        },
+        {
+          "source_sequence": 6,
+          "record_id": "p_5422b712105b4c",
+          "timestamp": "2026-11-05T11:15:00+04:00",
+          "actor": "Dispatch",
+          "prose": "FK-211 receives eight lantern sets because four of its sets have cracked lenses."
+        },
+        {
+          "source_sequence": 7,
+          "record_id": "p_ec1ed2b1a9b34c",
+          "timestamp": "2026-11-05T11:32:00+04:00",
+          "actor": "Store Lead",
+          "prose": "JL-362 issued eight lantern sets, not twelve: four sets lack charged batteries."
+        },
+        {
+          "source_sequence": 8,
+          "record_id": "p_e899ade7f37c46",
+          "timestamp": "2026-11-05T11:50:00+04:00",
+          "actor": "Dispatch",
+          "prose": "JL-362 release: eight of twelve lantern sets on the island shuttle. The manifest has been signed by the driver and left in the dispatch tray. The driver will collect empty drink crates on the return crossing if the hall caretaker has finished with them. Those crates belong to the catering exercise and should stay separate from the lantern cartons, which will be counted on delivery by the rest point marshal."
+        },
+        {
+          "source_sequence": 9,
+          "record_id": "p_eaa8b6d42d7d45",
+          "timestamp": "2026-11-05T12:04:00+04:00",
+          "actor": "Island Desk",
+          "prose": "JL-362 shuttle has reached the ferry queue."
+        },
+        {
+          "source_sequence": 10,
+          "record_id": "p_333636bb563b4b",
+          "timestamp": "2026-11-05T12:23:00+04:00",
+          "actor": "Dispatch",
+          "prose": "JL-362 return cartons are to be kept dry because the store will reuse them for the next exercise round. The lantern sets themselves will be checked at the rest point before their next use."
+        },
+        {
+          "source_sequence": 11,
+          "record_id": "p_0380bc163f014f",
+          "timestamp": "2026-11-05T12:41:00+04:00",
+          "actor": "Store Lead",
+          "prose": "JL-362 handover: twelve lantern sets were requested, but four had no charged batteries fitted. We therefore released the other eight sets only. The four incomplete sets remain on the bench, with their handles folded and their carton cards attached. Please do not count the empty battery sleeves as ready batteries when checking that bench later. The island receipt is expected on the shuttle's return and should be clipped to the eight-set issue slip."
+        },
+        {
+          "source_sequence": 12,
+          "record_id": "p_f1fea1d37e7849",
+          "timestamp": "2026-11-05T13:02:00+04:00",
+          "actor": "Island Desk",
+          "prose": "JL-362 eight sets received."
+        },
+        {
+          "source_sequence": 13,
+          "record_id": "p_6a51293842f04f",
+          "timestamp": "2026-11-05T13:23:00+04:00",
+          "actor": "Dispatch",
+          "prose": "The JL-362 driver has asked to use the south gate on return because the north gate is occupied by the exercise bus. The gate marshal has agreed to meet the shuttle there."
+        },
+        {
+          "source_sequence": 14,
+          "record_id": "p_d632da46890241",
+          "timestamp": "2026-11-05T13:48:00+04:00",
+          "actor": "Store Lead",
+          "prose": "JL-362 receipt filed with the eight-set issue."
+        },
+        {
+          "source_sequence": 15,
+          "record_id": "p_b49f558a842346",
+          "timestamp": "2026-11-05T14:11:00+04:00",
+          "actor": "Island Desk",
+          "prose": "Island exercise control signs off the evening crossing."
+        }
+      ]
+    },
+    {
+      "base_incident_id": "b_2a7a23c98a90",
+      "case_id": "c_e5f69f72f352",
+      "synthetic": true,
+      "outline_fixed_before_messages": {
+        "mechanism": "release-authorization",
+        "request": "PK-705",
+        "date": "2026-11-06",
+        "anchor": "18:00",
+        "event": "Unresolved end-of-shift hold on a sandbag request",
+        "summary": "Stock and truck readiness are visible and the hold persists at handover. No message connects a release authority condition to that hold. A request-copy resend and a changed pickup bay have stated reasons.",
+        "record_plan": [
+          {
+            "source_sequence": 1,
+            "planned_prose_length": "short",
+            "planned_style": "dispatch entry"
+          },
+          {
+            "source_sequence": 2,
+            "planned_prose_length": "medium",
+            "planned_style": "handover note"
+          },
+          {
+            "source_sequence": 3,
+            "planned_prose_length": "long",
+            "planned_style": "desk note"
+          },
+          {
+            "source_sequence": 4,
+            "planned_prose_length": "short",
+            "planned_style": "radio transcription"
+          },
+          {
+            "source_sequence": 5,
+            "planned_prose_length": "medium",
+            "planned_style": "dispatch entry"
+          },
+          {
+            "source_sequence": 6,
+            "planned_prose_length": "long",
+            "planned_style": "handover note"
+          },
+          {
+            "source_sequence": 7,
+            "planned_prose_length": "short",
+            "planned_style": "desk note"
+          },
+          {
+            "source_sequence": 8,
+            "planned_prose_length": "medium",
+            "planned_style": "radio transcription"
+          },
+          {
+            "source_sequence": 9,
+            "planned_prose_length": "short",
+            "planned_style": "dispatch entry"
+          },
+          {
+            "source_sequence": 10,
+            "planned_prose_length": "short",
+            "planned_style": "handover note"
+          },
+          {
+            "source_sequence": 11,
+            "planned_prose_length": "long",
+            "planned_style": "desk note"
+          },
+          {
+            "source_sequence": 12,
+            "planned_prose_length": "medium",
+            "planned_style": "radio transcription"
+          },
+          {
+            "source_sequence": 13,
+            "planned_prose_length": "short",
+            "planned_style": "dispatch entry"
+          },
+          {
+            "source_sequence": 14,
+            "planned_prose_length": "medium",
+            "planned_style": "handover note"
+          },
+          {
+            "source_sequence": 15,
+            "planned_prose_length": "short",
+            "planned_style": "desk note"
+          },
+          {
+            "source_sequence": 16,
+            "planned_prose_length": "short",
+            "planned_style": "radio transcription"
+          }
+        ],
+        "anchor_chosen_before_messages": true,
+        "anchor_timestamp": "2026-11-06T18:00:00+04:00",
+        "anchor_record_id": "p_ca702c2bc3fe40",
+        "anchor_request": "PK-705"
+      },
+      "records": [
+        {
+          "source_sequence": 1,
+          "record_id": "p_28d5ccba000f4c",
+          "timestamp": "2026-11-06T15:35:00+04:00",
+          "actor": "Levee Desk",
+          "prose": "PK-705 requests a pallet of filled sandbags for the levee walkway."
+        },
+        {
+          "source_sequence": 2,
+          "record_id": "p_91309787645243",
+          "timestamp": "2026-11-06T16:01:00+04:00",
+          "actor": "Dispatch",
+          "prose": "PK-705 is listed for one pallet. The receiving crew asks that the driver call the levee desk before leaving the yard so someone can meet the vehicle."
+        },
+        {
+          "source_sequence": 3,
+          "record_id": "p_f4e9a53c7b9b45",
+          "timestamp": "2026-11-06T16:22:00+04:00",
+          "actor": "Yard Clerk",
+          "prose": "The sandbag filling lane is running a demonstration for the observer group. Only the orange pallet truck should be used in that lane: the blue one has a loose handle and has been taken out of use. The bag counters are writing each completed batch on a paper board beside the hopper. The demonstration volunteers will change places at the break, so the yard supervisor should repeat the lifting instructions before work resumes."
+        },
+        {
+          "source_sequence": 4,
+          "record_id": "p_2cfd348529324f",
+          "timestamp": "2026-11-06T16:43:00+04:00",
+          "actor": "Dispatch",
+          "prose": "PK-705 pallet is beside bay three."
+        },
+        {
+          "source_sequence": 5,
+          "record_id": "p_8c02095b5d3647",
+          "timestamp": "2026-11-06T17:01:00+04:00",
+          "actor": "Levee Desk",
+          "prose": "PK-705 pickup bay changed because a drill vehicle blocked bay two. The levee crew has been given bay three on its printed collection note."
+        },
+        {
+          "source_sequence": 6,
+          "record_id": "p_ae08ef26f7a94c",
+          "timestamp": "2026-11-06T17:18:00+04:00",
+          "actor": "Yard Clerk",
+          "prose": "Handover on the eastern line: TR-506 remains on release hold because the district controller has not countersigned its collection authority. The pallet is ready and a carrier is available, but the clerk is not permitted to clear that request yet. The missing countersignature belongs to TR-506, not to the other collection forms in this folder. Keep the request open on the shift board and ask the incoming controller to review it."
+        },
+        {
+          "source_sequence": 7,
+          "record_id": "p_3499acb9970341",
+          "timestamp": "2026-11-06T17:35:00+04:00",
+          "actor": "Dispatch",
+          "prose": "PK-705 truck reports ready."
+        },
+        {
+          "source_sequence": 8,
+          "record_id": "p_d5e9870c8d0a4e",
+          "timestamp": "2026-11-06T17:49:00+04:00",
+          "actor": "Levee Desk",
+          "prose": "PK-705 copy resent because the first email attachment would not open. The second attachment is readable and the desk has printed it for the collection team."
+        },
+        {
+          "source_sequence": 9,
+          "record_id": "p_ca702c2bc3fe40",
+          "timestamp": "2026-11-06T18:00:00+04:00",
+          "actor": "Dispatch",
+          "prose": "End-of-shift board: PK-705 remains on hold; pallet and truck remain in the yard."
+        },
+        {
+          "source_sequence": 10,
+          "record_id": "p_4e0d540e475049",
+          "timestamp": "2026-11-06T18:17:00+04:00",
+          "actor": "Yard Clerk",
+          "prose": "PK-705 line transferred unchanged to the relief board."
+        },
+        {
+          "source_sequence": 11,
+          "record_id": "p_42ff2c82673540",
+          "timestamp": "2026-11-06T18:38:00+04:00",
+          "actor": "Levee Desk",
+          "prose": "At the levee walkway, the public demonstration has finished and the volunteers are collecting marker flags. The path to the downstream gate is clear for staff on foot, but the observer group will stay inside the meeting point until the headcount is complete. The first-aid volunteer has requested a hot drink and another chair. The desk should direct general enquiries to the site office while the exercise team resets the flag positions."
+        },
+        {
+          "source_sequence": 12,
+          "record_id": "p_52884def218345",
+          "timestamp": "2026-11-06T19:00:00+04:00",
+          "actor": "Dispatch",
+          "prose": "PK-705 driver asks whether to stay with the truck. The yard marshal has allocated a waiting space beside the fence and told the driver where to find the welfare room."
+        },
+        {
+          "source_sequence": 13,
+          "record_id": "p_f2e207bc8b9841",
+          "timestamp": "2026-11-06T19:23:00+04:00",
+          "actor": "Yard Clerk",
+          "prose": "PK-705 hold remains displayed."
+        },
+        {
+          "source_sequence": 14,
+          "record_id": "p_ced605a6142d4b",
+          "timestamp": "2026-11-06T19:46:00+04:00",
+          "actor": "Levee Desk",
+          "prose": "PK-705 caller reports that the walkway team is still waiting for the pallet. The liaison has logged the call and kept the existing destination on the request sheet."
+        },
+        {
+          "source_sequence": 15,
+          "record_id": "p_f384db47529b45",
+          "timestamp": "2026-11-06T20:00:00+04:00",
+          "actor": "Dispatch",
+          "prose": "PK-705 has no release recorded in this shift log."
+        },
+        {
+          "source_sequence": 16,
+          "record_id": "p_fa0c37ed128946",
+          "timestamp": "2026-11-06T20:24:00+04:00",
+          "actor": "Yard Clerk",
+          "prose": "Yard exercise closes after the relief briefing."
+        }
+      ]
+    },
+    {
+      "base_incident_id": "b_88c6c05d5793",
+      "case_id": "c_d44a896fc6af",
+      "synthetic": true,
+      "outline_fixed_before_messages": {
+        "mechanism": "release-authorization",
+        "request": "DC-438",
+        "date": "2026-11-07",
+        "anchor": "13:25",
+        "event": "Hold of a generator release",
+        "summary": "A duty officer cannot clear the generator until an electrical assessor countersigns a load sheet. A handover records this as the release hold reason. Stock and transport readiness are independent. Other paperwork problems concern a different request.",
+        "record_plan": [
+          {
+            "source_sequence": 1,
+            "planned_prose_length": "short",
+            "planned_style": "handover note"
+          },
+          {
+            "source_sequence": 2,
+            "planned_prose_length": "long",
+            "planned_style": "desk note"
+          },
+          {
+            "source_sequence": 3,
+            "planned_prose_length": "medium",
+            "planned_style": "radio transcription"
+          },
+          {
+            "source_sequence": 4,
+            "planned_prose_length": "short",
+            "planned_style": "dispatch entry"
+          },
+          {
+            "source_sequence": 5,
+            "planned_prose_length": "medium",
+            "planned_style": "handover note"
+          },
+          {
+            "source_sequence": 6,
+            "planned_prose_length": "short",
+            "planned_style": "desk note"
+          },
+          {
+            "source_sequence": 7,
+            "planned_prose_length": "medium",
+            "planned_style": "radio transcription"
+          },
+          {
+            "source_sequence": 8,
+            "planned_prose_length": "long",
+            "planned_style": "dispatch entry"
+          },
+          {
+            "source_sequence": 9,
+            "planned_prose_length": "short",
+            "planned_style": "handover note"
+          },
+          {
+            "source_sequence": 10,
+            "planned_prose_length": "medium",
+            "planned_style": "desk note"
+          },
+          {
+            "source_sequence": 11,
+            "planned_prose_length": "long",
+            "planned_style": "radio transcription"
+          },
+          {
+            "source_sequence": 12,
+            "planned_prose_length": "short",
+            "planned_style": "dispatch entry"
+          },
+          {
+            "source_sequence": 13,
+            "planned_prose_length": "medium",
+            "planned_style": "handover note"
+          },
+          {
+            "source_sequence": 14,
+            "planned_prose_length": "short",
+            "planned_style": "desk note"
+          },
+          {
+            "source_sequence": 15,
+            "planned_prose_length": "short",
+            "planned_style": "radio transcription"
+          }
+        ],
+        "anchor_chosen_before_messages": true,
+        "anchor_timestamp": "2026-11-07T13:25:00+04:00",
+        "anchor_record_id": "p_380e3fe36e4c46",
+        "anchor_request": "DC-438"
+      },
+      "records": [
+        {
+          "source_sequence": 1,
+          "record_id": "p_cd9a9972fd904e",
+          "timestamp": "2026-11-07T11:04:00+04:00",
+          "actor": "School Liaison",
+          "prose": "DC-438 requests a generator for the school shelter."
+        },
+        {
+          "source_sequence": 2,
+          "record_id": "p_81cb827cc45d47",
+          "timestamp": "2026-11-07T11:27:00+04:00",
+          "actor": "Stores",
+          "prose": "The generator yard has a delivery of empty fuel cans due during the afternoon. Stack them in the fenced return area rather than beside the ready equipment. The tags on the generator handles identify the maintenance checks and must remain readable after straps are fitted. A mechanic will be testing a starter motor at the far bench, so please tell the visiting observers that the noise is part of the scheduled maintenance demonstration."
+        },
+        {
+          "source_sequence": 3,
+          "record_id": "p_42053d34c4094d",
+          "timestamp": "2026-11-07T11:49:00+04:00",
+          "actor": "Dispatch",
+          "prose": "DC-438 generator and cable reel are ready in bay one. The driver has checked the school address and can leave when the desk clears the issue sheet."
+        },
+        {
+          "source_sequence": 4,
+          "record_id": "p_0a4226ec04aa40",
+          "timestamp": "2026-11-07T12:11:00+04:00",
+          "actor": "School Liaison",
+          "prose": "DC-438 shelter lights are still off."
+        },
+        {
+          "source_sequence": 5,
+          "record_id": "p_3b26ae3f728940",
+          "timestamp": "2026-11-07T12:30:00+04:00",
+          "actor": "Dispatch",
+          "prose": "DC-438 departure slot moved because the driver must take a scheduled rest break. The school has been told that the earlier estimated arrival time no longer applies."
+        },
+        {
+          "source_sequence": 6,
+          "record_id": "p_00da509d572e4e",
+          "timestamp": "2026-11-07T12:49:00+04:00",
+          "actor": "Stores",
+          "prose": "VA-672 held: its release sheet has no duty-officer signature."
+        },
+        {
+          "source_sequence": 7,
+          "record_id": "p_90cc43914c034d",
+          "timestamp": "2026-11-07T13:06:00+04:00",
+          "actor": "School Liaison",
+          "prose": "DC-438 load sheet was rescanned because the first scan hid the last column. The replacement is legible and includes the electrician's measurements; the original paper is at the school desk."
+        },
+        {
+          "source_sequence": 8,
+          "record_id": "p_380e3fe36e4c46",
+          "timestamp": "2026-11-07T13:25:00+04:00",
+          "actor": "Dispatch",
+          "prose": "DC-438 release hold entered. The duty officer cannot clear this generator until the electrical assessor countersigns the load sheet; that countersignature is absent. This is why the generator is staying in bay one despite the ready vehicle and equipment. The operations clerk has copied the sheet into the handover folder and noted the assessor's duty telephone number. The school liaison has been told to keep the request open for the incoming shift to follow up."
+        },
+        {
+          "source_sequence": 9,
+          "record_id": "p_4e9d7b988be74c",
+          "timestamp": "2026-11-07T13:41:00+04:00",
+          "actor": "Stores",
+          "prose": "DC-438 bay card reads HOLD."
+        },
+        {
+          "source_sequence": 10,
+          "record_id": "p_2632470659884b",
+          "timestamp": "2026-11-07T14:03:00+04:00",
+          "actor": "School Liaison",
+          "prose": "DC-438 shelter team has switched its briefing to the covered courtyard because the classroom is too dark for the exercise map. The generator request remains with the dispatch desk."
+        },
+        {
+          "source_sequence": 11,
+          "record_id": "p_1b437a990cbc4b",
+          "timestamp": "2026-11-07T14:26:00+04:00",
+          "actor": "Stores",
+          "prose": "Routine checks for tonight's store crew: the metal cabinet contains spare gloves and warning tape, and the paper fire register is beside the inner door. Return the yard keys to the hook rather than leaving them in the desk drawer. The bench light above the cable reel station flickers and has been reported to maintenance. Keep its switch off after the final inspection and use the portable lamp if the bench is needed during handover."
+        },
+        {
+          "source_sequence": 12,
+          "record_id": "p_bf73337e58424f",
+          "timestamp": "2026-11-07T14:49:00+04:00",
+          "actor": "Dispatch",
+          "prose": "DC-438 still held in bay one."
+        },
+        {
+          "source_sequence": 13,
+          "record_id": "p_8c6f72fcba9241",
+          "timestamp": "2026-11-07T15:08:00+04:00",
+          "actor": "School Liaison",
+          "prose": "For DC-438, the receiving contact is now the shelter deputy because the head teacher is leading an evacuation drill. The deputy has the same radio and will use the existing call sign."
+        },
+        {
+          "source_sequence": 14,
+          "record_id": "p_febfb86c1e6e4e",
+          "timestamp": "2026-11-07T15:25:00+04:00",
+          "actor": "Stores",
+          "prose": "DC-438 generator remains at the marked bay."
+        },
+        {
+          "source_sequence": 15,
+          "record_id": "p_fbcbcd8a4b054e",
+          "timestamp": "2026-11-07T15:52:00+04:00",
+          "actor": "Dispatch",
+          "prose": "Dispatch desk closes the afternoon exercise round."
+        }
+      ]
+    },
+    {
+      "base_incident_id": "b_44634f665ce1",
+      "case_id": "c_421d09346716",
+      "synthetic": true,
+      "outline_fixed_before_messages": {
+        "mechanism": "release-authorization",
+        "request": "BW-129",
+        "date": "2026-11-08",
+        "anchor": "10:40",
+        "event": "Return of a medicine cooler request for reauthorization",
+        "summary": "The named approver's delegation expired the preceding night, so the desk returns the request. A scan replacement and a pickup postponement each have different reasons. A separate request lacks a medical check.",
+        "record_plan": [
+          {
+            "source_sequence": 1,
+            "planned_prose_length": "short",
+            "planned_style": "desk note"
+          },
+          {
+            "source_sequence": 2,
+            "planned_prose_length": "medium",
+            "planned_style": "radio transcription"
+          },
+          {
+            "source_sequence": 3,
+            "planned_prose_length": "long",
+            "planned_style": "dispatch entry"
+          },
+          {
+            "source_sequence": 4,
+            "planned_prose_length": "short",
+            "planned_style": "handover note"
+          },
+          {
+            "source_sequence": 5,
+            "planned_prose_length": "short",
+            "planned_style": "desk note"
+          },
+          {
+            "source_sequence": 6,
+            "planned_prose_length": "medium",
+            "planned_style": "radio transcription"
+          },
+          {
+            "source_sequence": 7,
+            "planned_prose_length": "long",
+            "planned_style": "dispatch entry"
+          },
+          {
+            "source_sequence": 8,
+            "planned_prose_length": "short",
+            "planned_style": "handover note"
+          },
+          {
+            "source_sequence": 9,
+            "planned_prose_length": "medium",
+            "planned_style": "desk note"
+          },
+          {
+            "source_sequence": 10,
+            "planned_prose_length": "short",
+            "planned_style": "radio transcription"
+          },
+          {
+            "source_sequence": 11,
+            "planned_prose_length": "long",
+            "planned_style": "dispatch entry"
+          },
+          {
+            "source_sequence": 12,
+            "planned_prose_length": "short",
+            "planned_style": "handover note"
+          },
+          {
+            "source_sequence": 13,
+            "planned_prose_length": "medium",
+            "planned_style": "desk note"
+          },
+          {
+            "source_sequence": 14,
+            "planned_prose_length": "short",
+            "planned_style": "radio transcription"
+          },
+          {
+            "source_sequence": 15,
+            "planned_prose_length": "short",
+            "planned_style": "dispatch entry"
+          },
+          {
+            "source_sequence": 16,
+            "planned_prose_length": "short",
+            "planned_style": "handover note"
+          }
+        ],
+        "anchor_chosen_before_messages": true,
+        "anchor_timestamp": "2026-11-08T10:40:00+04:00",
+        "anchor_record_id": "p_339e61e6e89642",
+        "anchor_request": "BW-129"
+      },
+      "records": [
+        {
+          "source_sequence": 1,
+          "record_id": "p_da814e4d0b4449",
+          "timestamp": "2026-11-08T08:13:00+04:00",
+          "actor": "Health Desk",
+          "prose": "BW-129 requests a medicine cooler for the clinic annex."
+        },
+        {
+          "source_sequence": 2,
+          "record_id": "p_d77bf1dbd80e44",
+          "timestamp": "2026-11-08T08:41:00+04:00",
+          "actor": "Dispatch",
+          "prose": "BW-129 quantity and destination are legible on the request. The cooler is at the annex store and the collection vehicle is expected at the south entrance."
+        },
+        {
+          "source_sequence": 3,
+          "record_id": "p_597216bec8ea46",
+          "timestamp": "2026-11-08T09:01:00+04:00",
+          "actor": "Health Desk",
+          "prose": "The clinic annex is testing a new reception arrangement during the exercise. People attending the demonstration should join the queue beside the blue screen, leaving the corridor clear for staff. The handwashing station has moved closer to the entrance and the old sign should be covered. A volunteer will take observers to the exercise room in groups of six. Keep the medicine collection table free of personal bags and coats throughout the drill."
+        },
+        {
+          "source_sequence": 4,
+          "record_id": "p_aa06cb281db547",
+          "timestamp": "2026-11-08T09:21:00+04:00",
+          "actor": "Store Clerk",
+          "prose": "BW-129 cooler is packed."
+        },
+        {
+          "source_sequence": 5,
+          "record_id": "p_67bcdc22e5704c",
+          "timestamp": "2026-11-08T09:43:00+04:00",
+          "actor": "Dispatch",
+          "prose": "BW-129 returned for authorization: the named approver's delegation expired last night."
+        },
+        {
+          "source_sequence": 6,
+          "record_id": "p_555bd28c69fb46",
+          "timestamp": "2026-11-08T10:01:00+04:00",
+          "actor": "Health Desk",
+          "prose": "BW-129 scan replaced because a fold concealed the collection contact number. The replacement copy has the complete number and has been put beside the original for the exercise record."
+        },
+        {
+          "source_sequence": 7,
+          "record_id": "p_24186d67c48542",
+          "timestamp": "2026-11-08T10:19:00+04:00",
+          "actor": "Store Clerk",
+          "prose": "ME-347 cannot be released because its required medical check is absent. The health desk has asked the clinician who owns that check to call the release desk after the current briefing. The packed carton is labelled and ready, and the clerk has reserved a shelf space for it so it is not mixed with the clinic-annex coolers. The follow-up belongs on the ME-347 line of the authorization list."
+        },
+        {
+          "source_sequence": 8,
+          "record_id": "p_339e61e6e89642",
+          "timestamp": "2026-11-08T10:40:00+04:00",
+          "actor": "Dispatch",
+          "prose": "BW-129 returned to the health desk for authorization. No cooler released."
+        },
+        {
+          "source_sequence": 9,
+          "record_id": "p_3b387df94a3c49",
+          "timestamp": "2026-11-08T10:59:00+04:00",
+          "actor": "Health Desk",
+          "prose": "BW-129 pickup appointment postponed because the annex receiving nurse is in a scheduled drill. The desk will offer the next appointment once that nurse is free to receive equipment."
+        },
+        {
+          "source_sequence": 10,
+          "record_id": "p_7875854ec4d344",
+          "timestamp": "2026-11-08T11:17:00+04:00",
+          "actor": "Store Clerk",
+          "prose": "BW-129 cooler remains on the marked shelf."
+        },
+        {
+          "source_sequence": 11,
+          "record_id": "p_42c87c4f53f541",
+          "timestamp": "2026-11-08T11:38:00+04:00",
+          "actor": "Dispatch",
+          "prose": "Shift handover for the south entrance: a new sign shows where delivery drivers should park while waiting for a staff escort. This is a shared entrance used by laundry, catering and equipment collections. The escort should check which service the driver is attending before opening the inner gate. The gate bell is faint in the office, so the incoming marshal should carry the portable chime during the exercise afternoon session."
+        },
+        {
+          "source_sequence": 12,
+          "record_id": "p_03e2619b367742",
+          "timestamp": "2026-11-08T12:01:00+04:00",
+          "actor": "Health Desk",
+          "prose": "BW-129 caller asks when the paperwork will return."
+        },
+        {
+          "source_sequence": 13,
+          "record_id": "p_e896a950ef4d41",
+          "timestamp": "2026-11-08T12:23:00+04:00",
+          "actor": "Store Clerk",
+          "prose": "BW-129 contact sheet has been moved to the front of the folder because the annex address is hard to find among the older clinic forms. No new issue entry has been made."
+        },
+        {
+          "source_sequence": 14,
+          "record_id": "p_9387be2ff20947",
+          "timestamp": "2026-11-08T12:38:00+04:00",
+          "actor": "Dispatch",
+          "prose": "BW-129 remains returned on the authorization board."
+        },
+        {
+          "source_sequence": 15,
+          "record_id": "p_f304128261eb48",
+          "timestamp": "2026-11-08T12:40:00+04:00",
+          "actor": "Health Desk",
+          "prose": "BW-129 desk copy retained."
+        },
+        {
+          "source_sequence": 16,
+          "record_id": "p_6e8c365104a040",
+          "timestamp": "2026-11-08T13:04:00+04:00",
+          "actor": "Store Clerk",
+          "prose": "Clinic annex store ends the demonstration."
+        }
+      ]
+    },
+    {
+      "base_incident_id": "b_ae4ad8c61ceb",
+      "case_id": "c_7390d9734d8e",
+      "synthetic": true,
+      "outline_fixed_before_messages": {
+        "mechanism": "release-authorization",
+        "request": "ZT-864",
+        "date": "2026-11-09",
+        "anchor": "15:15",
+        "event": "Hold of mobile-lighting release",
+        "summary": "Two separate records say the required joint signoff is incomplete: only the operations signoff is present and the safety signoff is absent. Each record ties this to the hold. A bay change and an expected delivery time have unrelated reasons.",
+        "record_plan": [
+          {
+            "source_sequence": 1,
+            "planned_prose_length": "short",
+            "planned_style": "radio transcription"
+          },
+          {
+            "source_sequence": 2,
+            "planned_prose_length": "long",
+            "planned_style": "dispatch entry"
+          },
+          {
+            "source_sequence": 3,
+            "planned_prose_length": "medium",
+            "planned_style": "handover note"
+          },
+          {
+            "source_sequence": 4,
+            "planned_prose_length": "short",
+            "planned_style": "desk note"
+          },
+          {
+            "source_sequence": 5,
+            "planned_prose_length": "medium",
+            "planned_style": "radio transcription"
+          },
+          {
+            "source_sequence": 6,
+            "planned_prose_length": "medium",
+            "planned_style": "dispatch entry"
+          },
+          {
+            "source_sequence": 7,
+            "planned_prose_length": "short",
+            "planned_style": "handover note"
+          },
+          {
+            "source_sequence": 8,
+            "planned_prose_length": "long",
+            "planned_style": "desk note"
+          },
+          {
+            "source_sequence": 9,
+            "planned_prose_length": "short",
+            "planned_style": "radio transcription"
+          },
+          {
+            "source_sequence": 10,
+            "planned_prose_length": "medium",
+            "planned_style": "dispatch entry"
+          },
+          {
+            "source_sequence": 11,
+            "planned_prose_length": "short",
+            "planned_style": "handover note"
+          },
+          {
+            "source_sequence": 12,
+            "planned_prose_length": "short",
+            "planned_style": "desk note"
+          },
+          {
+            "source_sequence": 13,
+            "planned_prose_length": "long",
+            "planned_style": "radio transcription"
+          },
+          {
+            "source_sequence": 14,
+            "planned_prose_length": "short",
+            "planned_style": "dispatch entry"
+          },
+          {
+            "source_sequence": 15,
+            "planned_prose_length": "medium",
+            "planned_style": "handover note"
+          },
+          {
+            "source_sequence": 16,
+            "planned_prose_length": "short",
+            "planned_style": "desk note"
+          }
+        ],
+        "anchor_chosen_before_messages": true,
+        "anchor_timestamp": "2026-11-09T15:15:00+04:00",
+        "anchor_record_id": "p_f221a7d7d62d40",
+        "anchor_request": "ZT-864"
+      },
+      "records": [
+        {
+          "source_sequence": 1,
+          "record_id": "p_3a74985743604b",
+          "timestamp": "2026-11-09T12:51:00+04:00",
+          "actor": "Field Liaison",
+          "prose": "ZT-864 requests mobile lights for the embankment work point."
+        },
+        {
+          "source_sequence": 2,
+          "record_id": "p_4b9c0607b6e44c",
+          "timestamp": "2026-11-09T13:18:00+04:00",
+          "actor": "Dispatch",
+          "prose": "The embankment exercise includes an inspection of reflective signs along the footpath. Staff should bring the printed sign checklist and mark damaged or missing signs on the map, rather than trying to repair them during the tour. The observer vehicle is parked in the visitor area and should not be moved into the works compound. Tea and drinking water are available in the welfare cabin after the inspection group returns."
+        },
+        {
+          "source_sequence": 3,
+          "record_id": "p_af84e6b6526e48",
+          "timestamp": "2026-11-09T13:39:00+04:00",
+          "actor": "Store Desk",
+          "prose": "ZT-864 lighting trailer is assembled and the lamps have been tested. The two stabilizer handles are strapped to the frame and the store clerk has written their count on the equipment card."
+        },
+        {
+          "source_sequence": 4,
+          "record_id": "p_1b1fa56622aa47",
+          "timestamp": "2026-11-09T13:57:00+04:00",
+          "actor": "Field Liaison",
+          "prose": "ZT-864 work point is getting dark."
+        },
+        {
+          "source_sequence": 5,
+          "record_id": "p_33f8c8cbcad949",
+          "timestamp": "2026-11-09T14:16:00+04:00",
+          "actor": "Dispatch",
+          "prose": "ZT-864 bay changed because a forklift exercise occupies the main loading lane. The driver has been told to wait beside bay four and keep the turning circle open."
+        },
+        {
+          "source_sequence": 6,
+          "record_id": "p_ebe29ffd302f44",
+          "timestamp": "2026-11-09T14:34:00+04:00",
+          "actor": "Store Desk",
+          "prose": "ZT-864 remains on release hold because its joint signoff is incomplete: operations has signed, but safety has not. Both signoffs are required before this lighting trailer can leave."
+        },
+        {
+          "source_sequence": 7,
+          "record_id": "p_4cd2cb0ec5ce40",
+          "timestamp": "2026-11-09T14:52:00+04:00",
+          "actor": "Field Liaison",
+          "prose": "ZT-864 crew is waiting beside the compound gate."
+        },
+        {
+          "source_sequence": 8,
+          "record_id": "p_1d53234e72b247",
+          "timestamp": "2026-11-09T15:07:00+04:00",
+          "actor": "Dispatch",
+          "prose": "Handover for the lighting pool: XM-204 is held because the district desk withdrew its release clearance after changing its work location. Its trailer remains behind the tape at bay two. The field team must submit the revised location before the desk can reconsider clearance. The clerk has put a copy of the changed work map in the XM-204 sleeve, and the outgoing dispatcher has noted who received the telephone call."
+        },
+        {
+          "source_sequence": 9,
+          "record_id": "p_f221a7d7d62d40",
+          "timestamp": "2026-11-09T15:15:00+04:00",
+          "actor": "Store Desk",
+          "prose": "ZT-864 release hold continues; trailer stays in bay four."
+        },
+        {
+          "source_sequence": 10,
+          "record_id": "p_dd6ad56959df47",
+          "timestamp": "2026-11-09T15:33:00+04:00",
+          "actor": "Field Liaison",
+          "prose": "ZT-864 arrival estimate has been removed because the works team changed its evening briefing time. The receiving marshal will request a new estimate after the briefing finishes; the equipment destination remains the embankment work point."
+        },
+        {
+          "source_sequence": 11,
+          "record_id": "p_4441df311f614a",
+          "timestamp": "2026-11-09T15:54:00+04:00",
+          "actor": "Dispatch",
+          "prose": "ZT-864 driver has the correct destination map."
+        },
+        {
+          "source_sequence": 12,
+          "record_id": "p_f02956a6fcf447",
+          "timestamp": "2026-11-09T16:12:00+04:00",
+          "actor": "Store Desk",
+          "prose": "ZT-864 still held: the required safety signoff is absent from the joint release sheet."
+        },
+        {
+          "source_sequence": 13,
+          "record_id": "p_588ceb80d1d342",
+          "timestamp": "2026-11-09T16:33:00+04:00",
+          "actor": "Field Liaison",
+          "prose": "The embankment crew has checked the welfare cabin and found enough chairs for the evening briefing, but it needs another marker pen for the wall map. The exercise observer has asked the crew to leave the old map on display until the briefing so the route changes can be explained. The litter bags should remain outside the cabin door for collection by the facilities team at the end of the drill."
+        },
+        {
+          "source_sequence": 14,
+          "record_id": "p_39a116d7000d4c",
+          "timestamp": "2026-11-09T16:54:00+04:00",
+          "actor": "Dispatch",
+          "prose": "ZT-864 hold carried into the relief board."
+        },
+        {
+          "source_sequence": 15,
+          "record_id": "p_ca453bfd0e4843",
+          "timestamp": "2026-11-09T17:14:00+04:00",
+          "actor": "Store Desk",
+          "prose": "The relief clerk has counted the paperwork sleeves and confirmed that ZT-864 is still among the open requests. The equipment card is attached to the trailer frame; the collection copy remains at the desk."
+        },
+        {
+          "source_sequence": 16,
+          "record_id": "p_852cbb31d3f348",
+          "timestamp": "2026-11-09T17:37:00+04:00",
+          "actor": "Field Liaison",
+          "prose": "Embankment work point closes the exercise radio net."
+        }
+      ]
+    },
+    {
+      "base_incident_id": "b_824ad5995f9a",
+      "case_id": "c_c014e3eda796",
+      "synthetic": true,
+      "outline_fixed_before_messages": {
+        "mechanism": "routing",
+        "request": "ER-651",
+        "date": "2026-11-10",
+        "anchor": "12:05",
+        "event": "Return of the rescue-boat trailer to its starting depot",
+        "summary": "A return is recorded without a connected reason. A corridor closure is attached only to another request. The target has explained departure and unloading delays, but neither explains the return.",
+        "record_plan": [
+          {
+            "source_sequence": 1,
+            "planned_prose_length": "short",
+            "planned_style": "dispatch entry"
+          },
+          {
+            "source_sequence": 2,
+            "planned_prose_length": "long",
+            "planned_style": "handover note"
+          },
+          {
+            "source_sequence": 3,
+            "planned_prose_length": "medium",
+            "planned_style": "desk note"
+          },
+          {
+            "source_sequence": 4,
+            "planned_prose_length": "short",
+            "planned_style": "radio transcription"
+          },
+          {
+            "source_sequence": 5,
+            "planned_prose_length": "medium",
+            "planned_style": "dispatch entry"
+          },
+          {
+            "source_sequence": 6,
+            "planned_prose_length": "short",
+            "planned_style": "handover note"
+          },
+          {
+            "source_sequence": 7,
+            "planned_prose_length": "long",
+            "planned_style": "desk note"
+          },
+          {
+            "source_sequence": 8,
+            "planned_prose_length": "short",
+            "planned_style": "radio transcription"
+          },
+          {
+            "source_sequence": 9,
+            "planned_prose_length": "medium",
+            "planned_style": "dispatch entry"
+          },
+          {
+            "source_sequence": 10,
+            "planned_prose_length": "short",
+            "planned_style": "handover note"
+          },
+          {
+            "source_sequence": 11,
+            "planned_prose_length": "long",
+            "planned_style": "desk note"
+          },
+          {
+            "source_sequence": 12,
+            "planned_prose_length": "medium",
+            "planned_style": "radio transcription"
+          },
+          {
+            "source_sequence": 13,
+            "planned_prose_length": "short",
+            "planned_style": "dispatch entry"
+          },
+          {
+            "source_sequence": 14,
+            "planned_prose_length": "medium",
+            "planned_style": "handover note"
+          },
+          {
+            "source_sequence": 15,
+            "planned_prose_length": "short",
+            "planned_style": "desk note"
+          }
+        ],
+        "anchor_chosen_before_messages": true,
+        "anchor_timestamp": "2026-11-10T12:05:00+04:00",
+        "anchor_record_id": "p_169cc9508ae54f",
+        "anchor_request": "ER-651"
+      },
+      "records": [
+        {
+          "source_sequence": 1,
+          "record_id": "p_02841bccf02349",
+          "timestamp": "2026-11-10T09:45:00+04:00",
+          "actor": "Boat Desk",
+          "prose": "ER-651 requests a rescue-boat trailer at River School."
+        },
+        {
+          "source_sequence": 2,
+          "record_id": "p_4049c428d7c447",
+          "timestamp": "2026-11-10T10:07:00+04:00",
+          "actor": "Dispatch",
+          "prose": "The trailer exercise uses the north depot as its starting point and the school yard as its demonstration receiving area. Drivers should walk around a trailer before moving it, confirming that the straps are secured and the rear lights are visible. The yard supervisor has placed spare cones beside the gate for the observers. An old depot map remains on the noticeboard, but the current parking layout is printed on the desk beside the radio."
+        },
+        {
+          "source_sequence": 3,
+          "record_id": "p_67d97a44ced04d",
+          "timestamp": "2026-11-10T10:31:00+04:00",
+          "actor": "Boat Desk",
+          "prose": "ER-651 trailer is coupled to its vehicle. The school receiving marshal has been given the driver's call sign and will meet the vehicle at the rear yard entrance."
+        },
+        {
+          "source_sequence": 4,
+          "record_id": "p_12f883bd04e24c",
+          "timestamp": "2026-11-10T10:51:00+04:00",
+          "actor": "Dispatch",
+          "prose": "ER-651 wheels rolling from the depot."
+        },
+        {
+          "source_sequence": 5,
+          "record_id": "p_983fbc00de4745",
+          "timestamp": "2026-11-10T11:10:00+04:00",
+          "actor": "Boat Desk",
+          "prose": "ER-651 departure was later than scheduled because the towing vehicle needed its mirror adjusted. The driver completed the adjustment at the depot before the combination went through the gate."
+        },
+        {
+          "source_sequence": 6,
+          "record_id": "p_23f1ba9ed7444e",
+          "timestamp": "2026-11-10T11:29:00+04:00",
+          "actor": "School Liaison",
+          "prose": "ER-651 is expected at the school rear yard."
+        },
+        {
+          "source_sequence": 7,
+          "record_id": "p_da69eb6cbf2d47",
+          "timestamp": "2026-11-10T11:47:00+04:00",
+          "actor": "Dispatch",
+          "prose": "LO-728 has been told to return to the depot because a fallen gantry blocks its corridor at North Cut. The vehicle cannot pass the barrier and no signed alternative has been approved for it. The driver has acknowledged the instruction and is retracing the approach road. The school liaison has asked whether other traffic uses that corridor, but this desk has no route update to give for any other vehicle."
+        },
+        {
+          "source_sequence": 8,
+          "record_id": "p_169cc9508ae54f",
+          "timestamp": "2026-11-10T12:05:00+04:00",
+          "actor": "Boat Desk",
+          "prose": "ER-651 trailer returned to the starting depot. Vehicle is inside the gate."
+        },
+        {
+          "source_sequence": 9,
+          "record_id": "p_6b7d1e37c04243",
+          "timestamp": "2026-11-10T12:26:00+04:00",
+          "actor": "School Liaison",
+          "prose": "ER-651 unloading crew was late reaching its assigned position because a classroom drill overran. The crew is now in the rear yard; the liaison has logged the staffing delay."
+        },
+        {
+          "source_sequence": 10,
+          "record_id": "p_7aa0f206f3f948",
+          "timestamp": "2026-11-10T12:47:00+04:00",
+          "actor": "Dispatch",
+          "prose": "ER-651 return entered on the movement board."
+        },
+        {
+          "source_sequence": 11,
+          "record_id": "p_2d815e693fcd49",
+          "timestamp": "2026-11-10T13:08:00+04:00",
+          "actor": "Boat Desk",
+          "prose": "The depot's spare lifejackets have been taken to the indoor demonstration room, where the safety instructor will show how the buckles fit. Keep the small and large sizes in separate piles so the school visitors can find the right size. Wet jackets from the morning exercise should stay on the drying rail. The visitor register and pencils are on the table at the room entrance, with a spare attendance sheet beneath the register."
+        },
+        {
+          "source_sequence": 12,
+          "record_id": "p_638608b45bb34d",
+          "timestamp": "2026-11-10T13:31:00+04:00",
+          "actor": "School Liaison",
+          "prose": "ER-651 school marshal asks for an update on the boat trailer. The radio clerk has recorded the request and repeated the school's rear-yard contact number to the next shift."
+        },
+        {
+          "source_sequence": 13,
+          "record_id": "p_9b9382a9bf7a44",
+          "timestamp": "2026-11-10T13:52:00+04:00",
+          "actor": "Dispatch",
+          "prose": "ER-651 vehicle remains at the starting depot."
+        },
+        {
+          "source_sequence": 14,
+          "record_id": "p_472a795203674c",
+          "timestamp": "2026-11-10T14:05:00+04:00",
+          "actor": "Boat Desk",
+          "prose": "ER-651 trailer has been parked in its original space. The driver left the movement slip at the desk, where the depot clerk has marked the return time beside the request number."
+        },
+        {
+          "source_sequence": 15,
+          "record_id": "p_9b5c3ab4cb3c4a",
+          "timestamp": "2026-11-10T14:30:00+04:00",
+          "actor": "School Liaison",
+          "prose": "River School concludes its exercise receiving session."
+        }
+      ]
+    },
+    {
+      "base_incident_id": "b_430c27f97750",
+      "case_id": "c_65593a44d7f3",
+      "synthetic": true,
+      "outline_fixed_before_messages": {
+        "mechanism": "routing",
+        "request": "UA-304",
+        "date": "2026-11-11",
+        "anchor": "08:55",
+        "event": "Hold of the portable-toilet truck at East Yard",
+        "summary": "The only permitted bridge is closed to loaded trucks. The routing desk holds this truck at East Yard. Other notes discuss a corrected manifest and a later unload delay. A separate truck suffers a puncture.",
+        "record_plan": [
+          {
+            "source_sequence": 1,
+            "planned_prose_length": "short",
+            "planned_style": "handover note"
+          },
+          {
+            "source_sequence": 2,
+            "planned_prose_length": "medium",
+            "planned_style": "desk note"
+          },
+          {
+            "source_sequence": 3,
+            "planned_prose_length": "long",
+            "planned_style": "radio transcription"
+          },
+          {
+            "source_sequence": 4,
+            "planned_prose_length": "short",
+            "planned_style": "dispatch entry"
+          },
+          {
+            "source_sequence": 5,
+            "planned_prose_length": "medium",
+            "planned_style": "handover note"
+          },
+          {
+            "source_sequence": 6,
+            "planned_prose_length": "short",
+            "planned_style": "desk note"
+          },
+          {
+            "source_sequence": 7,
+            "planned_prose_length": "long",
+            "planned_style": "radio transcription"
+          },
+          {
+            "source_sequence": 8,
+            "planned_prose_length": "short",
+            "planned_style": "dispatch entry"
+          },
+          {
+            "source_sequence": 9,
+            "planned_prose_length": "short",
+            "planned_style": "handover note"
+          },
+          {
+            "source_sequence": 10,
+            "planned_prose_length": "medium",
+            "planned_style": "desk note"
+          },
+          {
+            "source_sequence": 11,
+            "planned_prose_length": "long",
+            "planned_style": "radio transcription"
+          },
+          {
+            "source_sequence": 12,
+            "planned_prose_length": "short",
+            "planned_style": "dispatch entry"
+          },
+          {
+            "source_sequence": 13,
+            "planned_prose_length": "medium",
+            "planned_style": "handover note"
+          },
+          {
+            "source_sequence": 14,
+            "planned_prose_length": "short",
+            "planned_style": "desk note"
+          },
+          {
+            "source_sequence": 15,
+            "planned_prose_length": "medium",
+            "planned_style": "radio transcription"
+          },
+          {
+            "source_sequence": 16,
+            "planned_prose_length": "short",
+            "planned_style": "dispatch entry"
+          }
+        ],
+        "anchor_chosen_before_messages": true,
+        "anchor_timestamp": "2026-11-11T08:55:00+04:00",
+        "anchor_record_id": "p_0081412bee944c",
+        "anchor_request": "UA-304"
+      },
+      "records": [
+        {
+          "source_sequence": 1,
+          "record_id": "p_4aafed4996e943",
+          "timestamp": "2026-11-11T06:29:00+04:00",
+          "actor": "Sanitation Desk",
+          "prose": "UA-304 requests portable toilets at East Camp."
+        },
+        {
+          "source_sequence": 2,
+          "record_id": "p_d21468705ca840",
+          "timestamp": "2026-11-11T06:55:00+04:00",
+          "actor": "Dispatch",
+          "prose": "UA-304 truck has four units loaded and a route sheet on the dashboard. East Camp has asked the receiving team to leave the first unloading bay clear for it."
+        },
+        {
+          "source_sequence": 3,
+          "record_id": "p_584c7c17073547",
+          "timestamp": "2026-11-11T07:16:00+04:00",
+          "actor": "Sanitation Desk",
+          "prose": "The sanitation exercise team will inspect handwashing points after the delivery demonstration. A volunteer has been assigned to note whether each station has soap and whether a wheelchair user can reach the tap. The checklist is in the green clipboard beside the office door. Spare paper towels are stored under the demonstration table; do not confuse them with the rolled route maps in the next crate. The observers will meet the team at the welfare tent."
+        },
+        {
+          "source_sequence": 4,
+          "record_id": "p_5149ffdecc9546",
+          "timestamp": "2026-11-11T07:36:00+04:00",
+          "actor": "Dispatch",
+          "prose": "UA-304 departs for East Yard staging."
+        },
+        {
+          "source_sequence": 5,
+          "record_id": "p_034ba64f613a4a",
+          "timestamp": "2026-11-11T07:58:00+04:00",
+          "actor": "Sanitation Desk",
+          "prose": "UA-304 manifest corrected because the initial copy listed three units while the loading tally shows four. The corrected copy has been passed to the driver and East Camp."
+        },
+        {
+          "source_sequence": 6,
+          "record_id": "p_328c08f042974a",
+          "timestamp": "2026-11-11T08:17:00+04:00",
+          "actor": "Dispatch",
+          "prose": "RE-895 stopped at Quarry Layby because its rear tyre is punctured."
+        },
+        {
+          "source_sequence": 7,
+          "record_id": "p_192e1579f0384b",
+          "timestamp": "2026-11-11T08:34:00+04:00",
+          "actor": "Sanitation Desk",
+          "prose": "East Camp has moved its morning briefing to the welfare tent and assigned two staff to guide arrivals from the main gate. A service vehicle is expected for the kitchen demonstration at the same time as the sanitation delivery, so the marshal should check each vehicle's request number before opening an unloading lane. The spare high-visibility jackets are on hooks inside the tent. Drivers may use the staff welfare area while waiting for an escort."
+        },
+        {
+          "source_sequence": 8,
+          "record_id": "p_e741a808709e40",
+          "timestamp": "2026-11-11T08:48:00+04:00",
+          "actor": "Dispatch",
+          "prose": "UA-304 has reached East Yard."
+        },
+        {
+          "source_sequence": 9,
+          "record_id": "p_0081412bee944c",
+          "timestamp": "2026-11-11T08:55:00+04:00",
+          "actor": "Dispatch",
+          "prose": "UA-304 held at East Yard: the only permitted bridge is closed to loaded trucks."
+        },
+        {
+          "source_sequence": 10,
+          "record_id": "p_b179cd51ffcd4e",
+          "timestamp": "2026-11-11T09:14:00+04:00",
+          "actor": "Sanitation Desk",
+          "prose": "UA-304 unloading slot is now later because East Camp's lifting operator is attending the first-aid drill. The camp has asked for a call before any vehicle enters its unloading lane."
+        },
+        {
+          "source_sequence": 11,
+          "record_id": "p_fd4c9085725c4d",
+          "timestamp": "2026-11-11T09:36:00+04:00",
+          "actor": "Dispatch",
+          "prose": "Handover on radio coverage: the fixed set at East Yard has a damaged microphone clip but transmits clearly. The spare handheld radio is charged and may be used for the driver briefing. Please keep the charging cradle on the office shelf so it does not get carried into a vehicle. The relief dispatcher should use the printed channel card, since the laminated one beside the window still shows the old exercise channel numbers."
+        },
+        {
+          "source_sequence": 12,
+          "record_id": "p_92b8a15b64164e",
+          "timestamp": "2026-11-11T09:58:00+04:00",
+          "actor": "Sanitation Desk",
+          "prose": "UA-304 driver remains at East Yard."
+        },
+        {
+          "source_sequence": 13,
+          "record_id": "p_cb05ad1afc214f",
+          "timestamp": "2026-11-11T10:19:00+04:00",
+          "actor": "Dispatch",
+          "prose": "The camp contact for UA-304 has changed because the morning marshal has finished the shift. The deputy marshal has the same desk telephone and has received a copy of the corrected manifest."
+        },
+        {
+          "source_sequence": 14,
+          "record_id": "p_d036db51107b49",
+          "timestamp": "2026-11-11T10:37:00+04:00",
+          "actor": "Sanitation Desk",
+          "prose": "UA-304 still marked held."
+        },
+        {
+          "source_sequence": 15,
+          "record_id": "p_9c2dc615b9ba4d",
+          "timestamp": "2026-11-11T10:53:00+04:00",
+          "actor": "Dispatch",
+          "prose": "UA-304 driver has moved to the signed waiting space inside East Yard. The yard clerk has asked drivers to keep the gate approach clear for the visiting observer coach."
+        },
+        {
+          "source_sequence": 16,
+          "record_id": "p_09d197b0899045",
+          "timestamp": "2026-11-11T11:19:00+04:00",
+          "actor": "Sanitation Desk",
+          "prose": "Sanitation exercise desk closes its current round."
+        }
+      ]
+    },
+    {
+      "base_incident_id": "b_27e89ed39a44",
+      "case_id": "c_0e9abd814823",
+      "synthetic": true,
+      "outline_fixed_before_messages": {
+        "mechanism": "routing",
+        "request": "NX-572",
+        "date": "2026-11-12",
+        "anchor": "17:35",
+        "event": "Diversion of a fodder truck from Orchard Road to the ring road",
+        "summary": "Standing water makes Orchard Road impassable at the cattle underpass, so routing directs the target to the ring road. A delayed start and rejected unloading position have separate causes. A longer note concerns a different request's weight limit.",
+        "record_plan": [
+          {
+            "source_sequence": 1,
+            "planned_prose_length": "short",
+            "planned_style": "desk note"
+          },
+          {
+            "source_sequence": 2,
+            "planned_prose_length": "long",
+            "planned_style": "radio transcription"
+          },
+          {
+            "source_sequence": 3,
+            "planned_prose_length": "short",
+            "planned_style": "dispatch entry"
+          },
+          {
+            "source_sequence": 4,
+            "planned_prose_length": "medium",
+            "planned_style": "handover note"
+          },
+          {
+            "source_sequence": 5,
+            "planned_prose_length": "short",
+            "planned_style": "desk note"
+          },
+          {
+            "source_sequence": 6,
+            "planned_prose_length": "medium",
+            "planned_style": "radio transcription"
+          },
+          {
+            "source_sequence": 7,
+            "planned_prose_length": "medium",
+            "planned_style": "dispatch entry"
+          },
+          {
+            "source_sequence": 8,
+            "planned_prose_length": "short",
+            "planned_style": "handover note"
+          },
+          {
+            "source_sequence": 9,
+            "planned_prose_length": "long",
+            "planned_style": "desk note"
+          },
+          {
+            "source_sequence": 10,
+            "planned_prose_length": "short",
+            "planned_style": "radio transcription"
+          },
+          {
+            "source_sequence": 11,
+            "planned_prose_length": "medium",
+            "planned_style": "dispatch entry"
+          },
+          {
+            "source_sequence": 12,
+            "planned_prose_length": "long",
+            "planned_style": "handover note"
+          },
+          {
+            "source_sequence": 13,
+            "planned_prose_length": "short",
+            "planned_style": "desk note"
+          },
+          {
+            "source_sequence": 14,
+            "planned_prose_length": "medium",
+            "planned_style": "radio transcription"
+          },
+          {
+            "source_sequence": 15,
+            "planned_prose_length": "short",
+            "planned_style": "dispatch entry"
+          }
+        ],
+        "anchor_chosen_before_messages": true,
+        "anchor_timestamp": "2026-11-12T17:35:00+04:00",
+        "anchor_record_id": "p_fe1dad6ac9b04d",
+        "anchor_request": "NX-572"
+      },
+      "records": [
+        {
+          "source_sequence": 1,
+          "record_id": "p_d3d24cc28e8c4f",
+          "timestamp": "2026-11-12T15:12:00+04:00",
+          "actor": "Farm Liaison",
+          "prose": "NX-572 requests a fodder delivery to Orchard Refuge."
+        },
+        {
+          "source_sequence": 2,
+          "record_id": "p_c7f600f2b77a47",
+          "timestamp": "2026-11-12T15:38:00+04:00",
+          "actor": "Dispatch",
+          "prose": "The afternoon farm exercise includes a check of the refuge's feed storage area. The receiving team should record any damaged bins on the inspection sheet and keep the lids closed between checks. Visitors are being shown the animal pens in small groups, so vehicles must wait for the marshal before crossing the yard. Spare boots are stored by the wash station, and the exercise observer will collect the inspection sheets after the final tour returns."
+        },
+        {
+          "source_sequence": 3,
+          "record_id": "p_7c0b4df720864b",
+          "timestamp": "2026-11-12T15:59:00+04:00",
+          "actor": "Farm Liaison",
+          "prose": "NX-572 truck loaded and strapped."
+        },
+        {
+          "source_sequence": 4,
+          "record_id": "p_f45c71ccf38a4e",
+          "timestamp": "2026-11-12T16:21:00+04:00",
+          "actor": "Dispatch",
+          "prose": "NX-572 scheduled route is Orchard Road. The driver has a map showing the ring road as the designated alternative and will call the desk at the fuel station junction."
+        },
+        {
+          "source_sequence": 5,
+          "record_id": "p_4bc4dbbaa26046",
+          "timestamp": "2026-11-12T16:40:00+04:00",
+          "actor": "Farm Liaison",
+          "prose": "NX-572 moving past the fuel station."
+        },
+        {
+          "source_sequence": 6,
+          "record_id": "p_8dbd75d9c44d47",
+          "timestamp": "2026-11-12T17:01:00+04:00",
+          "actor": "Dispatch",
+          "prose": "NX-572 start was delayed because the driver's radio battery was flat. The depot issued a charged battery before departure and checked that the driver could hear the dispatch channel."
+        },
+        {
+          "source_sequence": 7,
+          "record_id": "p_21e9d475c4204d",
+          "timestamp": "2026-11-12T17:22:00+04:00",
+          "actor": "Dispatch",
+          "prose": "NX-572 is diverted from Orchard Road to the ring road because standing water makes the cattle underpass on Orchard Road impassable. The driver acknowledged the ring-road instruction at the fuel station junction."
+        },
+        {
+          "source_sequence": 8,
+          "record_id": "p_fe1dad6ac9b04d",
+          "timestamp": "2026-11-12T17:35:00+04:00",
+          "actor": "Farm Liaison",
+          "prose": "NX-572 diversion recorded: truck taking the ring road."
+        },
+        {
+          "source_sequence": 9,
+          "record_id": "p_b987c92306ec43",
+          "timestamp": "2026-11-12T17:52:00+04:00",
+          "actor": "Dispatch",
+          "prose": "GV-456 has been diverted because the Mill Lane bridge has a weight limit below that vehicle's loaded weight. It is using the northern service road under the direction of the road marshal. The bridge sign is visible from the junction and the driver stopped before entering it. Keep the GV-456 revised route sheet with its movement log, and tell its receiving team that the service-road approach reaches the opposite gate."
+        },
+        {
+          "source_sequence": 10,
+          "record_id": "p_a0ada748e20d4a",
+          "timestamp": "2026-11-12T18:11:00+04:00",
+          "actor": "Farm Liaison",
+          "prose": "NX-572 driver calls from the ring-road layby."
+        },
+        {
+          "source_sequence": 11,
+          "record_id": "p_3d564fe1d7ee40",
+          "timestamp": "2026-11-12T18:34:00+04:00",
+          "actor": "Dispatch",
+          "prose": "NX-572 proposed unloading position was rejected because it would obstruct the refuge's pedestrian escape lane. The receiving marshal has marked a different position beside the feed store for the driver to use."
+        },
+        {
+          "source_sequence": 12,
+          "record_id": "p_b9f224100ea544",
+          "timestamp": "2026-11-12T18:57:00+04:00",
+          "actor": "Farm Liaison",
+          "prose": "The refuge team is preparing a short demonstration of the new feeding rota for the evening volunteers. Please leave the rota board in the welfare room until the exercise controller has photographed it. Empty feed sacks should be folded into the marked cage, with torn sacks kept in a separate pile for the waste check. The controller also requested that spare marker pens be returned to the office rather than left on the feed-store shelves."
+        },
+        {
+          "source_sequence": 13,
+          "record_id": "p_575808e70dcc49",
+          "timestamp": "2026-11-12T19:20:00+04:00",
+          "actor": "Dispatch",
+          "prose": "NX-572 reports arrival at the refuge approach."
+        },
+        {
+          "source_sequence": 14,
+          "record_id": "p_7279da5d2e6e44",
+          "timestamp": "2026-11-12T19:35:00+04:00",
+          "actor": "Farm Liaison",
+          "prose": "NX-572 driver has been met by the receiving marshal. The unloading tally will be written on the paper form because the refuge tablet is being used for the volunteer headcount."
+        },
+        {
+          "source_sequence": 15,
+          "record_id": "p_4284f4e1371444",
+          "timestamp": "2026-11-12T20:01:00+04:00",
+          "actor": "Dispatch",
+          "prose": "Farm delivery desk closes the exercise movement board."
+        }
+      ]
+    },
+    {
+      "base_incident_id": "b_2d4adced009b",
+      "case_id": "c_e9ae17ce7647",
+      "synthetic": true,
+      "outline_fixed_before_messages": {
+        "mechanism": "routing",
+        "request": "SG-983",
+        "date": "2026-11-13",
+        "anchor": "14:45",
+        "event": "Return of a field-kitchen van from Meadow Spur",
+        "summary": "The culvert at Meadow Spur has lost its deck and has no approved vehicle crossing. A radio report and a later desk account independently connect that condition to the target's return. A manifest change and a departure delay have different causes.",
+        "record_plan": [
+          {
+            "source_sequence": 1,
+            "planned_prose_length": "short",
+            "planned_style": "radio transcription"
+          },
+          {
+            "source_sequence": 2,
+            "planned_prose_length": "medium",
+            "planned_style": "dispatch entry"
+          },
+          {
+            "source_sequence": 3,
+            "planned_prose_length": "long",
+            "planned_style": "handover note"
+          },
+          {
+            "source_sequence": 4,
+            "planned_prose_length": "short",
+            "planned_style": "desk note"
+          },
+          {
+            "source_sequence": 5,
+            "planned_prose_length": "medium",
+            "planned_style": "radio transcription"
+          },
+          {
+            "source_sequence": 6,
+            "planned_prose_length": "short",
+            "planned_style": "dispatch entry"
+          },
+          {
+            "source_sequence": 7,
+            "planned_prose_length": "long",
+            "planned_style": "handover note"
+          },
+          {
+            "source_sequence": 8,
+            "planned_prose_length": "short",
+            "planned_style": "desk note"
+          },
+          {
+            "source_sequence": 9,
+            "planned_prose_length": "medium",
+            "planned_style": "radio transcription"
+          },
+          {
+            "source_sequence": 10,
+            "planned_prose_length": "short",
+            "planned_style": "dispatch entry"
+          },
+          {
+            "source_sequence": 11,
+            "planned_prose_length": "short",
+            "planned_style": "handover note"
+          },
+          {
+            "source_sequence": 12,
+            "planned_prose_length": "long",
+            "planned_style": "desk note"
+          },
+          {
+            "source_sequence": 13,
+            "planned_prose_length": "medium",
+            "planned_style": "radio transcription"
+          },
+          {
+            "source_sequence": 14,
+            "planned_prose_length": "short",
+            "planned_style": "dispatch entry"
+          },
+          {
+            "source_sequence": 15,
+            "planned_prose_length": "medium",
+            "planned_style": "handover note"
+          },
+          {
+            "source_sequence": 16,
+            "planned_prose_length": "short",
+            "planned_style": "desk note"
+          }
+        ],
+        "anchor_chosen_before_messages": true,
+        "anchor_timestamp": "2026-11-13T14:45:00+04:00",
+        "anchor_record_id": "p_fd1191c744ba4f",
+        "anchor_request": "SG-983"
+      },
+      "records": [
+        {
+          "source_sequence": 1,
+          "record_id": "p_536ec3df74dd47",
+          "timestamp": "2026-11-13T12:17:00+04:00",
+          "actor": "Kitchen Desk",
+          "prose": "SG-983 requests field-kitchen equipment at Meadow Rest Point."
+        },
+        {
+          "source_sequence": 2,
+          "record_id": "p_cfa2c3b83e4944",
+          "timestamp": "2026-11-13T12:46:00+04:00",
+          "actor": "Dispatch",
+          "prose": "SG-983 van is assigned to Meadow Spur. The driver has checked the destination name with the kitchen desk and has a paper map for the receiving yard."
+        },
+        {
+          "source_sequence": 3,
+          "record_id": "p_779231566f6745",
+          "timestamp": "2026-11-13T13:08:00+04:00",
+          "actor": "Kitchen Desk",
+          "prose": "The kitchen demonstration starts after the evacuation briefing, and volunteers should keep the preparation tables free until that briefing ends. The cooler boxes beside the door contain training props rather than food for service. The handwashing station has clean towels in the lower crate. The exercise observer will check the layout with the catering lead, then invite visitors into the tent in small groups. Empty packaging should go into the covered cage outside."
+        },
+        {
+          "source_sequence": 4,
+          "record_id": "p_e2dfaf8f8f3943",
+          "timestamp": "2026-11-13T13:30:00+04:00",
+          "actor": "Dispatch",
+          "prose": "SG-983 van leaving the depot."
+        },
+        {
+          "source_sequence": 5,
+          "record_id": "p_175c33e057554b",
+          "timestamp": "2026-11-13T13:51:00+04:00",
+          "actor": "Dispatch",
+          "prose": "SG-983 driver confirms turning back from Meadow Spur: the culvert deck has washed out and there is no approved vehicle crossing. The van is now returning to depot."
+        },
+        {
+          "source_sequence": 6,
+          "record_id": "p_4e527852f2e643",
+          "timestamp": "2026-11-13T14:13:00+04:00",
+          "actor": "Kitchen Desk",
+          "prose": "SG-983 driver reports turning around."
+        },
+        {
+          "source_sequence": 7,
+          "record_id": "p_7fec5cd4df184f",
+          "timestamp": "2026-11-13T14:30:00+04:00",
+          "actor": "Dispatch",
+          "prose": "HC-620 is returning because its assigned vehicle has an engine warning and the depot mechanic asked the driver to stop the deployment. It is using the service lane back to the workshop entrance, where a mechanic will meet it. The kitchen desk has been told that this affects HC-620's catering delivery. Keep the engine warning entry with the vehicle inspection record, and do not add it to the road condition board."
+        },
+        {
+          "source_sequence": 8,
+          "record_id": "p_fd1191c744ba4f",
+          "timestamp": "2026-11-13T14:45:00+04:00",
+          "actor": "Dispatch",
+          "prose": "SG-983 returned from Meadow Spur. Van back inside depot gate."
+        },
+        {
+          "source_sequence": 9,
+          "record_id": "p_fab85163b16149",
+          "timestamp": "2026-11-13T15:04:00+04:00",
+          "actor": "Kitchen Desk",
+          "prose": "SG-983 manifest was revised because the original named the main hall rather than the Meadow Rest Point tent. The receiving address on the revised copy matches the kitchen desk's request sheet."
+        },
+        {
+          "source_sequence": 10,
+          "record_id": "p_aa5b383e998f43",
+          "timestamp": "2026-11-13T15:24:00+04:00",
+          "actor": "Dispatch",
+          "prose": "SG-983 vehicle parked by the depot fence."
+        },
+        {
+          "source_sequence": 11,
+          "record_id": "p_60b6fe06e8294f",
+          "timestamp": "2026-11-13T15:42:00+04:00",
+          "actor": "Kitchen Desk",
+          "prose": "SG-983 returned from Meadow Spur because the washed-out culvert deck left no approved vehicle crossing."
+        },
+        {
+          "source_sequence": 12,
+          "record_id": "p_c15138a485fb47",
+          "timestamp": "2026-11-13T16:03:00+04:00",
+          "actor": "Dispatch",
+          "prose": "For the depot handover, the catering van keys are to remain at the dispatch desk until the relief driver has signed the collection book. The loading team has put spare straps on the rack beside the roller door; please coil them after use rather than leaving them on the floor. The demonstration crew will be moving tables through that door during the reset, and the supervisor wants a clear walkway for that movement."
+        },
+        {
+          "source_sequence": 13,
+          "record_id": "p_3c4312d0f0c748",
+          "timestamp": "2026-11-13T16:24:00+04:00",
+          "actor": "Kitchen Desk",
+          "prose": "SG-983 left the depot late because its driver attended the mandatory briefing. The desk has recorded that departure delay on the exercise timing sheet so the observers can reconcile the schedule."
+        },
+        {
+          "source_sequence": 14,
+          "record_id": "p_683e175af67f4b",
+          "timestamp": "2026-11-13T16:42:00+04:00",
+          "actor": "Dispatch",
+          "prose": "SG-983 return remains on the board."
+        },
+        {
+          "source_sequence": 15,
+          "record_id": "p_650cabe2ee414f",
+          "timestamp": "2026-11-13T16:45:00+04:00",
+          "actor": "Kitchen Desk",
+          "prose": "The SG-983 receiving contact has been briefed on the recorded return time. The contact will keep the van's loading tally with the rest point paperwork until the next exercise round begins."
+        },
+        {
+          "source_sequence": 16,
+          "record_id": "p_b1c378a9934745",
+          "timestamp": "2026-11-13T17:08:00+04:00",
+          "actor": "Dispatch",
+          "prose": "Depot ends the kitchen exercise movement session."
+        }
+      ]
+    }
+  ]
+}

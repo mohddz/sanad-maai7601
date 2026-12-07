@@ -1,0 +1,12 @@
+{
+  "status": "Structural validation only; not label validation or proof of authoring chronology",
+  "public_sha256": "0959334940a433abadc603210c9e36a04fe6d8360091204798695e189a8f6fbe",
+  "public_digest": "c086e3c0926f40b32a5458db3e69134bfe7831eee9756e0d239ace5f022f47d5",
+  "cases": 12,
+  "queries": 24,
+  "source_records": 187,
+  "public_records": 163,
+  "time_excluded_records": 24,
+  "all_windows_exactly_match": true,
+  "every_query_variant_matches": true
+}

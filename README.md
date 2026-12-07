@@ -39,3 +39,5 @@ uv run --locked ruff format --check src tests
 ```
 
 `sanad simulate` still generates debugging records and simulator truth. Use `sanad build-benchmark` for ranking inputs. The original proposal's multilingual agents, broader learning loop and repeated-exercise verification are future work.
+
+`src/sanad/learning/` contains legacy, unimplemented proposal scaffolding. It is outside the evidence-ranking experiment and is not a delivered cause-analysis or corrective-action system.

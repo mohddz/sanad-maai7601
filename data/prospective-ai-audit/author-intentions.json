@@ -1,0 +1,188 @@
+{
+  "format_version": 1,
+  "visibility": "WITHHOLD FROM REVIEWERS. AI author intentions only, not final labels or adjudication.",
+  "predeclared_totals": {
+    "no-support": 3,
+    "single-support": 6,
+    "multiple-support": 3
+  },
+  "incidents": [
+    {
+      "base_incident_id": "b_534d4630d5d6",
+      "case_id": "c_1d20db1385e7",
+      "mechanism": "inventory",
+      "request": "QF-247",
+      "scenario_intention": "no-support",
+      "intended_sufficient_passage_ids": [],
+      "query_ids": [
+        "q_e158eb3474654a",
+        "q_7ce0da5f1b684b"
+      ],
+      "note": "Authoring intention only. Strict passage-level review may disagree; do not change the packet to restore intended quotas."
+    },
+    {
+      "base_incident_id": "b_d416718b3151",
+      "case_id": "c_0af9de34c753",
+      "mechanism": "inventory",
+      "request": "MN-583",
+      "scenario_intention": "single-support",
+      "intended_sufficient_passage_ids": [
+        "p_8852534a305140"
+      ],
+      "query_ids": [
+        "q_3960d99f738d4d",
+        "q_c9889cbb3d3347"
+      ],
+      "note": "Authoring intention only. Strict passage-level review may disagree; do not change the packet to restore intended quotas."
+    },
+    {
+      "base_incident_id": "b_2695d57e8df0",
+      "case_id": "c_639df41e626d",
+      "mechanism": "inventory",
+      "request": "HV-916",
+      "scenario_intention": "single-support",
+      "intended_sufficient_passage_ids": [
+        "p_1c314a7413bf43"
+      ],
+      "query_ids": [
+        "q_760e091c8ae543",
+        "q_19b6a70bc6e44d"
+      ],
+      "note": "Authoring intention only. Strict passage-level review may disagree; do not change the packet to restore intended quotas."
+    },
+    {
+      "base_incident_id": "b_26b87c98d18b",
+      "case_id": "c_d41c8336e869",
+      "mechanism": "inventory",
+      "request": "JL-362",
+      "scenario_intention": "multiple-support",
+      "intended_sufficient_passage_ids": [
+        "p_ec1ed2b1a9b34c",
+        "p_0380bc163f014f"
+      ],
+      "query_ids": [
+        "q_8cb28756772745",
+        "q_2d9eef339a6e48"
+      ],
+      "note": "Authoring intention only. Strict passage-level review may disagree; do not change the packet to restore intended quotas."
+    },
+    {
+      "base_incident_id": "b_2a7a23c98a90",
+      "case_id": "c_e5f69f72f352",
+      "mechanism": "release-authorization",
+      "request": "PK-705",
+      "scenario_intention": "no-support",
+      "intended_sufficient_passage_ids": [],
+      "query_ids": [
+        "q_f2bfe837dd1345",
+        "q_58821409f5a041"
+      ],
+      "note": "Authoring intention only. Strict passage-level review may disagree; do not change the packet to restore intended quotas."
+    },
+    {
+      "base_incident_id": "b_88c6c05d5793",
+      "case_id": "c_d44a896fc6af",
+      "mechanism": "release-authorization",
+      "request": "DC-438",
+      "scenario_intention": "single-support",
+      "intended_sufficient_passage_ids": [
+        "p_380e3fe36e4c46"
+      ],
+      "query_ids": [
+        "q_a3fa3c62753f48",
+        "q_957b77d1521542"
+      ],
+      "note": "Authoring intention only. Strict passage-level review may disagree; do not change the packet to restore intended quotas."
+    },
+    {
+      "base_incident_id": "b_44634f665ce1",
+      "case_id": "c_421d09346716",
+      "mechanism": "release-authorization",
+      "request": "BW-129",
+      "scenario_intention": "single-support",
+      "intended_sufficient_passage_ids": [
+        "p_67bcdc22e5704c"
+      ],
+      "query_ids": [
+        "q_048e12d5f3e645",
+        "q_6521a39713e044"
+      ],
+      "note": "Authoring intention only. Strict passage-level review may disagree; do not change the packet to restore intended quotas."
+    },
+    {
+      "base_incident_id": "b_ae4ad8c61ceb",
+      "case_id": "c_7390d9734d8e",
+      "mechanism": "release-authorization",
+      "request": "ZT-864",
+      "scenario_intention": "multiple-support",
+      "intended_sufficient_passage_ids": [
+        "p_ebe29ffd302f44",
+        "p_f02956a6fcf447"
+      ],
+      "query_ids": [
+        "q_70247aeec8444a",
+        "q_cd6c9515318646"
+      ],
+      "note": "Authoring intention only. Strict passage-level review may disagree; do not change the packet to restore intended quotas."
+    },
+    {
+      "base_incident_id": "b_824ad5995f9a",
+      "case_id": "c_c014e3eda796",
+      "mechanism": "routing",
+      "request": "ER-651",
+      "scenario_intention": "no-support",
+      "intended_sufficient_passage_ids": [],
+      "query_ids": [
+        "q_5dfb05ab229b40",
+        "q_63a795ad6b474b"
+      ],
+      "note": "Authoring intention only. Strict passage-level review may disagree; do not change the packet to restore intended quotas."
+    },
+    {
+      "base_incident_id": "b_430c27f97750",
+      "case_id": "c_65593a44d7f3",
+      "mechanism": "routing",
+      "request": "UA-304",
+      "scenario_intention": "single-support",
+      "intended_sufficient_passage_ids": [
+        "p_0081412bee944c"
+      ],
+      "query_ids": [
+        "q_659c86b915834e",
+        "q_7fed1c1395a647"
+      ],
+      "note": "Authoring intention only. Strict passage-level review may disagree; do not change the packet to restore intended quotas."
+    },
+    {
+      "base_incident_id": "b_27e89ed39a44",
+      "case_id": "c_0e9abd814823",
+      "mechanism": "routing",
+      "request": "NX-572",
+      "scenario_intention": "single-support",
+      "intended_sufficient_passage_ids": [
+        "p_21e9d475c4204d"
+      ],
+      "query_ids": [
+        "q_9b8305ac76944e",
+        "q_831c9cccf2aa4c"
+      ],
+      "note": "Authoring intention only. Strict passage-level review may disagree; do not change the packet to restore intended quotas."
+    },
+    {
+      "base_incident_id": "b_2d4adced009b",
+      "case_id": "c_e9ae17ce7647",
+      "mechanism": "routing",
+      "request": "SG-983",
+      "scenario_intention": "multiple-support",
+      "intended_sufficient_passage_ids": [
+        "p_175c33e057554b",
+        "p_60b6fe06e8294f"
+      ],
+      "query_ids": [
+        "q_ad435e3a3eee4d",
+        "q_a3fabd8645794c"
+      ],
+      "note": "Authoring intention only. Strict passage-level review may disagree; do not change the packet to restore intended quotas."
+    }
+  ]
+}

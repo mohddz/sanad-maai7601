@@ -1,7 +1,7 @@
 [project]
 name = "sanad"
 version = "0.1.0"
-description = "Institutional learning for crisis management, verified on a simulated island (MAAI7601 Applied NLP project)"
+description = "Evidence retrieval over English flood exercise logs (MAAI7601 Applied NLP project)"
 authors = [{ name = "Mohamed Saqer Mohamed Saif Alzaabi" }]
 readme = "README.md"
 requires-python = ">=3.12"

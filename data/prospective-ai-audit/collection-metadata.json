@@ -1,0 +1,703 @@
+{
+  "format_version": 1,
+  "provenance": {
+    "author": "AI author session",
+    "human_authored": false,
+    "real_records": false,
+    "author_context": "Read only docs/prospective-ai-audit-protocol.md; did not inspect earlier examples, data, labels, scores, reviews or ranker output.",
+    "creation_date": "2026-12-07",
+    "timezone": "Asia/Dubai",
+    "method": "Incident outlines, named visible anchors and whole-incident record length/style plans fixed before source prose. Source messages independently authored from those outlines; window extraction uses time only."
+  },
+  "scope": "Separate capped prospective AI-only synthetic stress audit; no independent-human annotation or real-record evaluation.",
+  "sampling_unit": "base_incident_id; 12 incidents maximum, with two correlated wording variants each",
+  "ranker_input_file": "public.json",
+  "private_files": [
+    "source-logs.json",
+    "collection-metadata.json",
+    "author-intentions.json"
+  ],
+  "author_intentions_withheld_from_reviewers": true,
+  "selection_rule": "Inclusive two hours before to two hours after each prechosen named visible event; keep every whole record and sort by timestamp then source sequence.",
+  "record_length_plan_bands": {
+    "short": "<=25 prose words",
+    "medium": "26-65 prose words",
+    "long": ">=66 prose words"
+  },
+  "no_ranker_or_diagnostic_used": true,
+  "counts": {
+    "base_incidents": 12,
+    "cases": 12,
+    "queries": 24,
+    "source_records": 187,
+    "public_passages": 163,
+    "mechanisms": {
+      "inventory": 4,
+      "release-authorization": 4,
+      "routing": 4
+    }
+  },
+  "incidents": [
+    {
+      "base_incident_id": "b_534d4630d5d6",
+      "case_id": "c_1d20db1385e7",
+      "mechanism": "inventory",
+      "request": "QF-247",
+      "query_variants": [
+        {
+          "query_id": "q_e158eb3474654a",
+          "wording": "operational",
+          "text": "Why were only 30 blanket packs released for QF-247?"
+        },
+        {
+          "query_id": "q_7ce0da5f1b684b",
+          "wording": "ordinary-language",
+          "text": "What explains QF-247 getting 30 blanket packs instead of the 60 it asked for?"
+        }
+      ],
+      "paired_query_equivalence": "Both ask for the reason for the same request outcome/status at the fixed anchor; neither adds a new fact needed to answer.",
+      "anchor": {
+        "timestamp": "2026-11-02T14:10:00+04:00",
+        "record_id": "p_19554e80127640",
+        "visible_event": "Release of 30 of 60 requested blanket packs",
+        "chosen_in_outline_before_source_messages": true
+      },
+      "window": {
+        "start_inclusive": "2026-11-02T12:10:00+04:00",
+        "end_inclusive": "2026-11-02T16:10:00+04:00",
+        "selection": "Every whole source record with timestamp in the inclusive window; timestamp then source_sequence order; no content filtering.",
+        "included_record_ids": [
+          "p_9ad4453030e943",
+          "p_9d5eed93c23046",
+          "p_0e0071d1d21f48",
+          "p_daaaf86e24624f",
+          "p_9794546fbf444a",
+          "p_0cd83e72710d41",
+          "p_445fdcf1e45149",
+          "p_19554e80127640",
+          "p_ac767b6effbe47",
+          "p_e92f6c9142c44f",
+          "p_aa46e44a37c04a",
+          "p_058694d131d542",
+          "p_6686e3adf0ec4c",
+          "p_541f762cf6ef43"
+        ],
+        "excluded_by_time_only": [
+          "p_4fec5ca19b4d46",
+          "p_04ef302ce06c4b"
+        ]
+      },
+      "counts": {
+        "source_records": 16,
+        "public_records": 14,
+        "queries": 2
+      }
+    },
+    {
+      "base_incident_id": "b_d416718b3151",
+      "case_id": "c_0af9de34c753",
+      "mechanism": "inventory",
+      "request": "MN-583",
+      "query_variants": [
+        {
+          "query_id": "q_3960d99f738d4d",
+          "wording": "operational",
+          "text": "Why did the issue for MN-583 contain 18 water cases rather than 24?"
+        },
+        {
+          "query_id": "q_c9889cbb3d3347",
+          "wording": "ordinary-language",
+          "text": "What made MN-583 receive six fewer water cases than requested?"
+        }
+      ],
+      "paired_query_equivalence": "Both ask for the reason for the same request outcome/status at the fixed anchor; neither adds a new fact needed to answer.",
+      "anchor": {
+        "timestamp": "2026-11-03T09:35:00+04:00",
+        "record_id": "p_7ba030ed8f914a",
+        "visible_event": "Release of 18 of 24 drinking-water cases",
+        "chosen_in_outline_before_source_messages": true
+      },
+      "window": {
+        "start_inclusive": "2026-11-03T07:35:00+04:00",
+        "end_inclusive": "2026-11-03T11:35:00+04:00",
+        "selection": "Every whole source record with timestamp in the inclusive window; timestamp then source_sequence order; no content filtering.",
+        "included_record_ids": [
+          "p_4dd753077cba47",
+          "p_bf82e871a15949",
+          "p_f8594d967e8947",
+          "p_ab42f0fcada148",
+          "p_8852534a305140",
+          "p_a3cfb89a4e2748",
+          "p_7ba030ed8f914a",
+          "p_4f52bf4a34f44e",
+          "p_067ede3efaf142",
+          "p_dce0f2ec96824c",
+          "p_d34dc78a7bf641",
+          "p_e1687588548543",
+          "p_921620c4df3d45"
+        ],
+        "excluded_by_time_only": [
+          "p_28934fc2126c49",
+          "p_448c21d1e1e440"
+        ]
+      },
+      "counts": {
+        "source_records": 15,
+        "public_records": 13,
+        "queries": 2
+      }
+    },
+    {
+      "base_incident_id": "b_2695d57e8df0",
+      "case_id": "c_639df41e626d",
+      "mechanism": "inventory",
+      "request": "HV-916",
+      "query_variants": [
+        {
+          "query_id": "q_760e091c8ae543",
+          "wording": "operational",
+          "text": "Why was pump-kit request HV-916 held at stores?"
+        },
+        {
+          "query_id": "q_19b6a70bc6e44d",
+          "wording": "ordinary-language",
+          "text": "What kept the pump kit for HV-916 from leaving the store?"
+        }
+      ],
+      "paired_query_equivalence": "Both ask for the reason for the same request outcome/status at the fixed anchor; neither adds a new fact needed to answer.",
+      "anchor": {
+        "timestamp": "2026-11-04T16:20:00+04:00",
+        "record_id": "p_7bd433fd3f004e",
+        "visible_event": "Hold of the pump kit request at stores",
+        "chosen_in_outline_before_source_messages": true
+      },
+      "window": {
+        "start_inclusive": "2026-11-04T14:20:00+04:00",
+        "end_inclusive": "2026-11-04T18:20:00+04:00",
+        "selection": "Every whole source record with timestamp in the inclusive window; timestamp then source_sequence order; no content filtering.",
+        "included_record_ids": [
+          "p_d388c00e0c874d",
+          "p_3656fa53b5434d",
+          "p_9f6e834590ee42",
+          "p_a03e1560572244",
+          "p_921ab460058b41",
+          "p_5fa820dd650840",
+          "p_32f9a9d504664b",
+          "p_7bd433fd3f004e",
+          "p_1c314a7413bf43",
+          "p_d24b7723c6ad49",
+          "p_dd3d8d0a07bf41",
+          "p_23acce0e085e4a",
+          "p_b53d79dc7a514d",
+          "p_20ec2186f89a41"
+        ],
+        "excluded_by_time_only": [
+          "p_90c2d129679d46",
+          "p_0060faa51a3a45"
+        ]
+      },
+      "counts": {
+        "source_records": 16,
+        "public_records": 14,
+        "queries": 2
+      }
+    },
+    {
+      "base_incident_id": "b_26b87c98d18b",
+      "case_id": "c_d41c8336e869",
+      "mechanism": "inventory",
+      "request": "JL-362",
+      "query_variants": [
+        {
+          "query_id": "q_8cb28756772745",
+          "wording": "operational",
+          "text": "Why were only eight lantern sets issued against JL-362?"
+        },
+        {
+          "query_id": "q_2d9eef339a6e48",
+          "wording": "ordinary-language",
+          "text": "Why did JL-362 get eight lantern sets when it needed twelve?"
+        }
+      ],
+      "paired_query_equivalence": "Both ask for the reason for the same request outcome/status at the fixed anchor; neither adds a new fact needed to answer.",
+      "anchor": {
+        "timestamp": "2026-11-05T11:50:00+04:00",
+        "record_id": "p_e899ade7f37c46",
+        "visible_event": "Release of 8 of 12 lantern sets",
+        "chosen_in_outline_before_source_messages": true
+      },
+      "window": {
+        "start_inclusive": "2026-11-05T09:50:00+04:00",
+        "end_inclusive": "2026-11-05T13:50:00+04:00",
+        "selection": "Every whole source record with timestamp in the inclusive window; timestamp then source_sequence order; no content filtering.",
+        "included_record_ids": [
+          "p_056c0851cbf94e",
+          "p_3833567aaa8a42",
+          "p_abef208f815b40",
+          "p_56d95c58390543",
+          "p_5422b712105b4c",
+          "p_ec1ed2b1a9b34c",
+          "p_e899ade7f37c46",
+          "p_eaa8b6d42d7d45",
+          "p_333636bb563b4b",
+          "p_0380bc163f014f",
+          "p_f1fea1d37e7849",
+          "p_6a51293842f04f",
+          "p_d632da46890241"
+        ],
+        "excluded_by_time_only": [
+          "p_c0180a72b4cc43",
+          "p_b49f558a842346"
+        ]
+      },
+      "counts": {
+        "source_records": 15,
+        "public_records": 13,
+        "queries": 2
+      }
+    },
+    {
+      "base_incident_id": "b_2a7a23c98a90",
+      "case_id": "c_e5f69f72f352",
+      "mechanism": "release-authorization",
+      "request": "PK-705",
+      "query_variants": [
+        {
+          "query_id": "q_f2bfe837dd1345",
+          "wording": "operational",
+          "text": "Why was PK-705 still on hold at the end of the shift?"
+        },
+        {
+          "query_id": "q_58821409f5a041",
+          "wording": "ordinary-language",
+          "text": "What was keeping the sandbags for PK-705 from being released when the shift ended?"
+        }
+      ],
+      "paired_query_equivalence": "Both ask for the reason for the same request outcome/status at the fixed anchor; neither adds a new fact needed to answer.",
+      "anchor": {
+        "timestamp": "2026-11-06T18:00:00+04:00",
+        "record_id": "p_ca702c2bc3fe40",
+        "visible_event": "Unresolved end-of-shift hold on a sandbag request",
+        "chosen_in_outline_before_source_messages": true
+      },
+      "window": {
+        "start_inclusive": "2026-11-06T16:00:00+04:00",
+        "end_inclusive": "2026-11-06T20:00:00+04:00",
+        "selection": "Every whole source record with timestamp in the inclusive window; timestamp then source_sequence order; no content filtering.",
+        "included_record_ids": [
+          "p_91309787645243",
+          "p_f4e9a53c7b9b45",
+          "p_2cfd348529324f",
+          "p_8c02095b5d3647",
+          "p_ae08ef26f7a94c",
+          "p_3499acb9970341",
+          "p_d5e9870c8d0a4e",
+          "p_ca702c2bc3fe40",
+          "p_4e0d540e475049",
+          "p_42ff2c82673540",
+          "p_52884def218345",
+          "p_f2e207bc8b9841",
+          "p_ced605a6142d4b",
+          "p_f384db47529b45"
+        ],
+        "excluded_by_time_only": [
+          "p_28d5ccba000f4c",
+          "p_fa0c37ed128946"
+        ]
+      },
+      "counts": {
+        "source_records": 16,
+        "public_records": 14,
+        "queries": 2
+      }
+    },
+    {
+      "base_incident_id": "b_88c6c05d5793",
+      "case_id": "c_d44a896fc6af",
+      "mechanism": "release-authorization",
+      "request": "DC-438",
+      "query_variants": [
+        {
+          "query_id": "q_a3fa3c62753f48",
+          "wording": "operational",
+          "text": "Why was generator request DC-438 put on release hold?"
+        },
+        {
+          "query_id": "q_957b77d1521542",
+          "wording": "ordinary-language",
+          "text": "What stopped the generator for DC-438 from being released?"
+        }
+      ],
+      "paired_query_equivalence": "Both ask for the reason for the same request outcome/status at the fixed anchor; neither adds a new fact needed to answer.",
+      "anchor": {
+        "timestamp": "2026-11-07T13:25:00+04:00",
+        "record_id": "p_380e3fe36e4c46",
+        "visible_event": "Hold of a generator release",
+        "chosen_in_outline_before_source_messages": true
+      },
+      "window": {
+        "start_inclusive": "2026-11-07T11:25:00+04:00",
+        "end_inclusive": "2026-11-07T15:25:00+04:00",
+        "selection": "Every whole source record with timestamp in the inclusive window; timestamp then source_sequence order; no content filtering.",
+        "included_record_ids": [
+          "p_81cb827cc45d47",
+          "p_42053d34c4094d",
+          "p_0a4226ec04aa40",
+          "p_3b26ae3f728940",
+          "p_00da509d572e4e",
+          "p_90cc43914c034d",
+          "p_380e3fe36e4c46",
+          "p_4e9d7b988be74c",
+          "p_2632470659884b",
+          "p_1b437a990cbc4b",
+          "p_bf73337e58424f",
+          "p_8c6f72fcba9241",
+          "p_febfb86c1e6e4e"
+        ],
+        "excluded_by_time_only": [
+          "p_cd9a9972fd904e",
+          "p_fbcbcd8a4b054e"
+        ]
+      },
+      "counts": {
+        "source_records": 15,
+        "public_records": 13,
+        "queries": 2
+      }
+    },
+    {
+      "base_incident_id": "b_44634f665ce1",
+      "case_id": "c_421d09346716",
+      "mechanism": "release-authorization",
+      "request": "BW-129",
+      "query_variants": [
+        {
+          "query_id": "q_048e12d5f3e645",
+          "wording": "operational",
+          "text": "Why was BW-129 returned for authorization instead of being released?"
+        },
+        {
+          "query_id": "q_6521a39713e044",
+          "wording": "ordinary-language",
+          "text": "Why did the medicine cooler request BW-129 go back for approval?"
+        }
+      ],
+      "paired_query_equivalence": "Both ask for the reason for the same request outcome/status at the fixed anchor; neither adds a new fact needed to answer.",
+      "anchor": {
+        "timestamp": "2026-11-08T10:40:00+04:00",
+        "record_id": "p_339e61e6e89642",
+        "visible_event": "Return of a medicine cooler request for reauthorization",
+        "chosen_in_outline_before_source_messages": true
+      },
+      "window": {
+        "start_inclusive": "2026-11-08T08:40:00+04:00",
+        "end_inclusive": "2026-11-08T12:40:00+04:00",
+        "selection": "Every whole source record with timestamp in the inclusive window; timestamp then source_sequence order; no content filtering.",
+        "included_record_ids": [
+          "p_d77bf1dbd80e44",
+          "p_597216bec8ea46",
+          "p_aa06cb281db547",
+          "p_67bcdc22e5704c",
+          "p_555bd28c69fb46",
+          "p_24186d67c48542",
+          "p_339e61e6e89642",
+          "p_3b387df94a3c49",
+          "p_7875854ec4d344",
+          "p_42c87c4f53f541",
+          "p_03e2619b367742",
+          "p_e896a950ef4d41",
+          "p_9387be2ff20947",
+          "p_f304128261eb48"
+        ],
+        "excluded_by_time_only": [
+          "p_da814e4d0b4449",
+          "p_6e8c365104a040"
+        ]
+      },
+      "counts": {
+        "source_records": 16,
+        "public_records": 14,
+        "queries": 2
+      }
+    },
+    {
+      "base_incident_id": "b_ae4ad8c61ceb",
+      "case_id": "c_7390d9734d8e",
+      "mechanism": "release-authorization",
+      "request": "ZT-864",
+      "query_variants": [
+        {
+          "query_id": "q_70247aeec8444a",
+          "wording": "operational",
+          "text": "Why did ZT-864 remain under a release hold?"
+        },
+        {
+          "query_id": "q_cd6c9515318646",
+          "wording": "ordinary-language",
+          "text": "What kept the mobile lights for ZT-864 on hold?"
+        }
+      ],
+      "paired_query_equivalence": "Both ask for the reason for the same request outcome/status at the fixed anchor; neither adds a new fact needed to answer.",
+      "anchor": {
+        "timestamp": "2026-11-09T15:15:00+04:00",
+        "record_id": "p_f221a7d7d62d40",
+        "visible_event": "Hold of mobile-lighting release",
+        "chosen_in_outline_before_source_messages": true
+      },
+      "window": {
+        "start_inclusive": "2026-11-09T13:15:00+04:00",
+        "end_inclusive": "2026-11-09T17:15:00+04:00",
+        "selection": "Every whole source record with timestamp in the inclusive window; timestamp then source_sequence order; no content filtering.",
+        "included_record_ids": [
+          "p_4b9c0607b6e44c",
+          "p_af84e6b6526e48",
+          "p_1b1fa56622aa47",
+          "p_33f8c8cbcad949",
+          "p_ebe29ffd302f44",
+          "p_4cd2cb0ec5ce40",
+          "p_1d53234e72b247",
+          "p_f221a7d7d62d40",
+          "p_dd6ad56959df47",
+          "p_4441df311f614a",
+          "p_f02956a6fcf447",
+          "p_588ceb80d1d342",
+          "p_39a116d7000d4c",
+          "p_ca453bfd0e4843"
+        ],
+        "excluded_by_time_only": [
+          "p_3a74985743604b",
+          "p_852cbb31d3f348"
+        ]
+      },
+      "counts": {
+        "source_records": 16,
+        "public_records": 14,
+        "queries": 2
+      }
+    },
+    {
+      "base_incident_id": "b_824ad5995f9a",
+      "case_id": "c_c014e3eda796",
+      "mechanism": "routing",
+      "request": "ER-651",
+      "query_variants": [
+        {
+          "query_id": "q_5dfb05ab229b40",
+          "wording": "operational",
+          "text": "Why did the trailer carrying ER-651 return to the depot?"
+        },
+        {
+          "query_id": "q_63a795ad6b474b",
+          "wording": "ordinary-language",
+          "text": "What made the ER-651 boat trailer turn back to where it started?"
+        }
+      ],
+      "paired_query_equivalence": "Both ask for the reason for the same request outcome/status at the fixed anchor; neither adds a new fact needed to answer.",
+      "anchor": {
+        "timestamp": "2026-11-10T12:05:00+04:00",
+        "record_id": "p_169cc9508ae54f",
+        "visible_event": "Return of the rescue-boat trailer to its starting depot",
+        "chosen_in_outline_before_source_messages": true
+      },
+      "window": {
+        "start_inclusive": "2026-11-10T10:05:00+04:00",
+        "end_inclusive": "2026-11-10T14:05:00+04:00",
+        "selection": "Every whole source record with timestamp in the inclusive window; timestamp then source_sequence order; no content filtering.",
+        "included_record_ids": [
+          "p_4049c428d7c447",
+          "p_67d97a44ced04d",
+          "p_12f883bd04e24c",
+          "p_983fbc00de4745",
+          "p_23f1ba9ed7444e",
+          "p_da69eb6cbf2d47",
+          "p_169cc9508ae54f",
+          "p_6b7d1e37c04243",
+          "p_7aa0f206f3f948",
+          "p_2d815e693fcd49",
+          "p_638608b45bb34d",
+          "p_9b9382a9bf7a44",
+          "p_472a795203674c"
+        ],
+        "excluded_by_time_only": [
+          "p_02841bccf02349",
+          "p_9b5c3ab4cb3c4a"
+        ]
+      },
+      "counts": {
+        "source_records": 15,
+        "public_records": 13,
+        "queries": 2
+      }
+    },
+    {
+      "base_incident_id": "b_430c27f97750",
+      "case_id": "c_65593a44d7f3",
+      "mechanism": "routing",
+      "request": "UA-304",
+      "query_variants": [
+        {
+          "query_id": "q_659c86b915834e",
+          "wording": "operational",
+          "text": "Why was the truck for UA-304 held at East Yard?"
+        },
+        {
+          "query_id": "q_7fed1c1395a647",
+          "wording": "ordinary-language",
+          "text": "What kept the UA-304 portable-toilet truck waiting at East Yard?"
+        }
+      ],
+      "paired_query_equivalence": "Both ask for the reason for the same request outcome/status at the fixed anchor; neither adds a new fact needed to answer.",
+      "anchor": {
+        "timestamp": "2026-11-11T08:55:00+04:00",
+        "record_id": "p_0081412bee944c",
+        "visible_event": "Hold of the portable-toilet truck at East Yard",
+        "chosen_in_outline_before_source_messages": true
+      },
+      "window": {
+        "start_inclusive": "2026-11-11T06:55:00+04:00",
+        "end_inclusive": "2026-11-11T10:55:00+04:00",
+        "selection": "Every whole source record with timestamp in the inclusive window; timestamp then source_sequence order; no content filtering.",
+        "included_record_ids": [
+          "p_d21468705ca840",
+          "p_584c7c17073547",
+          "p_5149ffdecc9546",
+          "p_034ba64f613a4a",
+          "p_328c08f042974a",
+          "p_192e1579f0384b",
+          "p_e741a808709e40",
+          "p_0081412bee944c",
+          "p_b179cd51ffcd4e",
+          "p_fd4c9085725c4d",
+          "p_92b8a15b64164e",
+          "p_cb05ad1afc214f",
+          "p_d036db51107b49",
+          "p_9c2dc615b9ba4d"
+        ],
+        "excluded_by_time_only": [
+          "p_4aafed4996e943",
+          "p_09d197b0899045"
+        ]
+      },
+      "counts": {
+        "source_records": 16,
+        "public_records": 14,
+        "queries": 2
+      }
+    },
+    {
+      "base_incident_id": "b_27e89ed39a44",
+      "case_id": "c_0e9abd814823",
+      "mechanism": "routing",
+      "request": "NX-572",
+      "query_variants": [
+        {
+          "query_id": "q_9b8305ac76944e",
+          "wording": "operational",
+          "text": "Why was NX-572 diverted from Orchard Road to the ring road?"
+        },
+        {
+          "query_id": "q_831c9cccf2aa4c",
+          "wording": "ordinary-language",
+          "text": "Why did the NX-572 fodder truck have to take the ring road instead of Orchard Road?"
+        }
+      ],
+      "paired_query_equivalence": "Both ask for the reason for the same request outcome/status at the fixed anchor; neither adds a new fact needed to answer.",
+      "anchor": {
+        "timestamp": "2026-11-12T17:35:00+04:00",
+        "record_id": "p_fe1dad6ac9b04d",
+        "visible_event": "Diversion of a fodder truck from Orchard Road to the ring road",
+        "chosen_in_outline_before_source_messages": true
+      },
+      "window": {
+        "start_inclusive": "2026-11-12T15:35:00+04:00",
+        "end_inclusive": "2026-11-12T19:35:00+04:00",
+        "selection": "Every whole source record with timestamp in the inclusive window; timestamp then source_sequence order; no content filtering.",
+        "included_record_ids": [
+          "p_c7f600f2b77a47",
+          "p_7c0b4df720864b",
+          "p_f45c71ccf38a4e",
+          "p_4bc4dbbaa26046",
+          "p_8dbd75d9c44d47",
+          "p_21e9d475c4204d",
+          "p_fe1dad6ac9b04d",
+          "p_b987c92306ec43",
+          "p_a0ada748e20d4a",
+          "p_3d564fe1d7ee40",
+          "p_b9f224100ea544",
+          "p_575808e70dcc49",
+          "p_7279da5d2e6e44"
+        ],
+        "excluded_by_time_only": [
+          "p_d3d24cc28e8c4f",
+          "p_4284f4e1371444"
+        ]
+      },
+      "counts": {
+        "source_records": 15,
+        "public_records": 13,
+        "queries": 2
+      }
+    },
+    {
+      "base_incident_id": "b_2d4adced009b",
+      "case_id": "c_e9ae17ce7647",
+      "mechanism": "routing",
+      "request": "SG-983",
+      "query_variants": [
+        {
+          "query_id": "q_ad435e3a3eee4d",
+          "wording": "operational",
+          "text": "Why was SG-983 returned from Meadow Spur?"
+        },
+        {
+          "query_id": "q_a3fabd8645794c",
+          "wording": "ordinary-language",
+          "text": "What made the field-kitchen van for SG-983 turn back from Meadow Spur?"
+        }
+      ],
+      "paired_query_equivalence": "Both ask for the reason for the same request outcome/status at the fixed anchor; neither adds a new fact needed to answer.",
+      "anchor": {
+        "timestamp": "2026-11-13T14:45:00+04:00",
+        "record_id": "p_fd1191c744ba4f",
+        "visible_event": "Return of a field-kitchen van from Meadow Spur",
+        "chosen_in_outline_before_source_messages": true
+      },
+      "window": {
+        "start_inclusive": "2026-11-13T12:45:00+04:00",
+        "end_inclusive": "2026-11-13T16:45:00+04:00",
+        "selection": "Every whole source record with timestamp in the inclusive window; timestamp then source_sequence order; no content filtering.",
+        "included_record_ids": [
+          "p_cfa2c3b83e4944",
+          "p_779231566f6745",
+          "p_e2dfaf8f8f3943",
+          "p_175c33e057554b",
+          "p_4e527852f2e643",
+          "p_7fec5cd4df184f",
+          "p_fd1191c744ba4f",
+          "p_fab85163b16149",
+          "p_aa5b383e998f43",
+          "p_60b6fe06e8294f",
+          "p_c15138a485fb47",
+          "p_3c4312d0f0c748",
+          "p_683e175af67f4b",
+          "p_650cabe2ee414f"
+        ],
+        "excluded_by_time_only": [
+          "p_536ec3df74dd47",
+          "p_b1c378a9934745"
+        ]
+      },
+      "counts": {
+        "source_records": 16,
+        "public_records": 14,
+        "queries": 2
+      }
+    }
+  ],
+  "limitations": [
+    "Synthetic AI-authored exercise records; no claim of real-world representativeness.",
+    "Two wording variants share an incident and are not independent samples.",
+    "Author intentions are not judgments; review and adjudication may find unintended evidence or ambiguity.",
+    "No retrieval, performance-driven revision, diagnostic optimization, or human validation was performed."
+  ]
+}
