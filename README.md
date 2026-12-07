@@ -12,6 +12,8 @@ The original comparison is descriptive within a small synthetic benchmark, not e
 
 A separate [AI-only exploratory development pilot](results/pilot-ai-only/README.md) uses explicit pair judgments and preserved cross-model reviews. It has four answerable questions, no human validation, and a competitive identifier-only control. It is not a new held-out test. The original data and primary results remain unchanged.
 
+A later [prospective synthetic stress audit](results/prospective-ai-audit/README.md) uses 12 fresh incidents, full public time windows and process-separated AI author/reviewer/adjudicator sessions. Eight answerable base incidents remain after pre-ranking exclusions. Simple ID and opaque-order controls remain competitive; this does not establish semantic superiority or human-validated transfer.
+
 ## Reproduce the experiment
 
 From the repository root, use Python 3.12 and [uv](https://docs.astral.sh/uv/). The BGE model downloads on first use. Its [revision](https://huggingface.co/BAAI/bge-small-en-v1.5/tree/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a) is pinned in the code.

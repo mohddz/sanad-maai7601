@@ -1,0 +1,55 @@
+{
+  "status": "Post hoc structural top-one audit, not a semantic error taxonomy or new test",
+  "public_digest": "c086e3c0926f40b32a5458db3e69134bfe7831eee9756e0d239ace5f022f47d5",
+  "interpretation": "Target-ID overlap cannot establish an explanation. The two insufficient categories do not distinguish wrong causes, symptoms or wrong requests.",
+  "rows": [
+    {
+      "method": "bge",
+      "wording": "operational",
+      "n": 8,
+      "sufficient_at_rank_one": 5,
+      "insufficient_with_target_id": 3,
+      "insufficient_without_target_id": 0
+    },
+    {
+      "method": "bge",
+      "wording": "ordinary-language",
+      "n": 8,
+      "sufficient_at_rank_one": 4,
+      "insufficient_with_target_id": 4,
+      "insufficient_without_target_id": 0
+    },
+    {
+      "method": "bm25",
+      "wording": "operational",
+      "n": 8,
+      "sufficient_at_rank_one": 4,
+      "insufficient_with_target_id": 4,
+      "insufficient_without_target_id": 0
+    },
+    {
+      "method": "bm25",
+      "wording": "ordinary-language",
+      "n": 8,
+      "sufficient_at_rank_one": 3,
+      "insufficient_with_target_id": 4,
+      "insufficient_without_target_id": 1
+    },
+    {
+      "method": "hybrid",
+      "wording": "operational",
+      "n": 8,
+      "sufficient_at_rank_one": 6,
+      "insufficient_with_target_id": 2,
+      "insufficient_without_target_id": 0
+    },
+    {
+      "method": "hybrid",
+      "wording": "ordinary-language",
+      "n": 8,
+      "sufficient_at_rank_one": 4,
+      "insufficient_with_target_id": 4,
+      "insufficient_without_target_id": 0
+    }
+  ]
+}

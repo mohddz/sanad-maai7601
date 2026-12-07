@@ -1,0 +1,59 @@
+{
+  "status": "exploratory AI-only",
+  "interpretation": "Exploratory AI-only pilot; not independent human validation",
+  "started_at_utc": "2026-12-07T18:19:12.642247+00:00",
+  "completed_at_utc": "2026-12-07T18:19:16.822326+00:00",
+  "elapsed_seconds": 4.179781124985311,
+  "timing_scope": "Freeze validation, local model loading, ranking and scoring; excludes output writes",
+  "timing_guarantee": false,
+  "python": "3.12.11",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "dependencies": {
+    "numpy": "2.5.5",
+    "torch": "2.15.0",
+    "transformers": "5.23.0",
+    "tokenizers": "0.23.3",
+    "pydantic": "2.14.3"
+  },
+  "freeze_sha256": "a400bb3773a5d239292b9aceebd297db9533e25f04361c106f7947efb8c2ae21",
+  "frozen_files": {
+    "data/prospective-ai-audit/adjudication.json": "b5e92b2995a7852f000b6fcbc096a53901f0288cb18dcc558698def77e2d0a42",
+    "data/prospective-ai-audit/author-intentions.json": "ef4035765ef91df2bdcbb8659fd162832e650a780521128ad2653850ccd1fb2f",
+    "data/prospective-ai-audit/collection-metadata.json": "ab7d364b3d935e169a66922c92e2e760ae2bab0b1f60a23b7bd94ce17c4d6eb3",
+    "data/prospective-ai-audit/public.json": "0959334940a433abadc603210c9e36a04fe6d8360091204798695e189a8f6fbe",
+    "data/prospective-ai-audit/reviews/codex.json": "76642efca50b203cf0ac3b3c37bdf77b3f7573d83fd53b4581963b4ae85360de",
+    "data/prospective-ai-audit/reviews/comparison.json": "efa38c12d3da30147c7af74e5570349979fb6e0fffd99630ea845c29a9a40f90",
+    "data/prospective-ai-audit/reviews/fable.json": "8662ff90983f996646d13872b5b42e6f6d58e2416ddbc409bf5f3eef69d6508f",
+    "data/prospective-ai-audit/source-logs.json": "b53ca316f2fe388c0c1ba7cee1344a3ccf67383313d1b053798181d7f5baec4e",
+    "data/prospective-ai-audit/structural-validation.json": "35d01802e68d83f1aedeaefa458876ec6125d08960718222a06e6a61a4fc9a91",
+    "docs/prospective-ai-audit-protocol.md": "8c5bb03ed8b98c645379bc276c1b90e254e9633b59d48018c40de45602c04957",
+    "src/sanad/evaluation/collection.py": "4831224fd9f43d245eefecd1f9818f7edf37e4ed4fa22fd4220cd421f1f91ac5",
+    "src/sanad/evaluation/diagnostics.py": "fdbd3e1a3893b0ec27888a3cecf3a5b8026ba1f5032923acc79ee1d3cb29d6c2",
+    "src/sanad/evaluation/pilot.py": "9411e2e1dac0e1fe53850d7c415c79a05bd5f117000f17b0dedd5aee136e9bd3",
+    "src/sanad/evaluation/pilot_run.py": "b0cbece2adda028200e9c089c0e128b638784988a49e2f2f0cf6dd6b7ca993a5",
+    "src/sanad/evaluation/stress.py": "a30ca31559a74630b19ae5b6e9f34fda8f0149254f4279d85c47a30937e9f28c",
+    "src/sanad/public.py": "74d470f57e6527e30d9f8b7be893ebace6975df49256db9e74ffcb0da057dc02",
+    "src/sanad/retrieval.py": "1d9d70903b9b3448d184d633257cc3fc7eb63633bb814fe3d4cd21fe81a8f594",
+    "uv.lock": "ced1811dbd6fe2ccf5968cb66c4da04ebf69fea0151a918112b93e854d7c9e1a"
+  },
+  "public_digest": "c086e3c0926f40b32a5458db3e69134bfe7831eee9756e0d239ace5f022f47d5",
+  "methods": [
+    "bm25",
+    "bge",
+    "hybrid"
+  ],
+  "settings": {
+    "review_budget": 5,
+    "tie_breaker": "passage_id ascending",
+    "bm25": {
+      "k1": 1.2,
+      "b": 0.75
+    },
+    "bge": {
+      "model": "BAAI/bge-small-en-v1.5",
+      "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+      "query_prefix": "Represent this sentence for searching relevant passages: "
+    },
+    "rrf_constant": 60
+  }
+}

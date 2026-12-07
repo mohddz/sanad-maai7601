@@ -1,0 +1,1891 @@
+{
+  "public_digest": "c086e3c0926f40b32a5458db3e69134bfe7831eee9756e0d239ace5f022f47d5",
+  "settings": {
+    "review_budget": 5,
+    "tie_breaker": "passage_id ascending",
+    "bm25": {
+      "k1": 1.2,
+      "b": 0.75
+    },
+    "bge": {
+      "model": "BAAI/bge-small-en-v1.5",
+      "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+      "query_prefix": "Represent this sentence for searching relevant passages: "
+    },
+    "rrf_constant": 60
+  },
+  "rankings": [
+    {
+      "query_id": "q_760e091c8ae543",
+      "method": "bm25",
+      "passages": [
+        {
+          "passage_id": "p_7bd433fd3f004e",
+          "score": 5.773575754319219
+        },
+        {
+          "passage_id": "p_1c314a7413bf43",
+          "score": 4.201973413550648
+        },
+        {
+          "passage_id": "p_dd3d8d0a07bf41",
+          "score": 1.7279342312032293
+        },
+        {
+          "passage_id": "p_a03e1560572244",
+          "score": 1.721419874613551
+        },
+        {
+          "passage_id": "p_d24b7723c6ad49",
+          "score": 1.6704268326007832
+        }
+      ]
+    },
+    {
+      "query_id": "q_760e091c8ae543",
+      "method": "bge",
+      "passages": [
+        {
+          "passage_id": "p_1c314a7413bf43",
+          "score": 0.8264492154121399
+        },
+        {
+          "passage_id": "p_b53d79dc7a514d",
+          "score": 0.7706814408302307
+        },
+        {
+          "passage_id": "p_dd3d8d0a07bf41",
+          "score": 0.7495628595352173
+        },
+        {
+          "passage_id": "p_9f6e834590ee42",
+          "score": 0.7321903109550476
+        },
+        {
+          "passage_id": "p_7bd433fd3f004e",
+          "score": 0.7282639741897583
+        }
+      ]
+    },
+    {
+      "query_id": "q_760e091c8ae543",
+      "method": "hybrid",
+      "passages": [
+        {
+          "passage_id": "p_1c314a7413bf43",
+          "score": 0.03252247488101534
+        },
+        {
+          "passage_id": "p_7bd433fd3f004e",
+          "score": 0.03177805800756621
+        },
+        {
+          "passage_id": "p_dd3d8d0a07bf41",
+          "score": 0.031746031746031744
+        },
+        {
+          "passage_id": "p_b53d79dc7a514d",
+          "score": 0.030834914611005692
+        },
+        {
+          "passage_id": "p_a03e1560572244",
+          "score": 0.030776515151515152
+        }
+      ]
+    },
+    {
+      "query_id": "q_7ce0da5f1b684b",
+      "method": "bm25",
+      "passages": [
+        {
+          "passage_id": "p_058694d131d542",
+          "score": 4.764898042109379
+        },
+        {
+          "passage_id": "p_9ad4453030e943",
+          "score": 4.352672937321709
+        },
+        {
+          "passage_id": "p_9d5eed93c23046",
+          "score": 3.6440572718615996
+        },
+        {
+          "passage_id": "p_445fdcf1e45149",
+          "score": 3.4834860368583564
+        },
+        {
+          "passage_id": "p_9794546fbf444a",
+          "score": 3.283308217719945
+        }
+      ]
+    },
+    {
+      "query_id": "q_7ce0da5f1b684b",
+      "method": "bge",
+      "passages": [
+        {
+          "passage_id": "p_445fdcf1e45149",
+          "score": 0.7934412360191345
+        },
+        {
+          "passage_id": "p_9ad4453030e943",
+          "score": 0.7839874029159546
+        },
+        {
+          "passage_id": "p_19554e80127640",
+          "score": 0.7732675075531006
+        },
+        {
+          "passage_id": "p_6686e3adf0ec4c",
+          "score": 0.737102746963501
+        },
+        {
+          "passage_id": "p_9794546fbf444a",
+          "score": 0.6931912899017334
+        }
+      ]
+    },
+    {
+      "query_id": "q_7ce0da5f1b684b",
+      "method": "hybrid",
+      "passages": [
+        {
+          "passage_id": "p_9ad4453030e943",
+          "score": 0.03225806451612903
+        },
+        {
+          "passage_id": "p_445fdcf1e45149",
+          "score": 0.032018442622950824
+        },
+        {
+          "passage_id": "p_19554e80127640",
+          "score": 0.031024531024531024
+        },
+        {
+          "passage_id": "p_9794546fbf444a",
+          "score": 0.03076923076923077
+        },
+        {
+          "passage_id": "p_058694d131d542",
+          "score": 0.03028233151183971
+        }
+      ]
+    },
+    {
+      "query_id": "q_19b6a70bc6e44d",
+      "method": "bm25",
+      "passages": [
+        {
+          "passage_id": "p_1c314a7413bf43",
+          "score": 4.633338654176966
+        },
+        {
+          "passage_id": "p_dd3d8d0a07bf41",
+          "score": 4.6325887374538075
+        },
+        {
+          "passage_id": "p_23acce0e085e4a",
+          "score": 4.201154005929773
+        },
+        {
+          "passage_id": "p_32f9a9d504664b",
+          "score": 4.170325886859826
+        },
+        {
+          "passage_id": "p_b53d79dc7a514d",
+          "score": 2.223393040252963
+        }
+      ]
+    },
+    {
+      "query_id": "q_19b6a70bc6e44d",
+      "method": "bge",
+      "passages": [
+        {
+          "passage_id": "p_1c314a7413bf43",
+          "score": 0.8201496601104736
+        },
+        {
+          "passage_id": "p_b53d79dc7a514d",
+          "score": 0.7711432576179504
+        },
+        {
+          "passage_id": "p_dd3d8d0a07bf41",
+          "score": 0.7373106479644775
+        },
+        {
+          "passage_id": "p_9f6e834590ee42",
+          "score": 0.7339746952056885
+        },
+        {
+          "passage_id": "p_7bd433fd3f004e",
+          "score": 0.7149518728256226
+        }
+      ]
+    },
+    {
+      "query_id": "q_19b6a70bc6e44d",
+      "method": "hybrid",
+      "passages": [
+        {
+          "passage_id": "p_1c314a7413bf43",
+          "score": 0.03278688524590164
+        },
+        {
+          "passage_id": "p_dd3d8d0a07bf41",
+          "score": 0.03200204813108039
+        },
+        {
+          "passage_id": "p_b53d79dc7a514d",
+          "score": 0.0315136476426799
+        },
+        {
+          "passage_id": "p_9f6e834590ee42",
+          "score": 0.030776515151515152
+        },
+        {
+          "passage_id": "p_32f9a9d504664b",
+          "score": 0.030117753623188408
+        }
+      ]
+    },
+    {
+      "query_id": "q_a3fa3c62753f48",
+      "method": "bm25",
+      "passages": [
+        {
+          "passage_id": "p_380e3fe36e4c46",
+          "score": 6.128812799082228
+        },
+        {
+          "passage_id": "p_2632470659884b",
+          "score": 2.990061875378483
+        },
+        {
+          "passage_id": "p_4e9d7b988be74c",
+          "score": 2.826524284247511
+        },
+        {
+          "passage_id": "p_81cb827cc45d47",
+          "score": 2.513075285856021
+        },
+        {
+          "passage_id": "p_90cc43914c034d",
+          "score": 2.504409582962495
+        }
+      ]
+    },
+    {
+      "query_id": "q_a3fa3c62753f48",
+      "method": "bge",
+      "passages": [
+        {
+          "passage_id": "p_380e3fe36e4c46",
+          "score": 0.7242904305458069
+        },
+        {
+          "passage_id": "p_febfb86c1e6e4e",
+          "score": 0.7112838625907898
+        },
+        {
+          "passage_id": "p_42053d34c4094d",
+          "score": 0.6776106357574463
+        },
+        {
+          "passage_id": "p_2632470659884b",
+          "score": 0.6750696897506714
+        },
+        {
+          "passage_id": "p_bf73337e58424f",
+          "score": 0.6739927530288696
+        }
+      ]
+    },
+    {
+      "query_id": "q_a3fa3c62753f48",
+      "method": "hybrid",
+      "passages": [
+        {
+          "passage_id": "p_380e3fe36e4c46",
+          "score": 0.03278688524590164
+        },
+        {
+          "passage_id": "p_2632470659884b",
+          "score": 0.031754032258064516
+        },
+        {
+          "passage_id": "p_febfb86c1e6e4e",
+          "score": 0.031054405392392875
+        },
+        {
+          "passage_id": "p_4e9d7b988be74c",
+          "score": 0.031024531024531024
+        },
+        {
+          "passage_id": "p_42053d34c4094d",
+          "score": 0.03057889822595705
+        }
+      ]
+    },
+    {
+      "query_id": "q_e158eb3474654a",
+      "method": "bm25",
+      "passages": [
+        {
+          "passage_id": "p_9794546fbf444a",
+          "score": 6.014039624609583
+        },
+        {
+          "passage_id": "p_19554e80127640",
+          "score": 5.991155239558908
+        },
+        {
+          "passage_id": "p_9ad4453030e943",
+          "score": 3.7444316294746782
+        },
+        {
+          "passage_id": "p_445fdcf1e45149",
+          "score": 3.4834860368583564
+        },
+        {
+          "passage_id": "p_0cd83e72710d41",
+          "score": 1.2443377854577602
+        }
+      ]
+    },
+    {
+      "query_id": "q_e158eb3474654a",
+      "method": "bge",
+      "passages": [
+        {
+          "passage_id": "p_9ad4453030e943",
+          "score": 0.7736049890518188
+        },
+        {
+          "passage_id": "p_445fdcf1e45149",
+          "score": 0.7698042988777161
+        },
+        {
+          "passage_id": "p_19554e80127640",
+          "score": 0.7603389024734497
+        },
+        {
+          "passage_id": "p_6686e3adf0ec4c",
+          "score": 0.6932799816131592
+        },
+        {
+          "passage_id": "p_9794546fbf444a",
+          "score": 0.6763724088668823
+        }
+      ]
+    },
+    {
+      "query_id": "q_e158eb3474654a",
+      "method": "hybrid",
+      "passages": [
+        {
+          "passage_id": "p_9ad4453030e943",
+          "score": 0.032266458495966696
+        },
+        {
+          "passage_id": "p_19554e80127640",
+          "score": 0.03200204813108039
+        },
+        {
+          "passage_id": "p_9794546fbf444a",
+          "score": 0.03177805800756621
+        },
+        {
+          "passage_id": "p_445fdcf1e45149",
+          "score": 0.031754032258064516
+        },
+        {
+          "passage_id": "p_6686e3adf0ec4c",
+          "score": 0.029910714285714284
+        }
+      ]
+    },
+    {
+      "query_id": "q_58821409f5a041",
+      "method": "bm25",
+      "passages": [
+        {
+          "passage_id": "p_f384db47529b45",
+          "score": 2.68138361160112
+        },
+        {
+          "passage_id": "p_91309787645243",
+          "score": 1.9337881341599321
+        },
+        {
+          "passage_id": "p_ced605a6142d4b",
+          "score": 1.9192162666411836
+        },
+        {
+          "passage_id": "p_d5e9870c8d0a4e",
+          "score": 1.9052415199739692
+        },
+        {
+          "passage_id": "p_ae08ef26f7a94c",
+          "score": 1.8119736351301383
+        }
+      ]
+    },
+    {
+      "query_id": "q_58821409f5a041",
+      "method": "bge",
+      "passages": [
+        {
+          "passage_id": "p_f384db47529b45",
+          "score": 0.7369877099990845
+        },
+        {
+          "passage_id": "p_ca702c2bc3fe40",
+          "score": 0.693579912185669
+        },
+        {
+          "passage_id": "p_f4e9a53c7b9b45",
+          "score": 0.6565320491790771
+        },
+        {
+          "passage_id": "p_2cfd348529324f",
+          "score": 0.6305796504020691
+        },
+        {
+          "passage_id": "p_8c02095b5d3647",
+          "score": 0.6213563680648804
+        }
+      ]
+    },
+    {
+      "query_id": "q_58821409f5a041",
+      "method": "hybrid",
+      "passages": [
+        {
+          "passage_id": "p_f384db47529b45",
+          "score": 0.03278688524590164
+        },
+        {
+          "passage_id": "p_91309787645243",
+          "score": 0.031054405392392875
+        },
+        {
+          "passage_id": "p_f4e9a53c7b9b45",
+          "score": 0.030798389007344232
+        },
+        {
+          "passage_id": "p_ca702c2bc3fe40",
+          "score": 0.0304147465437788
+        },
+        {
+          "passage_id": "p_ae08ef26f7a94c",
+          "score": 0.030090497737556562
+        }
+      ]
+    },
+    {
+      "query_id": "q_9b8305ac76944e",
+      "method": "bm25",
+      "passages": [
+        {
+          "passage_id": "p_21e9d475c4204d",
+          "score": 10.515443004035003
+        },
+        {
+          "passage_id": "p_f45c71ccf38a4e",
+          "score": 5.305858354207161
+        },
+        {
+          "passage_id": "p_fe1dad6ac9b04d",
+          "score": 3.882300792617557
+        },
+        {
+          "passage_id": "p_b987c92306ec43",
+          "score": 3.602643920432316
+        },
+        {
+          "passage_id": "p_3d564fe1d7ee40",
+          "score": 3.548584582315633
+        }
+      ]
+    },
+    {
+      "query_id": "q_9b8305ac76944e",
+      "method": "bge",
+      "passages": [
+        {
+          "passage_id": "p_21e9d475c4204d",
+          "score": 0.8296895623207092
+        },
+        {
+          "passage_id": "p_f45c71ccf38a4e",
+          "score": 0.7948451042175293
+        },
+        {
+          "passage_id": "p_fe1dad6ac9b04d",
+          "score": 0.7158665657043457
+        },
+        {
+          "passage_id": "p_a0ada748e20d4a",
+          "score": 0.7094823122024536
+        },
+        {
+          "passage_id": "p_3d564fe1d7ee40",
+          "score": 0.6563411355018616
+        }
+      ]
+    },
+    {
+      "query_id": "q_9b8305ac76944e",
+      "method": "hybrid",
+      "passages": [
+        {
+          "passage_id": "p_21e9d475c4204d",
+          "score": 0.03278688524590164
+        },
+        {
+          "passage_id": "p_f45c71ccf38a4e",
+          "score": 0.03225806451612903
+        },
+        {
+          "passage_id": "p_fe1dad6ac9b04d",
+          "score": 0.031746031746031744
+        },
+        {
+          "passage_id": "p_b987c92306ec43",
+          "score": 0.030776515151515152
+        },
+        {
+          "passage_id": "p_3d564fe1d7ee40",
+          "score": 0.03076923076923077
+        }
+      ]
+    },
+    {
+      "query_id": "q_a3fabd8645794c",
+      "method": "bm25",
+      "passages": [
+        {
+          "passage_id": "p_fd1191c744ba4f",
+          "score": 8.056646489030465
+        },
+        {
+          "passage_id": "p_175c33e057554b",
+          "score": 6.629351316082882
+        },
+        {
+          "passage_id": "p_cfa2c3b83e4944",
+          "score": 5.253512351627675
+        },
+        {
+          "passage_id": "p_60b6fe06e8294f",
+          "score": 4.894016365580478
+        },
+        {
+          "passage_id": "p_c15138a485fb47",
+          "score": 2.401043825945225
+        }
+      ]
+    },
+    {
+      "query_id": "q_a3fabd8645794c",
+      "method": "bge",
+      "passages": [
+        {
+          "passage_id": "p_cfa2c3b83e4944",
+          "score": 0.7960002422332764
+        },
+        {
+          "passage_id": "p_fd1191c744ba4f",
+          "score": 0.7861970663070679
+        },
+        {
+          "passage_id": "p_175c33e057554b",
+          "score": 0.7384157180786133
+        },
+        {
+          "passage_id": "p_60b6fe06e8294f",
+          "score": 0.7337246537208557
+        },
+        {
+          "passage_id": "p_fab85163b16149",
+          "score": 0.6434373259544373
+        }
+      ]
+    },
+    {
+      "query_id": "q_a3fabd8645794c",
+      "method": "hybrid",
+      "passages": [
+        {
+          "passage_id": "p_fd1191c744ba4f",
+          "score": 0.03252247488101534
+        },
+        {
+          "passage_id": "p_cfa2c3b83e4944",
+          "score": 0.032266458495966696
+        },
+        {
+          "passage_id": "p_175c33e057554b",
+          "score": 0.03200204813108039
+        },
+        {
+          "passage_id": "p_60b6fe06e8294f",
+          "score": 0.03125
+        },
+        {
+          "passage_id": "p_fab85163b16149",
+          "score": 0.030309988518943745
+        }
+      ]
+    },
+    {
+      "query_id": "q_7fed1c1395a647",
+      "method": "bm25",
+      "passages": [
+        {
+          "passage_id": "p_9c2dc615b9ba4d",
+          "score": 4.48687612317327
+        },
+        {
+          "passage_id": "p_d21468705ca840",
+          "score": 3.7889537767586274
+        },
+        {
+          "passage_id": "p_0081412bee944c",
+          "score": 3.48568532033322
+        },
+        {
+          "passage_id": "p_92b8a15b64164e",
+          "score": 3.237686430218558
+        },
+        {
+          "passage_id": "p_192e1579f0384b",
+          "score": 2.756516562722654
+        }
+      ]
+    },
+    {
+      "query_id": "q_7fed1c1395a647",
+      "method": "bge",
+      "passages": [
+        {
+          "passage_id": "p_92b8a15b64164e",
+          "score": 0.7735685110092163
+        },
+        {
+          "passage_id": "p_e741a808709e40",
+          "score": 0.7507303953170776
+        },
+        {
+          "passage_id": "p_9c2dc615b9ba4d",
+          "score": 0.7438139915466309
+        },
+        {
+          "passage_id": "p_d21468705ca840",
+          "score": 0.7174323797225952
+        },
+        {
+          "passage_id": "p_0081412bee944c",
+          "score": 0.7172411680221558
+        }
+      ]
+    },
+    {
+      "query_id": "q_7fed1c1395a647",
+      "method": "hybrid",
+      "passages": [
+        {
+          "passage_id": "p_9c2dc615b9ba4d",
+          "score": 0.032266458495966696
+        },
+        {
+          "passage_id": "p_92b8a15b64164e",
+          "score": 0.032018442622950824
+        },
+        {
+          "passage_id": "p_d21468705ca840",
+          "score": 0.031754032258064516
+        },
+        {
+          "passage_id": "p_0081412bee944c",
+          "score": 0.03125763125763126
+        },
+        {
+          "passage_id": "p_e741a808709e40",
+          "score": 0.031054405392392875
+        }
+      ]
+    },
+    {
+      "query_id": "q_ad435e3a3eee4d",
+      "method": "bm25",
+      "passages": [
+        {
+          "passage_id": "p_fd1191c744ba4f",
+          "score": 7.409275757434707
+        },
+        {
+          "passage_id": "p_60b6fe06e8294f",
+          "score": 6.810194209560842
+        },
+        {
+          "passage_id": "p_175c33e057554b",
+          "score": 4.025911383534079
+        },
+        {
+          "passage_id": "p_fab85163b16149",
+          "score": 3.45970622798653
+        },
+        {
+          "passage_id": "p_cfa2c3b83e4944",
+          "score": 2.564194483473155
+        }
+      ]
+    },
+    {
+      "query_id": "q_ad435e3a3eee4d",
+      "method": "bge",
+      "passages": [
+        {
+          "passage_id": "p_fd1191c744ba4f",
+          "score": 0.7865229845046997
+        },
+        {
+          "passage_id": "p_cfa2c3b83e4944",
+          "score": 0.7569571733474731
+        },
+        {
+          "passage_id": "p_60b6fe06e8294f",
+          "score": 0.7393084168434143
+        },
+        {
+          "passage_id": "p_175c33e057554b",
+          "score": 0.7129321098327637
+        },
+        {
+          "passage_id": "p_683e175af67f4b",
+          "score": 0.6695507764816284
+        }
+      ]
+    },
+    {
+      "query_id": "q_ad435e3a3eee4d",
+      "method": "hybrid",
+      "passages": [
+        {
+          "passage_id": "p_fd1191c744ba4f",
+          "score": 0.03278688524590164
+        },
+        {
+          "passage_id": "p_60b6fe06e8294f",
+          "score": 0.03200204813108039
+        },
+        {
+          "passage_id": "p_cfa2c3b83e4944",
+          "score": 0.0315136476426799
+        },
+        {
+          "passage_id": "p_175c33e057554b",
+          "score": 0.03149801587301587
+        },
+        {
+          "passage_id": "p_fab85163b16149",
+          "score": 0.030776515151515152
+        }
+      ]
+    },
+    {
+      "query_id": "q_5dfb05ab229b40",
+      "method": "bm25",
+      "passages": [
+        {
+          "passage_id": "p_169cc9508ae54f",
+          "score": 3.3945097391522694
+        },
+        {
+          "passage_id": "p_472a795203674c",
+          "score": 3.1713576730570843
+        },
+        {
+          "passage_id": "p_da69eb6cbf2d47",
+          "score": 2.606132264804528
+        },
+        {
+          "passage_id": "p_7aa0f206f3f948",
+          "score": 2.339267574677889
+        },
+        {
+          "passage_id": "p_67d97a44ced04d",
+          "score": 2.264070771739511
+        }
+      ]
+    },
+    {
+      "query_id": "q_5dfb05ab229b40",
+      "method": "bge",
+      "passages": [
+        {
+          "passage_id": "p_9b9382a9bf7a44",
+          "score": 0.7637553215026855
+        },
+        {
+          "passage_id": "p_169cc9508ae54f",
+          "score": 0.7431543469429016
+        },
+        {
+          "passage_id": "p_472a795203674c",
+          "score": 0.7398409843444824
+        },
+        {
+          "passage_id": "p_12f883bd04e24c",
+          "score": 0.7325923442840576
+        },
+        {
+          "passage_id": "p_7aa0f206f3f948",
+          "score": 0.672372579574585
+        }
+      ]
+    },
+    {
+      "query_id": "q_5dfb05ab229b40",
+      "method": "hybrid",
+      "passages": [
+        {
+          "passage_id": "p_169cc9508ae54f",
+          "score": 0.03252247488101534
+        },
+        {
+          "passage_id": "p_472a795203674c",
+          "score": 0.03200204813108039
+        },
+        {
+          "passage_id": "p_7aa0f206f3f948",
+          "score": 0.031009615384615385
+        },
+        {
+          "passage_id": "p_9b9382a9bf7a44",
+          "score": 0.030886196246139225
+        },
+        {
+          "passage_id": "p_da69eb6cbf2d47",
+          "score": 0.03036576949620428
+        }
+      ]
+    },
+    {
+      "query_id": "q_8cb28756772745",
+      "method": "bm25",
+      "passages": [
+        {
+          "passage_id": "p_ec1ed2b1a9b34c",
+          "score": 6.130392720513177
+        },
+        {
+          "passage_id": "p_0380bc163f014f",
+          "score": 5.021795057845963
+        },
+        {
+          "passage_id": "p_5422b712105b4c",
+          "score": 3.107948518453089
+        },
+        {
+          "passage_id": "p_f1fea1d37e7849",
+          "score": 2.457102001715217
+        },
+        {
+          "passage_id": "p_e899ade7f37c46",
+          "score": 2.024240305808008
+        }
+      ]
+    },
+    {
+      "query_id": "q_8cb28756772745",
+      "method": "bge",
+      "passages": [
+        {
+          "passage_id": "p_ec1ed2b1a9b34c",
+          "score": 0.8074231147766113
+        },
+        {
+          "passage_id": "p_0380bc163f014f",
+          "score": 0.7444781064987183
+        },
+        {
+          "passage_id": "p_5422b712105b4c",
+          "score": 0.7405215501785278
+        },
+        {
+          "passage_id": "p_3833567aaa8a42",
+          "score": 0.7098339796066284
+        },
+        {
+          "passage_id": "p_d632da46890241",
+          "score": 0.6993731260299683
+        }
+      ]
+    },
+    {
+      "query_id": "q_8cb28756772745",
+      "method": "hybrid",
+      "passages": [
+        {
+          "passage_id": "p_ec1ed2b1a9b34c",
+          "score": 0.03278688524590164
+        },
+        {
+          "passage_id": "p_0380bc163f014f",
+          "score": 0.03225806451612903
+        },
+        {
+          "passage_id": "p_5422b712105b4c",
+          "score": 0.031746031746031744
+        },
+        {
+          "passage_id": "p_3833567aaa8a42",
+          "score": 0.030776515151515152
+        },
+        {
+          "passage_id": "p_f1fea1d37e7849",
+          "score": 0.030776515151515152
+        }
+      ]
+    },
+    {
+      "query_id": "q_659c86b915834e",
+      "method": "bm25",
+      "passages": [
+        {
+          "passage_id": "p_0081412bee944c",
+          "score": 5.682793653091557
+        },
+        {
+          "passage_id": "p_d21468705ca840",
+          "score": 4.4934022700450935
+        },
+        {
+          "passage_id": "p_9c2dc615b9ba4d",
+          "score": 3.3703516776247024
+        },
+        {
+          "passage_id": "p_92b8a15b64164e",
+          "score": 3.237686430218558
+        },
+        {
+          "passage_id": "p_5149ffdecc9546",
+          "score": 3.090591984696473
+        }
+      ]
+    },
+    {
+      "query_id": "q_659c86b915834e",
+      "method": "bge",
+      "passages": [
+        {
+          "passage_id": "p_e741a808709e40",
+          "score": 0.805256724357605
+        },
+        {
+          "passage_id": "p_0081412bee944c",
+          "score": 0.7576067447662354
+        },
+        {
+          "passage_id": "p_92b8a15b64164e",
+          "score": 0.7455766201019287
+        },
+        {
+          "passage_id": "p_5149ffdecc9546",
+          "score": 0.7413032650947571
+        },
+        {
+          "passage_id": "p_9c2dc615b9ba4d",
+          "score": 0.7385389804840088
+        }
+      ]
+    },
+    {
+      "query_id": "q_659c86b915834e",
+      "method": "hybrid",
+      "passages": [
+        {
+          "passage_id": "p_0081412bee944c",
+          "score": 0.03252247488101534
+        },
+        {
+          "passage_id": "p_92b8a15b64164e",
+          "score": 0.03149801587301587
+        },
+        {
+          "passage_id": "p_d21468705ca840",
+          "score": 0.03128054740957967
+        },
+        {
+          "passage_id": "p_9c2dc615b9ba4d",
+          "score": 0.03125763125763126
+        },
+        {
+          "passage_id": "p_5149ffdecc9546",
+          "score": 0.031009615384615385
+        }
+      ]
+    },
+    {
+      "query_id": "q_2d9eef339a6e48",
+      "method": "bm25",
+      "passages": [
+        {
+          "passage_id": "p_ec1ed2b1a9b34c",
+          "score": 4.764104235572085
+        },
+        {
+          "passage_id": "p_3833567aaa8a42",
+          "score": 4.625510689094913
+        },
+        {
+          "passage_id": "p_0380bc163f014f",
+          "score": 3.948630625921748
+        },
+        {
+          "passage_id": "p_5422b712105b4c",
+          "score": 3.107948518453089
+        },
+        {
+          "passage_id": "p_e899ade7f37c46",
+          "score": 2.810448007391968
+        }
+      ]
+    },
+    {
+      "query_id": "q_2d9eef339a6e48",
+      "method": "bge",
+      "passages": [
+        {
+          "passage_id": "p_ec1ed2b1a9b34c",
+          "score": 0.8056694865226746
+        },
+        {
+          "passage_id": "p_0380bc163f014f",
+          "score": 0.7478336691856384
+        },
+        {
+          "passage_id": "p_5422b712105b4c",
+          "score": 0.7344381809234619
+        },
+        {
+          "passage_id": "p_3833567aaa8a42",
+          "score": 0.7265468835830688
+        },
+        {
+          "passage_id": "p_f1fea1d37e7849",
+          "score": 0.6968742609024048
+        }
+      ]
+    },
+    {
+      "query_id": "q_2d9eef339a6e48",
+      "method": "hybrid",
+      "passages": [
+        {
+          "passage_id": "p_ec1ed2b1a9b34c",
+          "score": 0.03278688524590164
+        },
+        {
+          "passage_id": "p_0380bc163f014f",
+          "score": 0.03200204813108039
+        },
+        {
+          "passage_id": "p_3833567aaa8a42",
+          "score": 0.031754032258064516
+        },
+        {
+          "passage_id": "p_5422b712105b4c",
+          "score": 0.03149801587301587
+        },
+        {
+          "passage_id": "p_e899ade7f37c46",
+          "score": 0.030536130536130537
+        }
+      ]
+    },
+    {
+      "query_id": "q_cd6c9515318646",
+      "method": "bm25",
+      "passages": [
+        {
+          "passage_id": "p_588ceb80d1d342",
+          "score": 3.592912074473951
+        },
+        {
+          "passage_id": "p_ebe29ffd302f44",
+          "score": 2.977298528359605
+        },
+        {
+          "passage_id": "p_39a116d7000d4c",
+          "score": 2.6981090313137956
+        },
+        {
+          "passage_id": "p_f221a7d7d62d40",
+          "score": 2.2353823624192857
+        },
+        {
+          "passage_id": "p_af84e6b6526e48",
+          "score": 1.8977144347023722
+        }
+      ]
+    },
+    {
+      "query_id": "q_cd6c9515318646",
+      "method": "bge",
+      "passages": [
+        {
+          "passage_id": "p_ebe29ffd302f44",
+          "score": 0.8047642707824707
+        },
+        {
+          "passage_id": "p_f221a7d7d62d40",
+          "score": 0.704616904258728
+        },
+        {
+          "passage_id": "p_39a116d7000d4c",
+          "score": 0.6872419118881226
+        },
+        {
+          "passage_id": "p_ca453bfd0e4843",
+          "score": 0.6821814179420471
+        },
+        {
+          "passage_id": "p_af84e6b6526e48",
+          "score": 0.6810295581817627
+        }
+      ]
+    },
+    {
+      "query_id": "q_cd6c9515318646",
+      "method": "hybrid",
+      "passages": [
+        {
+          "passage_id": "p_ebe29ffd302f44",
+          "score": 0.03252247488101534
+        },
+        {
+          "passage_id": "p_f221a7d7d62d40",
+          "score": 0.031754032258064516
+        },
+        {
+          "passage_id": "p_39a116d7000d4c",
+          "score": 0.031746031746031744
+        },
+        {
+          "passage_id": "p_af84e6b6526e48",
+          "score": 0.03076923076923077
+        },
+        {
+          "passage_id": "p_ca453bfd0e4843",
+          "score": 0.030330882352941176
+        }
+      ]
+    },
+    {
+      "query_id": "q_831c9cccf2aa4c",
+      "method": "bm25",
+      "passages": [
+        {
+          "passage_id": "p_21e9d475c4204d",
+          "score": 7.40895980184188
+        },
+        {
+          "passage_id": "p_fe1dad6ac9b04d",
+          "score": 6.171022806226083
+        },
+        {
+          "passage_id": "p_f45c71ccf38a4e",
+          "score": 5.305858354207161
+        },
+        {
+          "passage_id": "p_7c0b4df720864b",
+          "score": 2.7909031456434183
+        },
+        {
+          "passage_id": "p_b987c92306ec43",
+          "score": 2.3907405270544455
+        }
+      ]
+    },
+    {
+      "query_id": "q_831c9cccf2aa4c",
+      "method": "bge",
+      "passages": [
+        {
+          "passage_id": "p_21e9d475c4204d",
+          "score": 0.7711899876594543
+        },
+        {
+          "passage_id": "p_f45c71ccf38a4e",
+          "score": 0.771164059638977
+        },
+        {
+          "passage_id": "p_fe1dad6ac9b04d",
+          "score": 0.7085833549499512
+        },
+        {
+          "passage_id": "p_a0ada748e20d4a",
+          "score": 0.6691625714302063
+        },
+        {
+          "passage_id": "p_3d564fe1d7ee40",
+          "score": 0.6385759115219116
+        }
+      ]
+    },
+    {
+      "query_id": "q_831c9cccf2aa4c",
+      "method": "hybrid",
+      "passages": [
+        {
+          "passage_id": "p_21e9d475c4204d",
+          "score": 0.03278688524590164
+        },
+        {
+          "passage_id": "p_f45c71ccf38a4e",
+          "score": 0.03200204813108039
+        },
+        {
+          "passage_id": "p_fe1dad6ac9b04d",
+          "score": 0.03200204813108039
+        },
+        {
+          "passage_id": "p_7c0b4df720864b",
+          "score": 0.030776515151515152
+        },
+        {
+          "passage_id": "p_3d564fe1d7ee40",
+          "score": 0.030309988518943745
+        }
+      ]
+    },
+    {
+      "query_id": "q_048e12d5f3e645",
+      "method": "bm25",
+      "passages": [
+        {
+          "passage_id": "p_339e61e6e89642",
+          "score": 6.969510681891078
+        },
+        {
+          "passage_id": "p_67bcdc22e5704c",
+          "score": 4.650013547198739
+        },
+        {
+          "passage_id": "p_9387be2ff20947",
+          "score": 3.908715434305913
+        },
+        {
+          "passage_id": "p_24186d67c48542",
+          "score": 3.527104681129641
+        },
+        {
+          "passage_id": "p_597216bec8ea46",
+          "score": 1.9812807340891578
+        }
+      ]
+    },
+    {
+      "query_id": "q_048e12d5f3e645",
+      "method": "bge",
+      "passages": [
+        {
+          "passage_id": "p_9387be2ff20947",
+          "score": 0.8335551023483276
+        },
+        {
+          "passage_id": "p_339e61e6e89642",
+          "score": 0.7610483169555664
+        },
+        {
+          "passage_id": "p_67bcdc22e5704c",
+          "score": 0.7518048882484436
+        },
+        {
+          "passage_id": "p_555bd28c69fb46",
+          "score": 0.6322510242462158
+        },
+        {
+          "passage_id": "p_e896a950ef4d41",
+          "score": 0.6257772445678711
+        }
+      ]
+    },
+    {
+      "query_id": "q_048e12d5f3e645",
+      "method": "hybrid",
+      "passages": [
+        {
+          "passage_id": "p_339e61e6e89642",
+          "score": 0.03252247488101534
+        },
+        {
+          "passage_id": "p_9387be2ff20947",
+          "score": 0.032266458495966696
+        },
+        {
+          "passage_id": "p_67bcdc22e5704c",
+          "score": 0.03200204813108039
+        },
+        {
+          "passage_id": "p_555bd28c69fb46",
+          "score": 0.03055037313432836
+        },
+        {
+          "passage_id": "p_e896a950ef4d41",
+          "score": 0.030536130536130537
+        }
+      ]
+    },
+    {
+      "query_id": "q_f2bfe837dd1345",
+      "method": "bm25",
+      "passages": [
+        {
+          "passage_id": "p_ced605a6142d4b",
+          "score": 4.049379121427242
+        },
+        {
+          "passage_id": "p_f4e9a53c7b9b45",
+          "score": 3.8533155673768684
+        },
+        {
+          "passage_id": "p_ae08ef26f7a94c",
+          "score": 3.8147086729401325
+        },
+        {
+          "passage_id": "p_ca702c2bc3fe40",
+          "score": 3.5781854221728526
+        },
+        {
+          "passage_id": "p_f384db47529b45",
+          "score": 2.68138361160112
+        }
+      ]
+    },
+    {
+      "query_id": "q_f2bfe837dd1345",
+      "method": "bge",
+      "passages": [
+        {
+          "passage_id": "p_f384db47529b45",
+          "score": 0.7791448831558228
+        },
+        {
+          "passage_id": "p_ca702c2bc3fe40",
+          "score": 0.7552768588066101
+        },
+        {
+          "passage_id": "p_f2e207bc8b9841",
+          "score": 0.6760015487670898
+        },
+        {
+          "passage_id": "p_4e0d540e475049",
+          "score": 0.6675737500190735
+        },
+        {
+          "passage_id": "p_3499acb9970341",
+          "score": 0.6625819206237793
+        }
+      ]
+    },
+    {
+      "query_id": "q_f2bfe837dd1345",
+      "method": "hybrid",
+      "passages": [
+        {
+          "passage_id": "p_f384db47529b45",
+          "score": 0.03177805800756621
+        },
+        {
+          "passage_id": "p_ca702c2bc3fe40",
+          "score": 0.031754032258064516
+        },
+        {
+          "passage_id": "p_ae08ef26f7a94c",
+          "score": 0.031024531024531024
+        },
+        {
+          "passage_id": "p_f2e207bc8b9841",
+          "score": 0.030798389007344232
+        },
+        {
+          "passage_id": "p_ced605a6142d4b",
+          "score": 0.03047794966520434
+        }
+      ]
+    },
+    {
+      "query_id": "q_3960d99f738d4d",
+      "method": "bm25",
+      "passages": [
+        {
+          "passage_id": "p_8852534a305140",
+          "score": 4.135610044772957
+        },
+        {
+          "passage_id": "p_7ba030ed8f914a",
+          "score": 3.593850105495747
+        },
+        {
+          "passage_id": "p_f8594d967e8947",
+          "score": 3.2396214212562295
+        },
+        {
+          "passage_id": "p_a3cfb89a4e2748",
+          "score": 2.5343674677849135
+        },
+        {
+          "passage_id": "p_bf82e871a15949",
+          "score": 2.361397213626582
+        }
+      ]
+    },
+    {
+      "query_id": "q_3960d99f738d4d",
+      "method": "bge",
+      "passages": [
+        {
+          "passage_id": "p_8852534a305140",
+          "score": 0.7711539268493652
+        },
+        {
+          "passage_id": "p_7ba030ed8f914a",
+          "score": 0.717034637928009
+        },
+        {
+          "passage_id": "p_e1687588548543",
+          "score": 0.7114132046699524
+        },
+        {
+          "passage_id": "p_f8594d967e8947",
+          "score": 0.7107946276664734
+        },
+        {
+          "passage_id": "p_bf82e871a15949",
+          "score": 0.6433148384094238
+        }
+      ]
+    },
+    {
+      "query_id": "q_3960d99f738d4d",
+      "method": "hybrid",
+      "passages": [
+        {
+          "passage_id": "p_8852534a305140",
+          "score": 0.03278688524590164
+        },
+        {
+          "passage_id": "p_7ba030ed8f914a",
+          "score": 0.03225806451612903
+        },
+        {
+          "passage_id": "p_f8594d967e8947",
+          "score": 0.03149801587301587
+        },
+        {
+          "passage_id": "p_e1687588548543",
+          "score": 0.031024531024531024
+        },
+        {
+          "passage_id": "p_bf82e871a15949",
+          "score": 0.03076923076923077
+        }
+      ]
+    },
+    {
+      "query_id": "q_63a795ad6b474b",
+      "method": "bm25",
+      "passages": [
+        {
+          "passage_id": "p_472a795203674c",
+          "score": 3.775592502812917
+        },
+        {
+          "passage_id": "p_169cc9508ae54f",
+          "score": 3.7315800819008667
+        },
+        {
+          "passage_id": "p_67d97a44ced04d",
+          "score": 3.04757979973428
+        },
+        {
+          "passage_id": "p_638608b45bb34d",
+          "score": 3.0177120901726413
+        },
+        {
+          "passage_id": "p_da69eb6cbf2d47",
+          "score": 2.4909319308830287
+        }
+      ]
+    },
+    {
+      "query_id": "q_63a795ad6b474b",
+      "method": "bge",
+      "passages": [
+        {
+          "passage_id": "p_169cc9508ae54f",
+          "score": 0.7461652755737305
+        },
+        {
+          "passage_id": "p_472a795203674c",
+          "score": 0.7200654745101929
+        },
+        {
+          "passage_id": "p_9b9382a9bf7a44",
+          "score": 0.6926422119140625
+        },
+        {
+          "passage_id": "p_67d97a44ced04d",
+          "score": 0.6655831336975098
+        },
+        {
+          "passage_id": "p_983fbc00de4745",
+          "score": 0.665250301361084
+        }
+      ]
+    },
+    {
+      "query_id": "q_63a795ad6b474b",
+      "method": "hybrid",
+      "passages": [
+        {
+          "passage_id": "p_169cc9508ae54f",
+          "score": 0.03252247488101534
+        },
+        {
+          "passage_id": "p_472a795203674c",
+          "score": 0.03252247488101534
+        },
+        {
+          "passage_id": "p_67d97a44ced04d",
+          "score": 0.03149801587301587
+        },
+        {
+          "passage_id": "p_638608b45bb34d",
+          "score": 0.030330882352941176
+        },
+        {
+          "passage_id": "p_983fbc00de4745",
+          "score": 0.030090497737556562
+        }
+      ]
+    },
+    {
+      "query_id": "q_957b77d1521542",
+      "method": "bm25",
+      "passages": [
+        {
+          "passage_id": "p_2632470659884b",
+          "score": 3.0849222048323792
+        },
+        {
+          "passage_id": "p_380e3fe36e4c46",
+          "score": 2.6349632310430477
+        },
+        {
+          "passage_id": "p_febfb86c1e6e4e",
+          "score": 2.1956270113832437
+        },
+        {
+          "passage_id": "p_8c6f72fcba9241",
+          "score": 2.1050350996873615
+        },
+        {
+          "passage_id": "p_42053d34c4094d",
+          "score": 1.9533923471536052
+        }
+      ]
+    },
+    {
+      "query_id": "q_957b77d1521542",
+      "method": "bge",
+      "passages": [
+        {
+          "passage_id": "p_febfb86c1e6e4e",
+          "score": 0.7347356081008911
+        },
+        {
+          "passage_id": "p_42053d34c4094d",
+          "score": 0.6704469919204712
+        },
+        {
+          "passage_id": "p_2632470659884b",
+          "score": 0.6646568775177002
+        },
+        {
+          "passage_id": "p_380e3fe36e4c46",
+          "score": 0.6506657600402832
+        },
+        {
+          "passage_id": "p_bf73337e58424f",
+          "score": 0.6458492279052734
+        }
+      ]
+    },
+    {
+      "query_id": "q_957b77d1521542",
+      "method": "hybrid",
+      "passages": [
+        {
+          "passage_id": "p_2632470659884b",
+          "score": 0.032266458495966696
+        },
+        {
+          "passage_id": "p_febfb86c1e6e4e",
+          "score": 0.032266458495966696
+        },
+        {
+          "passage_id": "p_380e3fe36e4c46",
+          "score": 0.031754032258064516
+        },
+        {
+          "passage_id": "p_42053d34c4094d",
+          "score": 0.0315136476426799
+        },
+        {
+          "passage_id": "p_8c6f72fcba9241",
+          "score": 0.03055037313432836
+        }
+      ]
+    },
+    {
+      "query_id": "q_70247aeec8444a",
+      "method": "bm25",
+      "passages": [
+        {
+          "passage_id": "p_f221a7d7d62d40",
+          "score": 3.7992141968205013
+        },
+        {
+          "passage_id": "p_ebe29ffd302f44",
+          "score": 2.977298528359605
+        },
+        {
+          "passage_id": "p_39a116d7000d4c",
+          "score": 2.337260169628653
+        },
+        {
+          "passage_id": "p_1d53234e72b247",
+          "score": 1.8453613267626179
+        },
+        {
+          "passage_id": "p_f02956a6fcf447",
+          "score": 1.7796635268484111
+        }
+      ]
+    },
+    {
+      "query_id": "q_70247aeec8444a",
+      "method": "bge",
+      "passages": [
+        {
+          "passage_id": "p_ebe29ffd302f44",
+          "score": 0.7920195460319519
+        },
+        {
+          "passage_id": "p_f221a7d7d62d40",
+          "score": 0.7442905902862549
+        },
+        {
+          "passage_id": "p_ca453bfd0e4843",
+          "score": 0.7106533050537109
+        },
+        {
+          "passage_id": "p_39a116d7000d4c",
+          "score": 0.7021437883377075
+        },
+        {
+          "passage_id": "p_f02956a6fcf447",
+          "score": 0.6881561875343323
+        }
+      ]
+    },
+    {
+      "query_id": "q_70247aeec8444a",
+      "method": "hybrid",
+      "passages": [
+        {
+          "passage_id": "p_ebe29ffd302f44",
+          "score": 0.03252247488101534
+        },
+        {
+          "passage_id": "p_f221a7d7d62d40",
+          "score": 0.03252247488101534
+        },
+        {
+          "passage_id": "p_39a116d7000d4c",
+          "score": 0.03149801587301587
+        },
+        {
+          "passage_id": "p_f02956a6fcf447",
+          "score": 0.03076923076923077
+        },
+        {
+          "passage_id": "p_dd6ad56959df47",
+          "score": 0.029850746268656716
+        }
+      ]
+    },
+    {
+      "query_id": "q_c9889cbb3d3347",
+      "method": "bm25",
+      "passages": [
+        {
+          "passage_id": "p_8852534a305140",
+          "score": 6.672867433073309
+        },
+        {
+          "passage_id": "p_7ba030ed8f914a",
+          "score": 3.593850105495747
+        },
+        {
+          "passage_id": "p_bf82e871a15949",
+          "score": 2.1130867221814538
+        },
+        {
+          "passage_id": "p_e1687588548543",
+          "score": 1.924531992458503
+        },
+        {
+          "passage_id": "p_f8594d967e8947",
+          "score": 1.917354069632909
+        }
+      ]
+    },
+    {
+      "query_id": "q_c9889cbb3d3347",
+      "method": "bge",
+      "passages": [
+        {
+          "passage_id": "p_8852534a305140",
+          "score": 0.7620444297790527
+        },
+        {
+          "passage_id": "p_e1687588548543",
+          "score": 0.6988543272018433
+        },
+        {
+          "passage_id": "p_7ba030ed8f914a",
+          "score": 0.6966476440429688
+        },
+        {
+          "passage_id": "p_f8594d967e8947",
+          "score": 0.6909493803977966
+        },
+        {
+          "passage_id": "p_4f52bf4a34f44e",
+          "score": 0.6586731672286987
+        }
+      ]
+    },
+    {
+      "query_id": "q_c9889cbb3d3347",
+      "method": "hybrid",
+      "passages": [
+        {
+          "passage_id": "p_8852534a305140",
+          "score": 0.03278688524590164
+        },
+        {
+          "passage_id": "p_7ba030ed8f914a",
+          "score": 0.03200204813108039
+        },
+        {
+          "passage_id": "p_e1687588548543",
+          "score": 0.031754032258064516
+        },
+        {
+          "passage_id": "p_bf82e871a15949",
+          "score": 0.031024531024531024
+        },
+        {
+          "passage_id": "p_f8594d967e8947",
+          "score": 0.031009615384615385
+        }
+      ]
+    },
+    {
+      "query_id": "q_6521a39713e044",
+      "method": "bm25",
+      "passages": [
+        {
+          "passage_id": "p_d77bf1dbd80e44",
+          "score": 4.18160272488487
+        },
+        {
+          "passage_id": "p_339e61e6e89642",
+          "score": 3.1229867572383165
+        },
+        {
+          "passage_id": "p_597216bec8ea46",
+          "score": 2.346149410091314
+        },
+        {
+          "passage_id": "p_7875854ec4d344",
+          "score": 2.1724612996880124
+        },
+        {
+          "passage_id": "p_aa06cb281db547",
+          "score": 2.0296546973368743
+        }
+      ]
+    },
+    {
+      "query_id": "q_6521a39713e044",
+      "method": "bge",
+      "passages": [
+        {
+          "passage_id": "p_339e61e6e89642",
+          "score": 0.7901417016983032
+        },
+        {
+          "passage_id": "p_9387be2ff20947",
+          "score": 0.7033672332763672
+        },
+        {
+          "passage_id": "p_67bcdc22e5704c",
+          "score": 0.6830933094024658
+        },
+        {
+          "passage_id": "p_aa06cb281db547",
+          "score": 0.6687788963317871
+        },
+        {
+          "passage_id": "p_d77bf1dbd80e44",
+          "score": 0.662596583366394
+        }
+      ]
+    },
+    {
+      "query_id": "q_6521a39713e044",
+      "method": "hybrid",
+      "passages": [
+        {
+          "passage_id": "p_339e61e6e89642",
+          "score": 0.03252247488101534
+        },
+        {
+          "passage_id": "p_d77bf1dbd80e44",
+          "score": 0.03177805800756621
+        },
+        {
+          "passage_id": "p_67bcdc22e5704c",
+          "score": 0.031024531024531024
+        },
+        {
+          "passage_id": "p_aa06cb281db547",
+          "score": 0.031009615384615385
+        },
+        {
+          "passage_id": "p_7875854ec4d344",
+          "score": 0.030776515151515152
+        }
+      ]
+    }
+  ]
+}

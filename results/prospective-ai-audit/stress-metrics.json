@@ -1,0 +1,481 @@
+{
+  "analysis": "ai_only_prospective_stress_collection",
+  "status": "Small AI-only prospective stress collection; descriptive findings, not independent human or real-world validation.",
+  "public_digest": "c086e3c0926f40b32a5458db3e69134bfe7831eee9756e0d239ace5f022f47d5",
+  "review_budget": 5,
+  "label_source": "AI-only adjudication; not independent human validation",
+  "counts": {
+    "questions": 24,
+    "pairs": 326,
+    "answerable_questions": 16,
+    "ambiguous_questions": 2,
+    "no_positive_questions": 6
+  },
+  "exclusion_policy": "Ambiguity excludes whole question first; zero-positive remainder qualitative only",
+  "controls": {
+    "length": "Existing TOKEN regex match counts; ascending opaque ID breaks ties",
+    "operational_ids": "Case-insensitive letter prefix, optional hyphen, digits with word boundaries; distinct shared query/passage IDs, ties by opaque passage ID ascending",
+    "random": "Exact uniform permutation expectation; supports multiple sufficient passages"
+  },
+  "summary": [
+    {
+      "method": "bm25",
+      "n": 16,
+      "mrr_at_5": 0.6770833333333334,
+      "hit_at_5": 0.9375
+    },
+    {
+      "method": "bge",
+      "n": 16,
+      "mrr_at_5": 0.7052083333333333,
+      "hit_at_5": 1.0
+    },
+    {
+      "method": "hybrid",
+      "n": 16,
+      "mrr_at_5": 0.7552083333333334,
+      "hit_at_5": 1.0
+    },
+    {
+      "method": "descending_token_length",
+      "n": 16,
+      "mrr_at_5": 0.24375,
+      "hit_at_5": 0.5
+    },
+    {
+      "method": "ascending_token_length",
+      "n": 16,
+      "mrr_at_5": 0.0,
+      "hit_at_5": 0.0
+    },
+    {
+      "method": "operational_id_overlap",
+      "n": 16,
+      "mrr_at_5": 0.6916666666666667,
+      "hit_at_5": 0.875
+    },
+    {
+      "method": "opaque_id_order",
+      "n": 16,
+      "mrr_at_5": 0.65,
+      "hit_at_5": 0.75
+    },
+    {
+      "method": "uniform_random_expected",
+      "n": 16,
+      "mrr_at_5": 0.2187118437118437,
+      "hit_at_5": 0.46130952380952384
+    }
+  ],
+  "queries": [
+    {
+      "query_id": "q_760e091c8ae543",
+      "case_id": "c_639df41e626d",
+      "candidate_count": 14,
+      "sufficient_count": 1,
+      "first_sufficient_rank": {
+        "bm25": 2,
+        "bge": 1,
+        "hybrid": 1,
+        "descending_token_length": 4,
+        "ascending_token_length": null,
+        "operational_id_overlap": 1,
+        "opaque_id_order": 1
+      },
+      "base_incident_id": "b_2695d57e8df0",
+      "wording": "operational"
+    },
+    {
+      "query_id": "q_19b6a70bc6e44d",
+      "case_id": "c_639df41e626d",
+      "candidate_count": 14,
+      "sufficient_count": 1,
+      "first_sufficient_rank": {
+        "bm25": 1,
+        "bge": 1,
+        "hybrid": 1,
+        "descending_token_length": 4,
+        "ascending_token_length": null,
+        "operational_id_overlap": 1,
+        "opaque_id_order": 1
+      },
+      "base_incident_id": "b_2695d57e8df0",
+      "wording": "ordinary-language"
+    },
+    {
+      "query_id": "q_a3fa3c62753f48",
+      "case_id": "c_d44a896fc6af",
+      "candidate_count": 13,
+      "sufficient_count": 1,
+      "first_sufficient_rank": {
+        "bm25": 1,
+        "bge": 1,
+        "hybrid": 1,
+        "descending_token_length": 2,
+        "ascending_token_length": null,
+        "operational_id_overlap": 3,
+        "opaque_id_order": 5
+      },
+      "base_incident_id": "b_88c6c05d5793",
+      "wording": "operational"
+    },
+    {
+      "query_id": "q_9b8305ac76944e",
+      "case_id": "c_0e9abd814823",
+      "candidate_count": 13,
+      "sufficient_count": 1,
+      "first_sufficient_rank": {
+        "bm25": 1,
+        "bge": 1,
+        "hybrid": 1,
+        "descending_token_length": 5,
+        "ascending_token_length": null,
+        "operational_id_overlap": 1,
+        "opaque_id_order": 1
+      },
+      "base_incident_id": "b_27e89ed39a44",
+      "wording": "operational"
+    },
+    {
+      "query_id": "q_a3fabd8645794c",
+      "case_id": "c_e9ae17ce7647",
+      "candidate_count": 14,
+      "sufficient_count": 2,
+      "first_sufficient_rank": {
+        "bm25": 2,
+        "bge": 3,
+        "hybrid": 3,
+        "descending_token_length": null,
+        "ascending_token_length": null,
+        "operational_id_overlap": 1,
+        "opaque_id_order": 1
+      },
+      "base_incident_id": "b_2d4adced009b",
+      "wording": "ordinary-language"
+    },
+    {
+      "query_id": "q_7fed1c1395a647",
+      "case_id": "c_65593a44d7f3",
+      "candidate_count": 14,
+      "sufficient_count": 1,
+      "first_sufficient_rank": {
+        "bm25": 3,
+        "bge": 5,
+        "hybrid": 4,
+        "descending_token_length": null,
+        "ascending_token_length": null,
+        "operational_id_overlap": 1,
+        "opaque_id_order": 1
+      },
+      "base_incident_id": "b_430c27f97750",
+      "wording": "ordinary-language"
+    },
+    {
+      "query_id": "q_ad435e3a3eee4d",
+      "case_id": "c_e9ae17ce7647",
+      "candidate_count": 14,
+      "sufficient_count": 2,
+      "first_sufficient_rank": {
+        "bm25": 2,
+        "bge": 3,
+        "hybrid": 2,
+        "descending_token_length": null,
+        "ascending_token_length": null,
+        "operational_id_overlap": 1,
+        "opaque_id_order": 1
+      },
+      "base_incident_id": "b_2d4adced009b",
+      "wording": "operational"
+    },
+    {
+      "query_id": "q_8cb28756772745",
+      "case_id": "c_d41c8336e869",
+      "candidate_count": 13,
+      "sufficient_count": 2,
+      "first_sufficient_rank": {
+        "bm25": 1,
+        "bge": 1,
+        "hybrid": 1,
+        "descending_token_length": 1,
+        "ascending_token_length": null,
+        "operational_id_overlap": 1,
+        "opaque_id_order": 1
+      },
+      "base_incident_id": "b_26b87c98d18b",
+      "wording": "operational"
+    },
+    {
+      "query_id": "q_659c86b915834e",
+      "case_id": "c_65593a44d7f3",
+      "candidate_count": 14,
+      "sufficient_count": 1,
+      "first_sufficient_rank": {
+        "bm25": 1,
+        "bge": 2,
+        "hybrid": 1,
+        "descending_token_length": null,
+        "ascending_token_length": null,
+        "operational_id_overlap": 1,
+        "opaque_id_order": 1
+      },
+      "base_incident_id": "b_430c27f97750",
+      "wording": "operational"
+    },
+    {
+      "query_id": "q_2d9eef339a6e48",
+      "case_id": "c_d41c8336e869",
+      "candidate_count": 13,
+      "sufficient_count": 2,
+      "first_sufficient_rank": {
+        "bm25": 1,
+        "bge": 1,
+        "hybrid": 1,
+        "descending_token_length": 1,
+        "ascending_token_length": null,
+        "operational_id_overlap": 1,
+        "opaque_id_order": 1
+      },
+      "base_incident_id": "b_26b87c98d18b",
+      "wording": "ordinary-language"
+    },
+    {
+      "query_id": "q_cd6c9515318646",
+      "case_id": "c_7390d9734d8e",
+      "candidate_count": 14,
+      "sufficient_count": 2,
+      "first_sufficient_rank": {
+        "bm25": 2,
+        "bge": 1,
+        "hybrid": 1,
+        "descending_token_length": null,
+        "ascending_token_length": null,
+        "operational_id_overlap": null,
+        "opaque_id_order": null
+      },
+      "base_incident_id": "b_ae4ad8c61ceb",
+      "wording": "ordinary-language"
+    },
+    {
+      "query_id": "q_831c9cccf2aa4c",
+      "case_id": "c_0e9abd814823",
+      "candidate_count": 13,
+      "sufficient_count": 1,
+      "first_sufficient_rank": {
+        "bm25": 1,
+        "bge": 1,
+        "hybrid": 1,
+        "descending_token_length": 5,
+        "ascending_token_length": null,
+        "operational_id_overlap": 1,
+        "opaque_id_order": 1
+      },
+      "base_incident_id": "b_27e89ed39a44",
+      "wording": "ordinary-language"
+    },
+    {
+      "query_id": "q_048e12d5f3e645",
+      "case_id": "c_421d09346716",
+      "candidate_count": 14,
+      "sufficient_count": 1,
+      "first_sufficient_rank": {
+        "bm25": 2,
+        "bge": 3,
+        "hybrid": 3,
+        "descending_token_length": null,
+        "ascending_token_length": null,
+        "operational_id_overlap": 5,
+        "opaque_id_order": null
+      },
+      "base_incident_id": "b_44634f665ce1",
+      "wording": "operational"
+    },
+    {
+      "query_id": "q_957b77d1521542",
+      "case_id": "c_d44a896fc6af",
+      "candidate_count": 13,
+      "sufficient_count": 1,
+      "first_sufficient_rank": {
+        "bm25": 2,
+        "bge": 4,
+        "hybrid": 3,
+        "descending_token_length": 2,
+        "ascending_token_length": null,
+        "operational_id_overlap": 3,
+        "opaque_id_order": 5
+      },
+      "base_incident_id": "b_88c6c05d5793",
+      "wording": "ordinary-language"
+    },
+    {
+      "query_id": "q_70247aeec8444a",
+      "case_id": "c_7390d9734d8e",
+      "candidate_count": 14,
+      "sufficient_count": 2,
+      "first_sufficient_rank": {
+        "bm25": 2,
+        "bge": 1,
+        "hybrid": 1,
+        "descending_token_length": null,
+        "ascending_token_length": null,
+        "operational_id_overlap": null,
+        "opaque_id_order": null
+      },
+      "base_incident_id": "b_ae4ad8c61ceb",
+      "wording": "operational"
+    },
+    {
+      "query_id": "q_6521a39713e044",
+      "case_id": "c_421d09346716",
+      "candidate_count": 14,
+      "sufficient_count": 1,
+      "first_sufficient_rank": {
+        "bm25": null,
+        "bge": 3,
+        "hybrid": 3,
+        "descending_token_length": null,
+        "ascending_token_length": null,
+        "operational_id_overlap": 5,
+        "opaque_id_order": null
+      },
+      "base_incident_id": "b_44634f665ce1",
+      "wording": "ordinary-language"
+    }
+  ],
+  "uncertainty": "No confidence intervals for this small AI-only stress collection.",
+  "legacy_id_control": "Legacy pilot_run artifacts retain their original nonhyphen regex; this summary replaces that control without changing other scores or exclusions.",
+  "wording_summary": [
+    {
+      "method": "bm25",
+      "wording": "operational",
+      "n": 8,
+      "mrr_at_5": 0.75,
+      "hit_at_5": 1.0
+    },
+    {
+      "method": "bm25",
+      "wording": "ordinary-language",
+      "n": 8,
+      "mrr_at_5": 0.6041666666666666,
+      "hit_at_5": 0.875
+    },
+    {
+      "method": "bge",
+      "wording": "operational",
+      "n": 8,
+      "mrr_at_5": 0.7708333333333334,
+      "hit_at_5": 1.0
+    },
+    {
+      "method": "bge",
+      "wording": "ordinary-language",
+      "n": 8,
+      "mrr_at_5": 0.6395833333333333,
+      "hit_at_5": 1.0
+    },
+    {
+      "method": "hybrid",
+      "wording": "operational",
+      "n": 8,
+      "mrr_at_5": 0.8541666666666666,
+      "hit_at_5": 1.0
+    },
+    {
+      "method": "hybrid",
+      "wording": "ordinary-language",
+      "n": 8,
+      "mrr_at_5": 0.65625,
+      "hit_at_5": 1.0
+    },
+    {
+      "method": "descending_token_length",
+      "wording": "operational",
+      "n": 8,
+      "mrr_at_5": 0.24375,
+      "hit_at_5": 0.5
+    },
+    {
+      "method": "descending_token_length",
+      "wording": "ordinary-language",
+      "n": 8,
+      "mrr_at_5": 0.24375,
+      "hit_at_5": 0.5
+    },
+    {
+      "method": "ascending_token_length",
+      "wording": "operational",
+      "n": 8,
+      "mrr_at_5": 0.0,
+      "hit_at_5": 0.0
+    },
+    {
+      "method": "ascending_token_length",
+      "wording": "ordinary-language",
+      "n": 8,
+      "mrr_at_5": 0.0,
+      "hit_at_5": 0.0
+    },
+    {
+      "method": "operational_id_overlap",
+      "wording": "operational",
+      "n": 8,
+      "mrr_at_5": 0.6916666666666667,
+      "hit_at_5": 0.875
+    },
+    {
+      "method": "operational_id_overlap",
+      "wording": "ordinary-language",
+      "n": 8,
+      "mrr_at_5": 0.6916666666666667,
+      "hit_at_5": 0.875
+    },
+    {
+      "method": "opaque_id_order",
+      "wording": "operational",
+      "n": 8,
+      "mrr_at_5": 0.65,
+      "hit_at_5": 0.75
+    },
+    {
+      "method": "opaque_id_order",
+      "wording": "ordinary-language",
+      "n": 8,
+      "mrr_at_5": 0.65,
+      "hit_at_5": 0.75
+    },
+    {
+      "method": "uniform_random_expected",
+      "wording": "operational",
+      "n": 8,
+      "mrr_at_5": 0.2187118437118437,
+      "hit_at_5": 0.46130952380952384
+    },
+    {
+      "method": "uniform_random_expected",
+      "wording": "ordinary-language",
+      "n": 8,
+      "mrr_at_5": 0.2187118437118437,
+      "hit_at_5": 0.46130952380952384
+    }
+  ],
+  "independent_incident_counts": {
+    "total": 12,
+    "eligible": 8,
+    "by_wording": [
+      {
+        "wording": "operational",
+        "total_questions": 12,
+        "eligible_questions": 8,
+        "total_base_incidents": 12,
+        "eligible_base_incidents": 8
+      },
+      {
+        "wording": "ordinary-language",
+        "total_questions": 12,
+        "eligible_questions": 8,
+        "total_base_incidents": 12,
+        "eligible_base_incidents": 8
+      }
+    ],
+    "unit": "Unique base_incident_id; question variants are not independent incidents"
+  }
+}
