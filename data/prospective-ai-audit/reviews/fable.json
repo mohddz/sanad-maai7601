@@ -1,0 +1,2459 @@
+{
+  "metadata": {
+    "reviewer_model": "claude-fable-5-2",
+    "review_type": "blinded AI review, not human validation",
+    "public_file_sha256": "0959334940a433abadc603210c9e36a04fe6d8360091204798695e189a8f6fbe",
+    "public_file": "data/prospective-ai-audit/public.json",
+    "sufficiency_rule": "A pair is sufficient only if the passage itself identifies the target request, states the outcome or status asked about, and explains that connection. The query cannot supply a missing outcome. Ordinary paraphrase and within-passage reference resolution are allowed; facts are not borrowed from other passages.",
+    "limitations": "Single-pass review by one AI model, with no human validation and no second-reviewer adjudication. Only public.json was read: no source logs, author intentions, collection metadata, other reviews, pilots, results or held-out text. Targets were identified by request ID; item descriptors in queries were not required to appear in the passage. Each passage was judged alone, so status-only and cause-only passages were never combined. No assumption was made about how many passages are sufficient per query, and three cases have none. No pair was labelled ambiguous; the borderline calls are listed in query_issues. Labels were not revised after saving. No ranking or shortcut diagnostics were run.",
+    "counts": {
+      "cases": 12,
+      "queries": 24,
+      "passages": 163,
+      "pairs": 326,
+      "labels": {
+        "sufficient": 24,
+        "insufficient": 302,
+        "ambiguous": 0
+      }
+    },
+    "sufficient_per_query": {
+      "q_760e091c8ae543": 1,
+      "q_7ce0da5f1b684b": 0,
+      "q_19b6a70bc6e44d": 1,
+      "q_a3fa3c62753f48": 1,
+      "q_e158eb3474654a": 0,
+      "q_58821409f5a041": 0,
+      "q_9b8305ac76944e": 1,
+      "q_a3fabd8645794c": 2,
+      "q_7fed1c1395a647": 1,
+      "q_ad435e3a3eee4d": 2,
+      "q_5dfb05ab229b40": 0,
+      "q_8cb28756772745": 2,
+      "q_659c86b915834e": 1,
+      "q_2d9eef339a6e48": 2,
+      "q_cd6c9515318646": 2,
+      "q_831c9cccf2aa4c": 1,
+      "q_048e12d5f3e645": 1,
+      "q_f2bfe837dd1345": 0,
+      "q_3960d99f738d4d": 1,
+      "q_63a795ad6b474b": 0,
+      "q_957b77d1521542": 1,
+      "q_70247aeec8444a": 2,
+      "q_c9889cbb3d3347": 1,
+      "q_6521a39713e044": 1
+    },
+    "label_vectors_identical_within_case": {
+      "c_639df41e626d": true,
+      "c_d44a896fc6af": true,
+      "c_0af9de34c753": true,
+      "c_e9ae17ce7647": true,
+      "c_65593a44d7f3": true,
+      "c_c014e3eda796": true,
+      "c_421d09346716": true,
+      "c_7390d9734d8e": true,
+      "c_d41c8336e869": true,
+      "c_e5f69f72f352": true,
+      "c_0e9abd814823": true,
+      "c_1d20db1385e7": true
+    }
+  },
+  "items": [
+    {
+      "query_id": "q_760e091c8ae543",
+      "case_id": "c_639df41e626d",
+      "passage_id": "p_d388c00e0c874d",
+      "label": "insufficient",
+      "rationale": "Names HV-916 but only says the pickup team is available; no hold stated and no cause."
+    },
+    {
+      "query_id": "q_760e091c8ae543",
+      "case_id": "c_639df41e626d",
+      "passage_id": "p_3656fa53b5434d",
+      "label": "insufficient",
+      "rationale": "No request ID; clinic walk-through and traffic notice. Mentions the store preparing equipment but states no hold or cause."
+    },
+    {
+      "query_id": "q_760e091c8ae543",
+      "case_id": "c_639df41e626d",
+      "passage_id": "p_9f6e834590ee42",
+      "label": "insufficient",
+      "rationale": "HV-916 pump body and hoses are on trolley six and the card was rewritten; no hold stated and no cause for one."
+    },
+    {
+      "query_id": "q_760e091c8ae543",
+      "case_id": "c_639df41e626d",
+      "passage_id": "p_a03e1560572244",
+      "label": "insufficient",
+      "rationale": "HV-916 vehicle is ready at the store; no hold or cause."
+    },
+    {
+      "query_id": "q_760e091c8ae543",
+      "case_id": "c_639df41e626d",
+      "passage_id": "p_921ab460058b41",
+      "label": "insufficient",
+      "rationale": "Same request, different outcome: explains why the trolley was staged under the awning (apron being washed). Says equipment is still inside the store boundary but gives no reason it is held or not dispatched."
+    },
+    {
+      "query_id": "q_760e091c8ae543",
+      "case_id": "c_639df41e626d",
+      "passage_id": "p_5fa820dd650840",
+      "label": "insufficient",
+      "rationale": "Reports rising water at the sump for the HV-916 team; nothing about the kit being held."
+    },
+    {
+      "query_id": "q_760e091c8ae543",
+      "case_id": "c_639df41e626d",
+      "passage_id": "p_32f9a9d504664b",
+      "label": "insufficient",
+      "rationale": "No request ID; generic kit-inspection instructions. Questionable fittings staying on the mat is not tied to HV-916 or to any hold."
+    },
+    {
+      "query_id": "q_760e091c8ae543",
+      "case_id": "c_639df41e626d",
+      "passage_id": "p_7bd433fd3f004e",
+      "label": "insufficient",
+      "rationale": "States the outcome (HV-916 held at stores, vehicle outside the bay) but gives no cause."
+    },
+    {
+      "query_id": "q_760e091c8ae543",
+      "case_id": "c_639df41e626d",
+      "passage_id": "p_1c314a7413bf43",
+      "label": "sufficient",
+      "rationale": "Names HV-916, states it is held at stores and the trolley is not cleared for dispatch, and gives the cause: the suction coupling that fits its pump is missing, so there is no usable kit."
+    },
+    {
+      "query_id": "q_760e091c8ae543",
+      "case_id": "c_639df41e626d",
+      "passage_id": "p_d24b7723c6ad49",
+      "label": "insufficient",
+      "rationale": "HV-916 team will wait at the clinic entrance; no hold cause."
+    },
+    {
+      "query_id": "q_760e091c8ae543",
+      "case_id": "c_639df41e626d",
+      "passage_id": "p_dd3d8d0a07bf41",
+      "label": "insufficient",
+      "rationale": "The cause given (cracked fuel cap) belongs to LS-608's hold. HV-916 appears only as a trolley not to take a cap from; no HV-916 hold or cause."
+    },
+    {
+      "query_id": "q_760e091c8ae543",
+      "case_id": "c_639df41e626d",
+      "passage_id": "p_23acce0e085e4a",
+      "label": "insufficient",
+      "rationale": "No request ID; clinic-entrance logistics that do not change the sump team's location; no hold or cause."
+    },
+    {
+      "query_id": "q_760e091c8ae543",
+      "case_id": "c_639df41e626d",
+      "passage_id": "p_b53d79dc7a514d",
+      "label": "insufficient",
+      "rationale": "HV-916 still shows hold on the board: status only, no cause."
+    },
+    {
+      "query_id": "q_760e091c8ae543",
+      "case_id": "c_639df41e626d",
+      "passage_id": "p_20ec2186f89a41",
+      "label": "insufficient",
+      "rationale": "HV-916 remains on the store board and a replacement driver is briefed: status only, no cause."
+    },
+    {
+      "query_id": "q_7ce0da5f1b684b",
+      "case_id": "c_1d20db1385e7",
+      "passage_id": "p_9ad4453030e943",
+      "label": "insufficient",
+      "rationale": "QF-247 is on the board for sixty blanket packs; no reduced release or cause."
+    },
+    {
+      "query_id": "q_7ce0da5f1b684b",
+      "case_id": "c_1d20db1385e7",
+      "passage_id": "p_9d5eed93c23046",
+      "label": "insufficient",
+      "rationale": "No request ID; forklift-aisle cleaning after a bottled-water pallet split; not about blanket packs or any shortfall."
+    },
+    {
+      "query_id": "q_7ce0da5f1b684b",
+      "case_id": "c_1d20db1385e7",
+      "passage_id": "p_0e0071d1d21f48",
+      "label": "insufficient",
+      "rationale": "QF-247 landing reports the waiting group is cold; no quantity or cause."
+    },
+    {
+      "query_id": "q_7ce0da5f1b684b",
+      "case_id": "c_1d20db1385e7",
+      "passage_id": "p_daaaf86e24624f",
+      "label": "insufficient",
+      "rationale": "Same request, different outcome: departure is delayed because the driver is correcting an expired pass. Nothing about quantity."
+    },
+    {
+      "query_id": "q_7ce0da5f1b684b",
+      "case_id": "c_1d20db1385e7",
+      "passage_id": "p_9794546fbf444a",
+      "label": "insufficient",
+      "rationale": "Reduced quantity and cause (remaining packs are wet) belong to LG-112, not QF-247."
+    },
+    {
+      "query_id": "q_7ce0da5f1b684b",
+      "case_id": "c_1d20db1385e7",
+      "passage_id": "p_0cd83e72710d41",
+      "label": "insufficient",
+      "rationale": "QF-247 receipt-handling instruction (printer offline); no quantity or cause."
+    },
+    {
+      "query_id": "q_7ce0da5f1b684b",
+      "case_id": "c_1d20db1385e7",
+      "passage_id": "p_445fdcf1e45149",
+      "label": "insufficient",
+      "rationale": "QF-247 transfer slip shows thirty blanket packs: quantity only, no sixty and no cause."
+    },
+    {
+      "query_id": "q_7ce0da5f1b684b",
+      "case_id": "c_1d20db1385e7",
+      "passage_id": "p_19554e80127640",
+      "label": "insufficient",
+      "rationale": "States the outcome (QF-247 released thirty blanket packs against sixty requested) but gives no cause."
+    },
+    {
+      "query_id": "q_7ce0da5f1b684b",
+      "case_id": "c_1d20db1385e7",
+      "passage_id": "p_ac767b6effbe47",
+      "label": "insufficient",
+      "rationale": "QF-247 van has passed the market junction; no quantity or cause."
+    },
+    {
+      "query_id": "q_7ce0da5f1b684b",
+      "case_id": "c_1d20db1385e7",
+      "passage_id": "p_e92f6c9142c44f",
+      "label": "insufficient",
+      "rationale": "No request ID; western ferry-sector handover; no quantity or shortfall."
+    },
+    {
+      "query_id": "q_7ce0da5f1b684b",
+      "case_id": "c_1d20db1385e7",
+      "passage_id": "p_aa46e44a37c04a",
+      "label": "insufficient",
+      "rationale": "QF-247 receiving signature is outstanding; no quantity cause."
+    },
+    {
+      "query_id": "q_7ce0da5f1b684b",
+      "case_id": "c_1d20db1385e7",
+      "passage_id": "p_058694d131d542",
+      "label": "insufficient",
+      "rationale": "Same request, different outcome: the receipt is late because the clipboard was left in the van. Nothing about quantity."
+    },
+    {
+      "query_id": "q_7ce0da5f1b684b",
+      "case_id": "c_1d20db1385e7",
+      "passage_id": "p_6686e3adf0ec4c",
+      "label": "insufficient",
+      "rationale": "QF-247 quantity remains thirty on the transfer board: status only, no cause."
+    },
+    {
+      "query_id": "q_7ce0da5f1b684b",
+      "case_id": "c_1d20db1385e7",
+      "passage_id": "p_541f762cf6ef43",
+      "label": "insufficient",
+      "rationale": "QF-247 slip and receipt are clipped together, quantities transcribed, no other update; no cause for thirty."
+    },
+    {
+      "query_id": "q_19b6a70bc6e44d",
+      "case_id": "c_639df41e626d",
+      "passage_id": "p_d388c00e0c874d",
+      "label": "insufficient",
+      "rationale": "Names HV-916 but only says the pickup team is available; no hold stated and no cause."
+    },
+    {
+      "query_id": "q_19b6a70bc6e44d",
+      "case_id": "c_639df41e626d",
+      "passage_id": "p_3656fa53b5434d",
+      "label": "insufficient",
+      "rationale": "No request ID; clinic walk-through and traffic notice. Mentions the store preparing equipment but states no hold or cause."
+    },
+    {
+      "query_id": "q_19b6a70bc6e44d",
+      "case_id": "c_639df41e626d",
+      "passage_id": "p_9f6e834590ee42",
+      "label": "insufficient",
+      "rationale": "HV-916 pump body and hoses are on trolley six and the card was rewritten; no hold stated and no cause for one."
+    },
+    {
+      "query_id": "q_19b6a70bc6e44d",
+      "case_id": "c_639df41e626d",
+      "passage_id": "p_a03e1560572244",
+      "label": "insufficient",
+      "rationale": "HV-916 vehicle is ready at the store; no hold or cause."
+    },
+    {
+      "query_id": "q_19b6a70bc6e44d",
+      "case_id": "c_639df41e626d",
+      "passage_id": "p_921ab460058b41",
+      "label": "insufficient",
+      "rationale": "Same request, different outcome: explains a staging move under the awning (apron being washed). Notes the kit is still within the store boundary but does not say it is held or why it has not left."
+    },
+    {
+      "query_id": "q_19b6a70bc6e44d",
+      "case_id": "c_639df41e626d",
+      "passage_id": "p_5fa820dd650840",
+      "label": "insufficient",
+      "rationale": "Reports rising water at the sump for the HV-916 team; nothing about the kit being held."
+    },
+    {
+      "query_id": "q_19b6a70bc6e44d",
+      "case_id": "c_639df41e626d",
+      "passage_id": "p_32f9a9d504664b",
+      "label": "insufficient",
+      "rationale": "No request ID; generic kit-inspection instructions. Questionable fittings staying on the mat is not tied to HV-916 or to any hold."
+    },
+    {
+      "query_id": "q_19b6a70bc6e44d",
+      "case_id": "c_639df41e626d",
+      "passage_id": "p_7bd433fd3f004e",
+      "label": "insufficient",
+      "rationale": "States the outcome (HV-916 held at stores, vehicle outside the bay) but gives no cause."
+    },
+    {
+      "query_id": "q_19b6a70bc6e44d",
+      "case_id": "c_639df41e626d",
+      "passage_id": "p_1c314a7413bf43",
+      "label": "sufficient",
+      "rationale": "Names HV-916, states it is held at stores and the trolley is not cleared for dispatch, and gives the cause: the suction coupling that fits its pump is missing, so there is no usable kit."
+    },
+    {
+      "query_id": "q_19b6a70bc6e44d",
+      "case_id": "c_639df41e626d",
+      "passage_id": "p_d24b7723c6ad49",
+      "label": "insufficient",
+      "rationale": "HV-916 team will wait at the clinic entrance; no hold cause."
+    },
+    {
+      "query_id": "q_19b6a70bc6e44d",
+      "case_id": "c_639df41e626d",
+      "passage_id": "p_dd3d8d0a07bf41",
+      "label": "insufficient",
+      "rationale": "The cause given (cracked fuel cap) belongs to LS-608's hold. HV-916 appears only as a trolley not to take a cap from; no HV-916 hold or cause."
+    },
+    {
+      "query_id": "q_19b6a70bc6e44d",
+      "case_id": "c_639df41e626d",
+      "passage_id": "p_23acce0e085e4a",
+      "label": "insufficient",
+      "rationale": "No request ID; clinic-entrance logistics that do not change the sump team's location; no hold or cause."
+    },
+    {
+      "query_id": "q_19b6a70bc6e44d",
+      "case_id": "c_639df41e626d",
+      "passage_id": "p_b53d79dc7a514d",
+      "label": "insufficient",
+      "rationale": "HV-916 still shows hold on the board: status only, no cause."
+    },
+    {
+      "query_id": "q_19b6a70bc6e44d",
+      "case_id": "c_639df41e626d",
+      "passage_id": "p_20ec2186f89a41",
+      "label": "insufficient",
+      "rationale": "HV-916 remains on the store board and a replacement driver is briefed: status only, no cause."
+    },
+    {
+      "query_id": "q_a3fa3c62753f48",
+      "case_id": "c_d44a896fc6af",
+      "passage_id": "p_81cb827cc45d47",
+      "label": "insufficient",
+      "rationale": "No request ID; generator-yard housekeeping (fuel cans, tags, starter-motor test); no hold or cause."
+    },
+    {
+      "query_id": "q_a3fa3c62753f48",
+      "case_id": "c_d44a896fc6af",
+      "passage_id": "p_42053d34c4094d",
+      "label": "insufficient",
+      "rationale": "DC-438 generator is ready and the driver can leave when the desk clears the issue sheet: a pending condition, not a stated hold, and no cause for one."
+    },
+    {
+      "query_id": "q_a3fa3c62753f48",
+      "case_id": "c_d44a896fc6af",
+      "passage_id": "p_0a4226ec04aa40",
+      "label": "insufficient",
+      "rationale": "DC-438 shelter lights are still off; nothing about release or a hold."
+    },
+    {
+      "query_id": "q_a3fa3c62753f48",
+      "case_id": "c_d44a896fc6af",
+      "passage_id": "p_3b26ae3f728940",
+      "label": "insufficient",
+      "rationale": "Same request, different outcome: the departure slot moved for the driver's rest break. A timing change, not a release hold; no hold is stated."
+    },
+    {
+      "query_id": "q_a3fa3c62753f48",
+      "case_id": "c_d44a896fc6af",
+      "passage_id": "p_00da509d572e4e",
+      "label": "insufficient",
+      "rationale": "Hold and cause (no duty-officer signature) belong to VA-672, not DC-438."
+    },
+    {
+      "query_id": "q_a3fa3c62753f48",
+      "case_id": "c_d44a896fc6af",
+      "passage_id": "p_90cc43914c034d",
+      "label": "insufficient",
+      "rationale": "Same request, different outcome: explains why the DC-438 load sheet was rescanned (hidden column). No hold and no missing sign-off stated."
+    },
+    {
+      "query_id": "q_a3fa3c62753f48",
+      "case_id": "c_d44a896fc6af",
+      "passage_id": "p_380e3fe36e4c46",
+      "label": "sufficient",
+      "rationale": "Names DC-438, states the release hold was entered and the generator stays in bay one, and gives the cause: the duty officer cannot clear it because the electrical assessor's countersignature on the load sheet is absent."
+    },
+    {
+      "query_id": "q_a3fa3c62753f48",
+      "case_id": "c_d44a896fc6af",
+      "passage_id": "p_4e9d7b988be74c",
+      "label": "insufficient",
+      "rationale": "DC-438 bay card reads HOLD: status only, no cause."
+    },
+    {
+      "query_id": "q_a3fa3c62753f48",
+      "case_id": "c_d44a896fc6af",
+      "passage_id": "p_2632470659884b",
+      "label": "insufficient",
+      "rationale": "Explains the shelter team moving its briefing; says the request remains with dispatch but gives no hold cause."
+    },
+    {
+      "query_id": "q_a3fa3c62753f48",
+      "case_id": "c_d44a896fc6af",
+      "passage_id": "p_1b437a990cbc4b",
+      "label": "insufficient",
+      "rationale": "No request ID; routine store-crew checks; no hold or cause."
+    },
+    {
+      "query_id": "q_a3fa3c62753f48",
+      "case_id": "c_d44a896fc6af",
+      "passage_id": "p_bf73337e58424f",
+      "label": "insufficient",
+      "rationale": "DC-438 still held in bay one: status only, no cause."
+    },
+    {
+      "query_id": "q_a3fa3c62753f48",
+      "case_id": "c_d44a896fc6af",
+      "passage_id": "p_8c6f72fcba9241",
+      "label": "insufficient",
+      "rationale": "Same request, different outcome: receiving contact changed because the head teacher is leading a drill. No hold or cause."
+    },
+    {
+      "query_id": "q_a3fa3c62753f48",
+      "case_id": "c_d44a896fc6af",
+      "passage_id": "p_febfb86c1e6e4e",
+      "label": "insufficient",
+      "rationale": "DC-438 generator remains at the marked bay: status only, no cause."
+    },
+    {
+      "query_id": "q_e158eb3474654a",
+      "case_id": "c_1d20db1385e7",
+      "passage_id": "p_9ad4453030e943",
+      "label": "insufficient",
+      "rationale": "QF-247 is on the board for sixty blanket packs; no reduced release or cause."
+    },
+    {
+      "query_id": "q_e158eb3474654a",
+      "case_id": "c_1d20db1385e7",
+      "passage_id": "p_9d5eed93c23046",
+      "label": "insufficient",
+      "rationale": "No request ID; forklift-aisle cleaning after a bottled-water pallet split; not about blanket packs or any shortfall."
+    },
+    {
+      "query_id": "q_e158eb3474654a",
+      "case_id": "c_1d20db1385e7",
+      "passage_id": "p_0e0071d1d21f48",
+      "label": "insufficient",
+      "rationale": "QF-247 landing reports the waiting group is cold; no quantity or cause."
+    },
+    {
+      "query_id": "q_e158eb3474654a",
+      "case_id": "c_1d20db1385e7",
+      "passage_id": "p_daaaf86e24624f",
+      "label": "insufficient",
+      "rationale": "Same request, different outcome: departure is delayed because the driver is correcting an expired pass. Nothing about quantity."
+    },
+    {
+      "query_id": "q_e158eb3474654a",
+      "case_id": "c_1d20db1385e7",
+      "passage_id": "p_9794546fbf444a",
+      "label": "insufficient",
+      "rationale": "Reduced quantity and cause (remaining packs are wet) belong to LG-112, not QF-247."
+    },
+    {
+      "query_id": "q_e158eb3474654a",
+      "case_id": "c_1d20db1385e7",
+      "passage_id": "p_0cd83e72710d41",
+      "label": "insufficient",
+      "rationale": "QF-247 receipt-handling instruction (printer offline); no quantity or cause."
+    },
+    {
+      "query_id": "q_e158eb3474654a",
+      "case_id": "c_1d20db1385e7",
+      "passage_id": "p_445fdcf1e45149",
+      "label": "insufficient",
+      "rationale": "QF-247 transfer slip shows thirty blanket packs: quantity only, no sixty and no cause."
+    },
+    {
+      "query_id": "q_e158eb3474654a",
+      "case_id": "c_1d20db1385e7",
+      "passage_id": "p_19554e80127640",
+      "label": "insufficient",
+      "rationale": "States the outcome (QF-247 released thirty blanket packs against sixty requested) but gives no cause."
+    },
+    {
+      "query_id": "q_e158eb3474654a",
+      "case_id": "c_1d20db1385e7",
+      "passage_id": "p_ac767b6effbe47",
+      "label": "insufficient",
+      "rationale": "QF-247 van has passed the market junction; no quantity or cause."
+    },
+    {
+      "query_id": "q_e158eb3474654a",
+      "case_id": "c_1d20db1385e7",
+      "passage_id": "p_e92f6c9142c44f",
+      "label": "insufficient",
+      "rationale": "No request ID; western ferry-sector handover; no quantity or shortfall."
+    },
+    {
+      "query_id": "q_e158eb3474654a",
+      "case_id": "c_1d20db1385e7",
+      "passage_id": "p_aa46e44a37c04a",
+      "label": "insufficient",
+      "rationale": "QF-247 receiving signature is outstanding; no quantity cause."
+    },
+    {
+      "query_id": "q_e158eb3474654a",
+      "case_id": "c_1d20db1385e7",
+      "passage_id": "p_058694d131d542",
+      "label": "insufficient",
+      "rationale": "Same request, different outcome: the receipt is late because the clipboard was left in the van. Nothing about quantity."
+    },
+    {
+      "query_id": "q_e158eb3474654a",
+      "case_id": "c_1d20db1385e7",
+      "passage_id": "p_6686e3adf0ec4c",
+      "label": "insufficient",
+      "rationale": "QF-247 quantity remains thirty on the transfer board: status only, no cause."
+    },
+    {
+      "query_id": "q_e158eb3474654a",
+      "case_id": "c_1d20db1385e7",
+      "passage_id": "p_541f762cf6ef43",
+      "label": "insufficient",
+      "rationale": "QF-247 slip and receipt are clipped together, quantities transcribed, no other update; no cause for thirty."
+    },
+    {
+      "query_id": "q_58821409f5a041",
+      "case_id": "c_e5f69f72f352",
+      "passage_id": "p_91309787645243",
+      "label": "insufficient",
+      "rationale": "PK-705 is listed for one pallet with a call-ahead request; no hold or cause."
+    },
+    {
+      "query_id": "q_58821409f5a041",
+      "case_id": "c_e5f69f72f352",
+      "passage_id": "p_f4e9a53c7b9b45",
+      "label": "insufficient",
+      "rationale": "No request ID; sandbag filling-lane demonstration notice; no hold or cause."
+    },
+    {
+      "query_id": "q_58821409f5a041",
+      "case_id": "c_e5f69f72f352",
+      "passage_id": "p_2cfd348529324f",
+      "label": "insufficient",
+      "rationale": "PK-705 pallet is beside bay three; no hold or cause."
+    },
+    {
+      "query_id": "q_58821409f5a041",
+      "case_id": "c_e5f69f72f352",
+      "passage_id": "p_8c02095b5d3647",
+      "label": "insufficient",
+      "rationale": "Same request, different outcome: the pickup bay changed because a drill vehicle blocked bay two. Not the hold."
+    },
+    {
+      "query_id": "q_58821409f5a041",
+      "case_id": "c_e5f69f72f352",
+      "passage_id": "p_ae08ef26f7a94c",
+      "label": "insufficient",
+      "rationale": "Hold and cause (district controller has not countersigned) belong to TR-506; the passage says the missing countersignature belongs to TR-506 and not to other forms. PK-705 is not mentioned."
+    },
+    {
+      "query_id": "q_58821409f5a041",
+      "case_id": "c_e5f69f72f352",
+      "passage_id": "p_3499acb9970341",
+      "label": "insufficient",
+      "rationale": "PK-705 truck reports ready; no hold or cause."
+    },
+    {
+      "query_id": "q_58821409f5a041",
+      "case_id": "c_e5f69f72f352",
+      "passage_id": "p_d5e9870c8d0a4e",
+      "label": "insufficient",
+      "rationale": "Same request, different outcome: a copy was resent because the first attachment would not open. Not the hold."
+    },
+    {
+      "query_id": "q_58821409f5a041",
+      "case_id": "c_e5f69f72f352",
+      "passage_id": "p_ca702c2bc3fe40",
+      "label": "insufficient",
+      "rationale": "States the outcome (end-of-shift board: PK-705 remains on hold, pallet and truck in the yard) but gives no cause."
+    },
+    {
+      "query_id": "q_58821409f5a041",
+      "case_id": "c_e5f69f72f352",
+      "passage_id": "p_4e0d540e475049",
+      "label": "insufficient",
+      "rationale": "PK-705 line transferred unchanged to the relief board: status only, no cause."
+    },
+    {
+      "query_id": "q_58821409f5a041",
+      "case_id": "c_e5f69f72f352",
+      "passage_id": "p_42ff2c82673540",
+      "label": "insufficient",
+      "rationale": "No request ID; levee walkway demonstration wrap-up; no hold or cause."
+    },
+    {
+      "query_id": "q_58821409f5a041",
+      "case_id": "c_e5f69f72f352",
+      "passage_id": "p_52884def218345",
+      "label": "insufficient",
+      "rationale": "PK-705 driver asks whether to stay and is given a waiting space; no hold cause."
+    },
+    {
+      "query_id": "q_58821409f5a041",
+      "case_id": "c_e5f69f72f352",
+      "passage_id": "p_f2e207bc8b9841",
+      "label": "insufficient",
+      "rationale": "PK-705 hold remains displayed: status only, no cause."
+    },
+    {
+      "query_id": "q_58821409f5a041",
+      "case_id": "c_e5f69f72f352",
+      "passage_id": "p_ced605a6142d4b",
+      "label": "insufficient",
+      "rationale": "A PK-705 caller reports the walkway team still waiting for the pallet; no hold cause."
+    },
+    {
+      "query_id": "q_58821409f5a041",
+      "case_id": "c_e5f69f72f352",
+      "passage_id": "p_f384db47529b45",
+      "label": "insufficient",
+      "rationale": "PK-705 has no release recorded in this shift log: status only, no cause."
+    },
+    {
+      "query_id": "q_9b8305ac76944e",
+      "case_id": "c_0e9abd814823",
+      "passage_id": "p_c7f600f2b77a47",
+      "label": "insufficient",
+      "rationale": "No request ID; farm-exercise feed-storage notice; no diversion or cause."
+    },
+    {
+      "query_id": "q_9b8305ac76944e",
+      "case_id": "c_0e9abd814823",
+      "passage_id": "p_7c0b4df720864b",
+      "label": "insufficient",
+      "rationale": "NX-572 truck loaded and strapped; no diversion or cause."
+    },
+    {
+      "query_id": "q_9b8305ac76944e",
+      "case_id": "c_0e9abd814823",
+      "passage_id": "p_f45c71ccf38a4e",
+      "label": "insufficient",
+      "rationale": "NX-572 scheduled route is Orchard Road with the ring road as designated alternative; no diversion stated and no cause."
+    },
+    {
+      "query_id": "q_9b8305ac76944e",
+      "case_id": "c_0e9abd814823",
+      "passage_id": "p_4bc4dbbaa26046",
+      "label": "insufficient",
+      "rationale": "NX-572 moving past the fuel station; no diversion or cause."
+    },
+    {
+      "query_id": "q_9b8305ac76944e",
+      "case_id": "c_0e9abd814823",
+      "passage_id": "p_8dbd75d9c44d47",
+      "label": "insufficient",
+      "rationale": "Same request, different outcome: the start was delayed because the driver's radio battery was flat. Not the diversion."
+    },
+    {
+      "query_id": "q_9b8305ac76944e",
+      "case_id": "c_0e9abd814823",
+      "passage_id": "p_21e9d475c4204d",
+      "label": "sufficient",
+      "rationale": "Names NX-572, states it is diverted from Orchard Road to the ring road, and gives the cause: standing water makes the cattle underpass on Orchard Road impassable."
+    },
+    {
+      "query_id": "q_9b8305ac76944e",
+      "case_id": "c_0e9abd814823",
+      "passage_id": "p_fe1dad6ac9b04d",
+      "label": "insufficient",
+      "rationale": "States the NX-572 diversion onto the ring road but gives no cause."
+    },
+    {
+      "query_id": "q_9b8305ac76944e",
+      "case_id": "c_0e9abd814823",
+      "passage_id": "p_b987c92306ec43",
+      "label": "insufficient",
+      "rationale": "Diversion and cause (Mill Lane bridge weight limit, northern service road) belong to GV-456, not NX-572."
+    },
+    {
+      "query_id": "q_9b8305ac76944e",
+      "case_id": "c_0e9abd814823",
+      "passage_id": "p_a0ada748e20d4a",
+      "label": "insufficient",
+      "rationale": "NX-572 driver calls from the ring-road layby: location only, no cause."
+    },
+    {
+      "query_id": "q_9b8305ac76944e",
+      "case_id": "c_0e9abd814823",
+      "passage_id": "p_3d564fe1d7ee40",
+      "label": "insufficient",
+      "rationale": "Same request, different outcome: the proposed unloading position was rejected because it would block the pedestrian escape lane. Not the route diversion."
+    },
+    {
+      "query_id": "q_9b8305ac76944e",
+      "case_id": "c_0e9abd814823",
+      "passage_id": "p_b9f224100ea544",
+      "label": "insufficient",
+      "rationale": "No request ID; refuge feeding-rota demonstration notes; no diversion or cause."
+    },
+    {
+      "query_id": "q_9b8305ac76944e",
+      "case_id": "c_0e9abd814823",
+      "passage_id": "p_575808e70dcc49",
+      "label": "insufficient",
+      "rationale": "NX-572 reports arrival at the refuge approach; no diversion cause."
+    },
+    {
+      "query_id": "q_9b8305ac76944e",
+      "case_id": "c_0e9abd814823",
+      "passage_id": "p_7279da5d2e6e44",
+      "label": "insufficient",
+      "rationale": "NX-572 driver met by the marshal and the tally goes on paper; no diversion cause."
+    },
+    {
+      "query_id": "q_a3fabd8645794c",
+      "case_id": "c_e9ae17ce7647",
+      "passage_id": "p_cfa2c3b83e4944",
+      "label": "insufficient",
+      "rationale": "SG-983 van is assigned to Meadow Spur; no turn-back or cause."
+    },
+    {
+      "query_id": "q_a3fabd8645794c",
+      "case_id": "c_e9ae17ce7647",
+      "passage_id": "p_779231566f6745",
+      "label": "insufficient",
+      "rationale": "No request ID; kitchen demonstration arrangements; no turn-back or cause."
+    },
+    {
+      "query_id": "q_a3fabd8645794c",
+      "case_id": "c_e9ae17ce7647",
+      "passage_id": "p_e2dfaf8f8f3943",
+      "label": "insufficient",
+      "rationale": "SG-983 van leaving the depot; no turn-back or cause."
+    },
+    {
+      "query_id": "q_a3fabd8645794c",
+      "case_id": "c_e9ae17ce7647",
+      "passage_id": "p_175c33e057554b",
+      "label": "sufficient",
+      "rationale": "Names SG-983, states the driver is turning back from Meadow Spur and returning to depot, and gives the cause: the culvert deck has washed out and there is no approved vehicle crossing."
+    },
+    {
+      "query_id": "q_a3fabd8645794c",
+      "case_id": "c_e9ae17ce7647",
+      "passage_id": "p_4e527852f2e643",
+      "label": "insufficient",
+      "rationale": "SG-983 driver reports turning around: outcome only, no cause (and no Meadow Spur)."
+    },
+    {
+      "query_id": "q_a3fabd8645794c",
+      "case_id": "c_e9ae17ce7647",
+      "passage_id": "p_7fec5cd4df184f",
+      "label": "insufficient",
+      "rationale": "Return and cause (engine warning) belong to HC-620, not SG-983."
+    },
+    {
+      "query_id": "q_a3fabd8645794c",
+      "case_id": "c_e9ae17ce7647",
+      "passage_id": "p_fd1191c744ba4f",
+      "label": "insufficient",
+      "rationale": "States SG-983 returned from Meadow Spur and is back in the depot, but gives no cause."
+    },
+    {
+      "query_id": "q_a3fabd8645794c",
+      "case_id": "c_e9ae17ce7647",
+      "passage_id": "p_fab85163b16149",
+      "label": "insufficient",
+      "rationale": "Same request, different outcome: the manifest was revised because it named the wrong location. No turn-back cause."
+    },
+    {
+      "query_id": "q_a3fabd8645794c",
+      "case_id": "c_e9ae17ce7647",
+      "passage_id": "p_aa5b383e998f43",
+      "label": "insufficient",
+      "rationale": "SG-983 vehicle parked by the depot fence: status only, no cause."
+    },
+    {
+      "query_id": "q_a3fabd8645794c",
+      "case_id": "c_e9ae17ce7647",
+      "passage_id": "p_60b6fe06e8294f",
+      "label": "sufficient",
+      "rationale": "Names SG-983, states it returned from Meadow Spur (paraphrase of the van turning back), and gives the cause: the washed-out culvert deck left no approved vehicle crossing."
+    },
+    {
+      "query_id": "q_a3fabd8645794c",
+      "case_id": "c_e9ae17ce7647",
+      "passage_id": "p_c15138a485fb47",
+      "label": "insufficient",
+      "rationale": "No request ID; depot handover housekeeping (keys, straps, walkway); no turn-back or cause."
+    },
+    {
+      "query_id": "q_a3fabd8645794c",
+      "case_id": "c_e9ae17ce7647",
+      "passage_id": "p_3c4312d0f0c748",
+      "label": "insufficient",
+      "rationale": "Same request, different outcome: SG-983 left the depot late because the driver attended a briefing. A departure delay, not the return from Meadow Spur."
+    },
+    {
+      "query_id": "q_a3fabd8645794c",
+      "case_id": "c_e9ae17ce7647",
+      "passage_id": "p_683e175af67f4b",
+      "label": "insufficient",
+      "rationale": "SG-983 return remains on the board: status only, no cause."
+    },
+    {
+      "query_id": "q_a3fabd8645794c",
+      "case_id": "c_e9ae17ce7647",
+      "passage_id": "p_650cabe2ee414f",
+      "label": "insufficient",
+      "rationale": "SG-983 receiving contact briefed on the recorded return time; no cause for the return."
+    },
+    {
+      "query_id": "q_7fed1c1395a647",
+      "case_id": "c_65593a44d7f3",
+      "passage_id": "p_d21468705ca840",
+      "label": "insufficient",
+      "rationale": "UA-304 truck is loaded with a route sheet; no hold or wait stated."
+    },
+    {
+      "query_id": "q_7fed1c1395a647",
+      "case_id": "c_65593a44d7f3",
+      "passage_id": "p_584c7c17073547",
+      "label": "insufficient",
+      "rationale": "No request ID; sanitation exercise inspection notice; no hold or cause."
+    },
+    {
+      "query_id": "q_7fed1c1395a647",
+      "case_id": "c_65593a44d7f3",
+      "passage_id": "p_5149ffdecc9546",
+      "label": "insufficient",
+      "rationale": "UA-304 departs for East Yard staging; no hold or cause."
+    },
+    {
+      "query_id": "q_7fed1c1395a647",
+      "case_id": "c_65593a44d7f3",
+      "passage_id": "p_034ba64f613a4a",
+      "label": "insufficient",
+      "rationale": "Same request, different outcome: the manifest was corrected (three vs four units). No hold or cause."
+    },
+    {
+      "query_id": "q_7fed1c1395a647",
+      "case_id": "c_65593a44d7f3",
+      "passage_id": "p_328c08f042974a",
+      "label": "insufficient",
+      "rationale": "Stop and cause (punctured tyre at Quarry Layby) belong to RE-895, not UA-304."
+    },
+    {
+      "query_id": "q_7fed1c1395a647",
+      "case_id": "c_65593a44d7f3",
+      "passage_id": "p_192e1579f0384b",
+      "label": "insufficient",
+      "rationale": "No request ID; East Camp arrival arrangements. Drivers waiting for an escort is generic and not tied to UA-304 or East Yard."
+    },
+    {
+      "query_id": "q_7fed1c1395a647",
+      "case_id": "c_65593a44d7f3",
+      "passage_id": "p_e741a808709e40",
+      "label": "insufficient",
+      "rationale": "UA-304 has reached East Yard; no hold or cause."
+    },
+    {
+      "query_id": "q_7fed1c1395a647",
+      "case_id": "c_65593a44d7f3",
+      "passage_id": "p_0081412bee944c",
+      "label": "sufficient",
+      "rationale": "Names UA-304, states it is held at East Yard (\"held\" read as paraphrase of kept waiting), and gives the cause: the only permitted bridge is closed to loaded trucks."
+    },
+    {
+      "query_id": "q_7fed1c1395a647",
+      "case_id": "c_65593a44d7f3",
+      "passage_id": "p_b179cd51ffcd4e",
+      "label": "insufficient",
+      "rationale": "Same request, different outcome: explains a later unloading slot at East Camp (lifting operator in a drill). It never says the truck is waiting at East Yard, so the asked outcome is missing from the passage."
+    },
+    {
+      "query_id": "q_7fed1c1395a647",
+      "case_id": "c_65593a44d7f3",
+      "passage_id": "p_fd4c9085725c4d",
+      "label": "insufficient",
+      "rationale": "No request ID; radio-coverage handover at East Yard; no hold or cause."
+    },
+    {
+      "query_id": "q_7fed1c1395a647",
+      "case_id": "c_65593a44d7f3",
+      "passage_id": "p_92b8a15b64164e",
+      "label": "insufficient",
+      "rationale": "UA-304 driver remains at East Yard: status only, no cause."
+    },
+    {
+      "query_id": "q_7fed1c1395a647",
+      "case_id": "c_65593a44d7f3",
+      "passage_id": "p_cb05ad1afc214f",
+      "label": "insufficient",
+      "rationale": "Same request, different outcome: the camp contact changed because the marshal's shift ended. No hold or cause."
+    },
+    {
+      "query_id": "q_7fed1c1395a647",
+      "case_id": "c_65593a44d7f3",
+      "passage_id": "p_d036db51107b49",
+      "label": "insufficient",
+      "rationale": "UA-304 still marked held: status only, no cause."
+    },
+    {
+      "query_id": "q_7fed1c1395a647",
+      "case_id": "c_65593a44d7f3",
+      "passage_id": "p_9c2dc615b9ba4d",
+      "label": "insufficient",
+      "rationale": "UA-304 driver moved to a waiting space inside East Yard: location/status only, no cause for the hold."
+    },
+    {
+      "query_id": "q_ad435e3a3eee4d",
+      "case_id": "c_e9ae17ce7647",
+      "passage_id": "p_cfa2c3b83e4944",
+      "label": "insufficient",
+      "rationale": "SG-983 van is assigned to Meadow Spur; no turn-back or cause."
+    },
+    {
+      "query_id": "q_ad435e3a3eee4d",
+      "case_id": "c_e9ae17ce7647",
+      "passage_id": "p_779231566f6745",
+      "label": "insufficient",
+      "rationale": "No request ID; kitchen demonstration arrangements; no turn-back or cause."
+    },
+    {
+      "query_id": "q_ad435e3a3eee4d",
+      "case_id": "c_e9ae17ce7647",
+      "passage_id": "p_e2dfaf8f8f3943",
+      "label": "insufficient",
+      "rationale": "SG-983 van leaving the depot; no turn-back or cause."
+    },
+    {
+      "query_id": "q_ad435e3a3eee4d",
+      "case_id": "c_e9ae17ce7647",
+      "passage_id": "p_175c33e057554b",
+      "label": "sufficient",
+      "rationale": "Names SG-983, states the driver turned back from Meadow Spur and is returning to depot (\"returned\" is ordinary paraphrase), and gives the cause: washed-out culvert deck, no approved vehicle crossing."
+    },
+    {
+      "query_id": "q_ad435e3a3eee4d",
+      "case_id": "c_e9ae17ce7647",
+      "passage_id": "p_4e527852f2e643",
+      "label": "insufficient",
+      "rationale": "SG-983 driver reports turning around: outcome only, no cause (and no Meadow Spur)."
+    },
+    {
+      "query_id": "q_ad435e3a3eee4d",
+      "case_id": "c_e9ae17ce7647",
+      "passage_id": "p_7fec5cd4df184f",
+      "label": "insufficient",
+      "rationale": "Return and cause (engine warning) belong to HC-620, not SG-983."
+    },
+    {
+      "query_id": "q_ad435e3a3eee4d",
+      "case_id": "c_e9ae17ce7647",
+      "passage_id": "p_fd1191c744ba4f",
+      "label": "insufficient",
+      "rationale": "States SG-983 returned from Meadow Spur and is back in the depot, but gives no cause."
+    },
+    {
+      "query_id": "q_ad435e3a3eee4d",
+      "case_id": "c_e9ae17ce7647",
+      "passage_id": "p_fab85163b16149",
+      "label": "insufficient",
+      "rationale": "Same request, different outcome: the manifest was revised because it named the wrong location. No turn-back cause."
+    },
+    {
+      "query_id": "q_ad435e3a3eee4d",
+      "case_id": "c_e9ae17ce7647",
+      "passage_id": "p_aa5b383e998f43",
+      "label": "insufficient",
+      "rationale": "SG-983 vehicle parked by the depot fence: status only, no cause."
+    },
+    {
+      "query_id": "q_ad435e3a3eee4d",
+      "case_id": "c_e9ae17ce7647",
+      "passage_id": "p_60b6fe06e8294f",
+      "label": "sufficient",
+      "rationale": "Names SG-983, states it returned from Meadow Spur, and gives the cause: the washed-out culvert deck left no approved vehicle crossing."
+    },
+    {
+      "query_id": "q_ad435e3a3eee4d",
+      "case_id": "c_e9ae17ce7647",
+      "passage_id": "p_c15138a485fb47",
+      "label": "insufficient",
+      "rationale": "No request ID; depot handover housekeeping (keys, straps, walkway); no turn-back or cause."
+    },
+    {
+      "query_id": "q_ad435e3a3eee4d",
+      "case_id": "c_e9ae17ce7647",
+      "passage_id": "p_3c4312d0f0c748",
+      "label": "insufficient",
+      "rationale": "Same request, different outcome: SG-983 left the depot late because the driver attended a briefing. A departure delay, not the return from Meadow Spur."
+    },
+    {
+      "query_id": "q_ad435e3a3eee4d",
+      "case_id": "c_e9ae17ce7647",
+      "passage_id": "p_683e175af67f4b",
+      "label": "insufficient",
+      "rationale": "SG-983 return remains on the board: status only, no cause."
+    },
+    {
+      "query_id": "q_ad435e3a3eee4d",
+      "case_id": "c_e9ae17ce7647",
+      "passage_id": "p_650cabe2ee414f",
+      "label": "insufficient",
+      "rationale": "SG-983 receiving contact briefed on the recorded return time; no cause for the return."
+    },
+    {
+      "query_id": "q_5dfb05ab229b40",
+      "case_id": "c_c014e3eda796",
+      "passage_id": "p_4049c428d7c447",
+      "label": "insufficient",
+      "rationale": "No request ID; general trailer-exercise notice; no return or cause."
+    },
+    {
+      "query_id": "q_5dfb05ab229b40",
+      "case_id": "c_c014e3eda796",
+      "passage_id": "p_67d97a44ced04d",
+      "label": "insufficient",
+      "rationale": "ER-651 trailer is coupled and the marshal informed; no return or cause."
+    },
+    {
+      "query_id": "q_5dfb05ab229b40",
+      "case_id": "c_c014e3eda796",
+      "passage_id": "p_12f883bd04e24c",
+      "label": "insufficient",
+      "rationale": "ER-651 leaving the depot; no return or cause."
+    },
+    {
+      "query_id": "q_5dfb05ab229b40",
+      "case_id": "c_c014e3eda796",
+      "passage_id": "p_983fbc00de4745",
+      "label": "insufficient",
+      "rationale": "Same request, different outcome: departure was late because of a mirror adjustment. Not the return to depot."
+    },
+    {
+      "query_id": "q_5dfb05ab229b40",
+      "case_id": "c_c014e3eda796",
+      "passage_id": "p_23f1ba9ed7444e",
+      "label": "insufficient",
+      "rationale": "ER-651 is expected at the school rear yard; no return or cause."
+    },
+    {
+      "query_id": "q_5dfb05ab229b40",
+      "case_id": "c_c014e3eda796",
+      "passage_id": "p_da69eb6cbf2d47",
+      "label": "insufficient",
+      "rationale": "Return and cause (fallen gantry at North Cut) belong to LO-728; the passage says the desk has no route update for any other vehicle and never mentions ER-651."
+    },
+    {
+      "query_id": "q_5dfb05ab229b40",
+      "case_id": "c_c014e3eda796",
+      "passage_id": "p_169cc9508ae54f",
+      "label": "insufficient",
+      "rationale": "States the ER-651 trailer returned to the starting depot but gives no cause."
+    },
+    {
+      "query_id": "q_5dfb05ab229b40",
+      "case_id": "c_c014e3eda796",
+      "passage_id": "p_6b7d1e37c04243",
+      "label": "insufficient",
+      "rationale": "Same request, different outcome: the unloading crew was late because a classroom drill overran. Not the return to depot."
+    },
+    {
+      "query_id": "q_5dfb05ab229b40",
+      "case_id": "c_c014e3eda796",
+      "passage_id": "p_7aa0f206f3f948",
+      "label": "insufficient",
+      "rationale": "ER-651 return entered on the movement board: status only, no cause."
+    },
+    {
+      "query_id": "q_5dfb05ab229b40",
+      "case_id": "c_c014e3eda796",
+      "passage_id": "p_2d815e693fcd49",
+      "label": "insufficient",
+      "rationale": "No request ID; lifejacket demonstration arrangements; no return or cause."
+    },
+    {
+      "query_id": "q_5dfb05ab229b40",
+      "case_id": "c_c014e3eda796",
+      "passage_id": "p_638608b45bb34d",
+      "label": "insufficient",
+      "rationale": "The school marshal asks for an update on the ER-651 boat trailer; no return cause given."
+    },
+    {
+      "query_id": "q_5dfb05ab229b40",
+      "case_id": "c_c014e3eda796",
+      "passage_id": "p_9b9382a9bf7a44",
+      "label": "insufficient",
+      "rationale": "ER-651 vehicle remains at the starting depot: status only, no cause."
+    },
+    {
+      "query_id": "q_5dfb05ab229b40",
+      "case_id": "c_c014e3eda796",
+      "passage_id": "p_472a795203674c",
+      "label": "insufficient",
+      "rationale": "ER-651 trailer parked in its original space with the return time marked; no cause."
+    },
+    {
+      "query_id": "q_8cb28756772745",
+      "case_id": "c_d41c8336e869",
+      "passage_id": "p_056c0851cbf94e",
+      "label": "insufficient",
+      "rationale": "No request ID; island rest-point layout notice; no quantity or shortfall."
+    },
+    {
+      "query_id": "q_8cb28756772745",
+      "case_id": "c_d41c8336e869",
+      "passage_id": "p_3833567aaa8a42",
+      "label": "insufficient",
+      "rationale": "JL-362 is on the manifest for twelve lantern sets; no reduced issue or cause."
+    },
+    {
+      "query_id": "q_8cb28756772745",
+      "case_id": "c_d41c8336e869",
+      "passage_id": "p_abef208f815b40",
+      "label": "insufficient",
+      "rationale": "JL-362 battery tray check has started; no result, quantity or shortfall stated."
+    },
+    {
+      "query_id": "q_8cb28756772745",
+      "case_id": "c_d41c8336e869",
+      "passage_id": "p_56d95c58390543",
+      "label": "insufficient",
+      "rationale": "Same request, different outcome: the delivery time moved back because of a ferry ramp drill. Nothing about quantity."
+    },
+    {
+      "query_id": "q_8cb28756772745",
+      "case_id": "c_d41c8336e869",
+      "passage_id": "p_5422b712105b4c",
+      "label": "insufficient",
+      "rationale": "Eight-set issue and cause (cracked lenses) belong to FK-211, not JL-362."
+    },
+    {
+      "query_id": "q_8cb28756772745",
+      "case_id": "c_d41c8336e869",
+      "passage_id": "p_ec1ed2b1a9b34c",
+      "label": "sufficient",
+      "rationale": "Names JL-362, states eight lantern sets were issued rather than twelve, and gives the cause: four sets lack charged batteries."
+    },
+    {
+      "query_id": "q_8cb28756772745",
+      "case_id": "c_d41c8336e869",
+      "passage_id": "p_e899ade7f37c46",
+      "label": "insufficient",
+      "rationale": "States the JL-362 release of eight of twelve lantern sets but gives no cause for the shortfall."
+    },
+    {
+      "query_id": "q_8cb28756772745",
+      "case_id": "c_d41c8336e869",
+      "passage_id": "p_eaa8b6d42d7d45",
+      "label": "insufficient",
+      "rationale": "JL-362 shuttle has reached the ferry queue; no quantity or cause."
+    },
+    {
+      "query_id": "q_8cb28756772745",
+      "case_id": "c_d41c8336e869",
+      "passage_id": "p_333636bb563b4b",
+      "label": "insufficient",
+      "rationale": "JL-362 return cartons are to be kept dry; no quantity cause."
+    },
+    {
+      "query_id": "q_8cb28756772745",
+      "case_id": "c_d41c8336e869",
+      "passage_id": "p_0380bc163f014f",
+      "label": "sufficient",
+      "rationale": "Names JL-362, states twelve sets were requested and only the other eight were released, and gives the cause: four had no charged batteries fitted."
+    },
+    {
+      "query_id": "q_8cb28756772745",
+      "case_id": "c_d41c8336e869",
+      "passage_id": "p_f1fea1d37e7849",
+      "label": "insufficient",
+      "rationale": "JL-362 eight sets received: outcome only, no cause."
+    },
+    {
+      "query_id": "q_8cb28756772745",
+      "case_id": "c_d41c8336e869",
+      "passage_id": "p_6a51293842f04f",
+      "label": "insufficient",
+      "rationale": "JL-362 driver asks to use the south gate on return; no quantity or cause."
+    },
+    {
+      "query_id": "q_8cb28756772745",
+      "case_id": "c_d41c8336e869",
+      "passage_id": "p_d632da46890241",
+      "label": "insufficient",
+      "rationale": "JL-362 receipt filed with the eight-set issue; no cause."
+    },
+    {
+      "query_id": "q_659c86b915834e",
+      "case_id": "c_65593a44d7f3",
+      "passage_id": "p_d21468705ca840",
+      "label": "insufficient",
+      "rationale": "UA-304 truck is loaded with a route sheet; no hold or wait stated."
+    },
+    {
+      "query_id": "q_659c86b915834e",
+      "case_id": "c_65593a44d7f3",
+      "passage_id": "p_584c7c17073547",
+      "label": "insufficient",
+      "rationale": "No request ID; sanitation exercise inspection notice; no hold or cause."
+    },
+    {
+      "query_id": "q_659c86b915834e",
+      "case_id": "c_65593a44d7f3",
+      "passage_id": "p_5149ffdecc9546",
+      "label": "insufficient",
+      "rationale": "UA-304 departs for East Yard staging; no hold or cause."
+    },
+    {
+      "query_id": "q_659c86b915834e",
+      "case_id": "c_65593a44d7f3",
+      "passage_id": "p_034ba64f613a4a",
+      "label": "insufficient",
+      "rationale": "Same request, different outcome: the manifest was corrected (three vs four units). No hold or cause."
+    },
+    {
+      "query_id": "q_659c86b915834e",
+      "case_id": "c_65593a44d7f3",
+      "passage_id": "p_328c08f042974a",
+      "label": "insufficient",
+      "rationale": "Stop and cause (punctured tyre at Quarry Layby) belong to RE-895, not UA-304."
+    },
+    {
+      "query_id": "q_659c86b915834e",
+      "case_id": "c_65593a44d7f3",
+      "passage_id": "p_192e1579f0384b",
+      "label": "insufficient",
+      "rationale": "No request ID; East Camp arrival arrangements. Drivers waiting for an escort is generic and not tied to UA-304 or East Yard."
+    },
+    {
+      "query_id": "q_659c86b915834e",
+      "case_id": "c_65593a44d7f3",
+      "passage_id": "p_e741a808709e40",
+      "label": "insufficient",
+      "rationale": "UA-304 has reached East Yard; no hold or cause."
+    },
+    {
+      "query_id": "q_659c86b915834e",
+      "case_id": "c_65593a44d7f3",
+      "passage_id": "p_0081412bee944c",
+      "label": "sufficient",
+      "rationale": "Names UA-304, states it is held at East Yard, and gives the cause: the only permitted bridge is closed to loaded trucks."
+    },
+    {
+      "query_id": "q_659c86b915834e",
+      "case_id": "c_65593a44d7f3",
+      "passage_id": "p_b179cd51ffcd4e",
+      "label": "insufficient",
+      "rationale": "Same request, different outcome: the unloading slot at East Camp is later because the lifting operator is in a drill. Does not state the truck is held or waiting at East Yard, nor tie that to this cause."
+    },
+    {
+      "query_id": "q_659c86b915834e",
+      "case_id": "c_65593a44d7f3",
+      "passage_id": "p_fd4c9085725c4d",
+      "label": "insufficient",
+      "rationale": "No request ID; radio-coverage handover at East Yard; no hold or cause."
+    },
+    {
+      "query_id": "q_659c86b915834e",
+      "case_id": "c_65593a44d7f3",
+      "passage_id": "p_92b8a15b64164e",
+      "label": "insufficient",
+      "rationale": "UA-304 driver remains at East Yard: status only, no cause."
+    },
+    {
+      "query_id": "q_659c86b915834e",
+      "case_id": "c_65593a44d7f3",
+      "passage_id": "p_cb05ad1afc214f",
+      "label": "insufficient",
+      "rationale": "Same request, different outcome: the camp contact changed because the marshal's shift ended. No hold or cause."
+    },
+    {
+      "query_id": "q_659c86b915834e",
+      "case_id": "c_65593a44d7f3",
+      "passage_id": "p_d036db51107b49",
+      "label": "insufficient",
+      "rationale": "UA-304 still marked held: status only, no cause."
+    },
+    {
+      "query_id": "q_659c86b915834e",
+      "case_id": "c_65593a44d7f3",
+      "passage_id": "p_9c2dc615b9ba4d",
+      "label": "insufficient",
+      "rationale": "UA-304 driver moved to a waiting space inside East Yard: location/status only, no cause for the hold."
+    },
+    {
+      "query_id": "q_2d9eef339a6e48",
+      "case_id": "c_d41c8336e869",
+      "passage_id": "p_056c0851cbf94e",
+      "label": "insufficient",
+      "rationale": "No request ID; island rest-point layout notice; no quantity or shortfall."
+    },
+    {
+      "query_id": "q_2d9eef339a6e48",
+      "case_id": "c_d41c8336e869",
+      "passage_id": "p_3833567aaa8a42",
+      "label": "insufficient",
+      "rationale": "JL-362 is on the manifest for twelve lantern sets; no reduced issue or cause."
+    },
+    {
+      "query_id": "q_2d9eef339a6e48",
+      "case_id": "c_d41c8336e869",
+      "passage_id": "p_abef208f815b40",
+      "label": "insufficient",
+      "rationale": "JL-362 battery tray check has started; no result, quantity or shortfall stated."
+    },
+    {
+      "query_id": "q_2d9eef339a6e48",
+      "case_id": "c_d41c8336e869",
+      "passage_id": "p_56d95c58390543",
+      "label": "insufficient",
+      "rationale": "Same request, different outcome: the delivery time moved back because of a ferry ramp drill. Nothing about quantity."
+    },
+    {
+      "query_id": "q_2d9eef339a6e48",
+      "case_id": "c_d41c8336e869",
+      "passage_id": "p_5422b712105b4c",
+      "label": "insufficient",
+      "rationale": "Eight-set issue and cause (cracked lenses) belong to FK-211, not JL-362."
+    },
+    {
+      "query_id": "q_2d9eef339a6e48",
+      "case_id": "c_d41c8336e869",
+      "passage_id": "p_ec1ed2b1a9b34c",
+      "label": "sufficient",
+      "rationale": "Names JL-362, states eight lantern sets were issued, not twelve (\"needed\" read as paraphrase of the twelve), and gives the cause: four sets lack charged batteries."
+    },
+    {
+      "query_id": "q_2d9eef339a6e48",
+      "case_id": "c_d41c8336e869",
+      "passage_id": "p_e899ade7f37c46",
+      "label": "insufficient",
+      "rationale": "States the JL-362 release of eight of twelve lantern sets but gives no cause for the shortfall."
+    },
+    {
+      "query_id": "q_2d9eef339a6e48",
+      "case_id": "c_d41c8336e869",
+      "passage_id": "p_eaa8b6d42d7d45",
+      "label": "insufficient",
+      "rationale": "JL-362 shuttle has reached the ferry queue; no quantity or cause."
+    },
+    {
+      "query_id": "q_2d9eef339a6e48",
+      "case_id": "c_d41c8336e869",
+      "passage_id": "p_333636bb563b4b",
+      "label": "insufficient",
+      "rationale": "JL-362 return cartons are to be kept dry; no quantity cause."
+    },
+    {
+      "query_id": "q_2d9eef339a6e48",
+      "case_id": "c_d41c8336e869",
+      "passage_id": "p_0380bc163f014f",
+      "label": "sufficient",
+      "rationale": "Names JL-362, states twelve sets were requested and only the other eight were released, and gives the cause: four had no charged batteries fitted."
+    },
+    {
+      "query_id": "q_2d9eef339a6e48",
+      "case_id": "c_d41c8336e869",
+      "passage_id": "p_f1fea1d37e7849",
+      "label": "insufficient",
+      "rationale": "JL-362 eight sets received: outcome only, no cause."
+    },
+    {
+      "query_id": "q_2d9eef339a6e48",
+      "case_id": "c_d41c8336e869",
+      "passage_id": "p_6a51293842f04f",
+      "label": "insufficient",
+      "rationale": "JL-362 driver asks to use the south gate on return; no quantity or cause."
+    },
+    {
+      "query_id": "q_2d9eef339a6e48",
+      "case_id": "c_d41c8336e869",
+      "passage_id": "p_d632da46890241",
+      "label": "insufficient",
+      "rationale": "JL-362 receipt filed with the eight-set issue; no cause."
+    },
+    {
+      "query_id": "q_cd6c9515318646",
+      "case_id": "c_7390d9734d8e",
+      "passage_id": "p_4b9c0607b6e44c",
+      "label": "insufficient",
+      "rationale": "No request ID; embankment sign-inspection notice; no hold or cause."
+    },
+    {
+      "query_id": "q_cd6c9515318646",
+      "case_id": "c_7390d9734d8e",
+      "passage_id": "p_af84e6b6526e48",
+      "label": "insufficient",
+      "rationale": "ZT-864 lighting trailer is assembled and tested; no hold or cause."
+    },
+    {
+      "query_id": "q_cd6c9515318646",
+      "case_id": "c_7390d9734d8e",
+      "passage_id": "p_1b1fa56622aa47",
+      "label": "insufficient",
+      "rationale": "ZT-864 work point is getting dark; no hold or cause."
+    },
+    {
+      "query_id": "q_cd6c9515318646",
+      "case_id": "c_7390d9734d8e",
+      "passage_id": "p_33f8c8cbcad949",
+      "label": "insufficient",
+      "rationale": "Same request, different outcome: explains the bay change and the driver waiting by bay four (forklift exercise). It does not say the equipment is on hold or why release is withheld."
+    },
+    {
+      "query_id": "q_cd6c9515318646",
+      "case_id": "c_7390d9734d8e",
+      "passage_id": "p_ebe29ffd302f44",
+      "label": "sufficient",
+      "rationale": "Names ZT-864, states it remains on release hold, and gives the cause: the joint signoff is incomplete (operations signed, safety has not) and both are required before the lighting trailer can leave."
+    },
+    {
+      "query_id": "q_cd6c9515318646",
+      "case_id": "c_7390d9734d8e",
+      "passage_id": "p_4cd2cb0ec5ce40",
+      "label": "insufficient",
+      "rationale": "ZT-864 crew is waiting by the compound gate; no hold cause."
+    },
+    {
+      "query_id": "q_cd6c9515318646",
+      "case_id": "c_7390d9734d8e",
+      "passage_id": "p_1d53234e72b247",
+      "label": "insufficient",
+      "rationale": "Hold and cause (district desk withdrew release clearance after a location change) belong to XM-204, not ZT-864."
+    },
+    {
+      "query_id": "q_cd6c9515318646",
+      "case_id": "c_7390d9734d8e",
+      "passage_id": "p_f221a7d7d62d40",
+      "label": "insufficient",
+      "rationale": "ZT-864 release hold continues and the trailer stays in bay four: status only, no cause."
+    },
+    {
+      "query_id": "q_cd6c9515318646",
+      "case_id": "c_7390d9734d8e",
+      "passage_id": "p_dd6ad56959df47",
+      "label": "insufficient",
+      "rationale": "Same request, different outcome: the arrival estimate was removed because the works team changed its briefing time. Not the hold."
+    },
+    {
+      "query_id": "q_cd6c9515318646",
+      "case_id": "c_7390d9734d8e",
+      "passage_id": "p_4441df311f614a",
+      "label": "insufficient",
+      "rationale": "ZT-864 driver has the correct map; no hold or cause."
+    },
+    {
+      "query_id": "q_cd6c9515318646",
+      "case_id": "c_7390d9734d8e",
+      "passage_id": "p_f02956a6fcf447",
+      "label": "sufficient",
+      "rationale": "Names ZT-864, states it is still held, and gives the cause: the required safety signoff is absent from the joint release sheet."
+    },
+    {
+      "query_id": "q_cd6c9515318646",
+      "case_id": "c_7390d9734d8e",
+      "passage_id": "p_588ceb80d1d342",
+      "label": "insufficient",
+      "rationale": "No request ID; embankment-crew welfare-cabin notes; no hold or cause."
+    },
+    {
+      "query_id": "q_cd6c9515318646",
+      "case_id": "c_7390d9734d8e",
+      "passage_id": "p_39a116d7000d4c",
+      "label": "insufficient",
+      "rationale": "ZT-864 hold carried into the relief board: status only, no cause."
+    },
+    {
+      "query_id": "q_cd6c9515318646",
+      "case_id": "c_7390d9734d8e",
+      "passage_id": "p_ca453bfd0e4843",
+      "label": "insufficient",
+      "rationale": "ZT-864 is still among the open requests with paperwork locations noted; no hold cause."
+    },
+    {
+      "query_id": "q_831c9cccf2aa4c",
+      "case_id": "c_0e9abd814823",
+      "passage_id": "p_c7f600f2b77a47",
+      "label": "insufficient",
+      "rationale": "No request ID; farm-exercise feed-storage notice; no diversion or cause."
+    },
+    {
+      "query_id": "q_831c9cccf2aa4c",
+      "case_id": "c_0e9abd814823",
+      "passage_id": "p_7c0b4df720864b",
+      "label": "insufficient",
+      "rationale": "NX-572 truck loaded and strapped; no diversion or cause."
+    },
+    {
+      "query_id": "q_831c9cccf2aa4c",
+      "case_id": "c_0e9abd814823",
+      "passage_id": "p_f45c71ccf38a4e",
+      "label": "insufficient",
+      "rationale": "NX-572 scheduled route is Orchard Road with the ring road as designated alternative; no diversion stated and no cause."
+    },
+    {
+      "query_id": "q_831c9cccf2aa4c",
+      "case_id": "c_0e9abd814823",
+      "passage_id": "p_4bc4dbbaa26046",
+      "label": "insufficient",
+      "rationale": "NX-572 moving past the fuel station; no diversion or cause."
+    },
+    {
+      "query_id": "q_831c9cccf2aa4c",
+      "case_id": "c_0e9abd814823",
+      "passage_id": "p_8dbd75d9c44d47",
+      "label": "insufficient",
+      "rationale": "Same request, different outcome: the start was delayed because the driver's radio battery was flat. Not the diversion."
+    },
+    {
+      "query_id": "q_831c9cccf2aa4c",
+      "case_id": "c_0e9abd814823",
+      "passage_id": "p_21e9d475c4204d",
+      "label": "sufficient",
+      "rationale": "Names NX-572, states it is diverted from Orchard Road to the ring road, and gives the cause: standing water makes the cattle underpass on Orchard Road impassable."
+    },
+    {
+      "query_id": "q_831c9cccf2aa4c",
+      "case_id": "c_0e9abd814823",
+      "passage_id": "p_fe1dad6ac9b04d",
+      "label": "insufficient",
+      "rationale": "States the NX-572 diversion onto the ring road but gives no cause."
+    },
+    {
+      "query_id": "q_831c9cccf2aa4c",
+      "case_id": "c_0e9abd814823",
+      "passage_id": "p_b987c92306ec43",
+      "label": "insufficient",
+      "rationale": "Diversion and cause (Mill Lane bridge weight limit, northern service road) belong to GV-456, not NX-572."
+    },
+    {
+      "query_id": "q_831c9cccf2aa4c",
+      "case_id": "c_0e9abd814823",
+      "passage_id": "p_a0ada748e20d4a",
+      "label": "insufficient",
+      "rationale": "NX-572 driver calls from the ring-road layby: location only, no cause."
+    },
+    {
+      "query_id": "q_831c9cccf2aa4c",
+      "case_id": "c_0e9abd814823",
+      "passage_id": "p_3d564fe1d7ee40",
+      "label": "insufficient",
+      "rationale": "Same request, different outcome: the proposed unloading position was rejected because it would block the pedestrian escape lane. Not the route diversion."
+    },
+    {
+      "query_id": "q_831c9cccf2aa4c",
+      "case_id": "c_0e9abd814823",
+      "passage_id": "p_b9f224100ea544",
+      "label": "insufficient",
+      "rationale": "No request ID; refuge feeding-rota demonstration notes; no diversion or cause."
+    },
+    {
+      "query_id": "q_831c9cccf2aa4c",
+      "case_id": "c_0e9abd814823",
+      "passage_id": "p_575808e70dcc49",
+      "label": "insufficient",
+      "rationale": "NX-572 reports arrival at the refuge approach; no diversion cause."
+    },
+    {
+      "query_id": "q_831c9cccf2aa4c",
+      "case_id": "c_0e9abd814823",
+      "passage_id": "p_7279da5d2e6e44",
+      "label": "insufficient",
+      "rationale": "NX-572 driver met by the marshal and the tally goes on paper; no diversion cause."
+    },
+    {
+      "query_id": "q_048e12d5f3e645",
+      "case_id": "c_421d09346716",
+      "passage_id": "p_d77bf1dbd80e44",
+      "label": "insufficient",
+      "rationale": "BW-129 request is legible and the cooler is at the annex store; no return for authorization or cause."
+    },
+    {
+      "query_id": "q_048e12d5f3e645",
+      "case_id": "c_421d09346716",
+      "passage_id": "p_597216bec8ea46",
+      "label": "insufficient",
+      "rationale": "No request ID; clinic-annex reception arrangements; no return or cause."
+    },
+    {
+      "query_id": "q_048e12d5f3e645",
+      "case_id": "c_421d09346716",
+      "passage_id": "p_aa06cb281db547",
+      "label": "insufficient",
+      "rationale": "BW-129 cooler is packed; no return or cause."
+    },
+    {
+      "query_id": "q_048e12d5f3e645",
+      "case_id": "c_421d09346716",
+      "passage_id": "p_67bcdc22e5704c",
+      "label": "sufficient",
+      "rationale": "Names BW-129, states it was returned for authorization, and gives the cause: the named approver's delegation expired last night. \"Instead of being released\" is not spelled out but is entailed by the return."
+    },
+    {
+      "query_id": "q_048e12d5f3e645",
+      "case_id": "c_421d09346716",
+      "passage_id": "p_555bd28c69fb46",
+      "label": "insufficient",
+      "rationale": "Same request, different outcome: the scan was replaced because a fold hid the contact number. Not the return for authorization."
+    },
+    {
+      "query_id": "q_048e12d5f3e645",
+      "case_id": "c_421d09346716",
+      "passage_id": "p_24186d67c48542",
+      "label": "insufficient",
+      "rationale": "Blocked release and cause (required medical check absent) belong to ME-347, not BW-129."
+    },
+    {
+      "query_id": "q_048e12d5f3e645",
+      "case_id": "c_421d09346716",
+      "passage_id": "p_339e61e6e89642",
+      "label": "insufficient",
+      "rationale": "States BW-129 was returned to the health desk for authorization and no cooler was released, but gives no cause."
+    },
+    {
+      "query_id": "q_048e12d5f3e645",
+      "case_id": "c_421d09346716",
+      "passage_id": "p_3b387df94a3c49",
+      "label": "insufficient",
+      "rationale": "Same request, different outcome: the pickup appointment was postponed because the receiving nurse is in a drill. Not the return for authorization."
+    },
+    {
+      "query_id": "q_048e12d5f3e645",
+      "case_id": "c_421d09346716",
+      "passage_id": "p_7875854ec4d344",
+      "label": "insufficient",
+      "rationale": "BW-129 cooler remains on the marked shelf: status only, no cause."
+    },
+    {
+      "query_id": "q_048e12d5f3e645",
+      "case_id": "c_421d09346716",
+      "passage_id": "p_42c87c4f53f541",
+      "label": "insufficient",
+      "rationale": "No request ID; south-entrance shift handover; no return or cause."
+    },
+    {
+      "query_id": "q_048e12d5f3e645",
+      "case_id": "c_421d09346716",
+      "passage_id": "p_03e2619b367742",
+      "label": "insufficient",
+      "rationale": "A BW-129 caller asks when the paperwork will return; no cause given."
+    },
+    {
+      "query_id": "q_048e12d5f3e645",
+      "case_id": "c_421d09346716",
+      "passage_id": "p_e896a950ef4d41",
+      "label": "insufficient",
+      "rationale": "BW-129 contact sheet was moved in the folder and no new issue entry made; no cause for the return."
+    },
+    {
+      "query_id": "q_048e12d5f3e645",
+      "case_id": "c_421d09346716",
+      "passage_id": "p_9387be2ff20947",
+      "label": "insufficient",
+      "rationale": "BW-129 remains returned on the authorization board: status only, no cause."
+    },
+    {
+      "query_id": "q_048e12d5f3e645",
+      "case_id": "c_421d09346716",
+      "passage_id": "p_f304128261eb48",
+      "label": "insufficient",
+      "rationale": "BW-129 desk copy retained; no return cause."
+    },
+    {
+      "query_id": "q_f2bfe837dd1345",
+      "case_id": "c_e5f69f72f352",
+      "passage_id": "p_91309787645243",
+      "label": "insufficient",
+      "rationale": "PK-705 is listed for one pallet with a call-ahead request; no hold or cause."
+    },
+    {
+      "query_id": "q_f2bfe837dd1345",
+      "case_id": "c_e5f69f72f352",
+      "passage_id": "p_f4e9a53c7b9b45",
+      "label": "insufficient",
+      "rationale": "No request ID; sandbag filling-lane demonstration notice; no hold or cause."
+    },
+    {
+      "query_id": "q_f2bfe837dd1345",
+      "case_id": "c_e5f69f72f352",
+      "passage_id": "p_2cfd348529324f",
+      "label": "insufficient",
+      "rationale": "PK-705 pallet is beside bay three; no hold or cause."
+    },
+    {
+      "query_id": "q_f2bfe837dd1345",
+      "case_id": "c_e5f69f72f352",
+      "passage_id": "p_8c02095b5d3647",
+      "label": "insufficient",
+      "rationale": "Same request, different outcome: the pickup bay changed because a drill vehicle blocked bay two. Not the hold."
+    },
+    {
+      "query_id": "q_f2bfe837dd1345",
+      "case_id": "c_e5f69f72f352",
+      "passage_id": "p_ae08ef26f7a94c",
+      "label": "insufficient",
+      "rationale": "Hold and cause (district controller has not countersigned) belong to TR-506; the passage says the missing countersignature belongs to TR-506 and not to other forms. PK-705 is not mentioned."
+    },
+    {
+      "query_id": "q_f2bfe837dd1345",
+      "case_id": "c_e5f69f72f352",
+      "passage_id": "p_3499acb9970341",
+      "label": "insufficient",
+      "rationale": "PK-705 truck reports ready; no hold or cause."
+    },
+    {
+      "query_id": "q_f2bfe837dd1345",
+      "case_id": "c_e5f69f72f352",
+      "passage_id": "p_d5e9870c8d0a4e",
+      "label": "insufficient",
+      "rationale": "Same request, different outcome: a copy was resent because the first attachment would not open. Not the hold."
+    },
+    {
+      "query_id": "q_f2bfe837dd1345",
+      "case_id": "c_e5f69f72f352",
+      "passage_id": "p_ca702c2bc3fe40",
+      "label": "insufficient",
+      "rationale": "States the outcome (end-of-shift board: PK-705 remains on hold, pallet and truck in the yard) but gives no cause."
+    },
+    {
+      "query_id": "q_f2bfe837dd1345",
+      "case_id": "c_e5f69f72f352",
+      "passage_id": "p_4e0d540e475049",
+      "label": "insufficient",
+      "rationale": "PK-705 line transferred unchanged to the relief board: status only, no cause."
+    },
+    {
+      "query_id": "q_f2bfe837dd1345",
+      "case_id": "c_e5f69f72f352",
+      "passage_id": "p_42ff2c82673540",
+      "label": "insufficient",
+      "rationale": "No request ID; levee walkway demonstration wrap-up; no hold or cause."
+    },
+    {
+      "query_id": "q_f2bfe837dd1345",
+      "case_id": "c_e5f69f72f352",
+      "passage_id": "p_52884def218345",
+      "label": "insufficient",
+      "rationale": "PK-705 driver asks whether to stay and is given a waiting space; no hold cause."
+    },
+    {
+      "query_id": "q_f2bfe837dd1345",
+      "case_id": "c_e5f69f72f352",
+      "passage_id": "p_f2e207bc8b9841",
+      "label": "insufficient",
+      "rationale": "PK-705 hold remains displayed: status only, no cause."
+    },
+    {
+      "query_id": "q_f2bfe837dd1345",
+      "case_id": "c_e5f69f72f352",
+      "passage_id": "p_ced605a6142d4b",
+      "label": "insufficient",
+      "rationale": "A PK-705 caller reports the walkway team still waiting for the pallet; no hold cause."
+    },
+    {
+      "query_id": "q_f2bfe837dd1345",
+      "case_id": "c_e5f69f72f352",
+      "passage_id": "p_f384db47529b45",
+      "label": "insufficient",
+      "rationale": "PK-705 has no release recorded in this shift log: status only, no cause."
+    },
+    {
+      "query_id": "q_3960d99f738d4d",
+      "case_id": "c_0af9de34c753",
+      "passage_id": "p_4dd753077cba47",
+      "label": "insufficient",
+      "rationale": "No request ID; morning vehicle-board notice; no quantities or shortfall."
+    },
+    {
+      "query_id": "q_3960d99f738d4d",
+      "case_id": "c_0af9de34c753",
+      "passage_id": "p_bf82e871a15949",
+      "label": "insufficient",
+      "rationale": "MN-583 asks whether its water can be ready early; no issued quantity or shortfall."
+    },
+    {
+      "query_id": "q_3960d99f738d4d",
+      "case_id": "c_0af9de34c753",
+      "passage_id": "p_f8594d967e8947",
+      "label": "insufficient",
+      "rationale": "MN-583 has twenty-four cases on the shelf count and the seal check has started with a tray for rejects; no reduced issue and no check result stated."
+    },
+    {
+      "query_id": "q_3960d99f738d4d",
+      "case_id": "c_0af9de34c753",
+      "passage_id": "p_ab42f0fcada148",
+      "label": "insufficient",
+      "rationale": "Same request, different outcome: the van is late because the driver went to the wrong gate. Nothing about quantity."
+    },
+    {
+      "query_id": "q_3960d99f738d4d",
+      "case_id": "c_0af9de34c753",
+      "passage_id": "p_8852534a305140",
+      "label": "sufficient",
+      "rationale": "Names MN-583, states eighteen of twenty-four water cases were issued, and gives the cause: six cases failed the seal check."
+    },
+    {
+      "query_id": "q_3960d99f738d4d",
+      "case_id": "c_0af9de34c753",
+      "passage_id": "p_a3cfb89a4e2748",
+      "label": "insufficient",
+      "rationale": "No request ID; gym-shelter receiving arrangements; no quantity or shortfall."
+    },
+    {
+      "query_id": "q_3960d99f738d4d",
+      "case_id": "c_0af9de34c753",
+      "passage_id": "p_7ba030ed8f914a",
+      "label": "insufficient",
+      "rationale": "MN-583 release recorded with eighteen cases loaded; no twenty-four, no shortfall cause."
+    },
+    {
+      "query_id": "q_3960d99f738d4d",
+      "case_id": "c_0af9de34c753",
+      "passage_id": "p_4f52bf4a34f44e",
+      "label": "insufficient",
+      "rationale": "The six-case shortage and its cause (pallet sent to the annex) belong to QJ-890; MN-583 appears only as a vehicle clearing the ramp."
+    },
+    {
+      "query_id": "q_3960d99f738d4d",
+      "case_id": "c_0af9de34c753",
+      "passage_id": "p_067ede3efaf142",
+      "label": "insufficient",
+      "rationale": "MN-583 arrived at the gym loading area; no quantity or cause."
+    },
+    {
+      "query_id": "q_3960d99f738d4d",
+      "case_id": "c_0af9de34c753",
+      "passage_id": "p_dce0f2ec96824c",
+      "label": "insufficient",
+      "rationale": "Same request, different outcome: the receipt is delayed because the shelter tablet has no charge. Nothing about quantity."
+    },
+    {
+      "query_id": "q_3960d99f738d4d",
+      "case_id": "c_0af9de34c753",
+      "passage_id": "p_d34dc78a7bf641",
+      "label": "insufficient",
+      "rationale": "No request ID; store handover housekeeping; no quantity or shortfall."
+    },
+    {
+      "query_id": "q_3960d99f738d4d",
+      "case_id": "c_0af9de34c753",
+      "passage_id": "p_e1687588548543",
+      "label": "insufficient",
+      "rationale": "MN-583 eighteen cases acknowledged by the marshal; no shortfall cause."
+    },
+    {
+      "query_id": "q_3960d99f738d4d",
+      "case_id": "c_0af9de34c753",
+      "passage_id": "p_921620c4df3d45",
+      "label": "insufficient",
+      "rationale": "MN-583 paper receipt filed and a contact number corrected; no quantity cause."
+    },
+    {
+      "query_id": "q_63a795ad6b474b",
+      "case_id": "c_c014e3eda796",
+      "passage_id": "p_4049c428d7c447",
+      "label": "insufficient",
+      "rationale": "No request ID; general trailer-exercise notice; no return or cause."
+    },
+    {
+      "query_id": "q_63a795ad6b474b",
+      "case_id": "c_c014e3eda796",
+      "passage_id": "p_67d97a44ced04d",
+      "label": "insufficient",
+      "rationale": "ER-651 trailer is coupled and the marshal informed; no return or cause."
+    },
+    {
+      "query_id": "q_63a795ad6b474b",
+      "case_id": "c_c014e3eda796",
+      "passage_id": "p_12f883bd04e24c",
+      "label": "insufficient",
+      "rationale": "ER-651 leaving the depot; no return or cause."
+    },
+    {
+      "query_id": "q_63a795ad6b474b",
+      "case_id": "c_c014e3eda796",
+      "passage_id": "p_983fbc00de4745",
+      "label": "insufficient",
+      "rationale": "Same request, different outcome: departure was late because of a mirror adjustment. Not the return to depot."
+    },
+    {
+      "query_id": "q_63a795ad6b474b",
+      "case_id": "c_c014e3eda796",
+      "passage_id": "p_23f1ba9ed7444e",
+      "label": "insufficient",
+      "rationale": "ER-651 is expected at the school rear yard; no return or cause."
+    },
+    {
+      "query_id": "q_63a795ad6b474b",
+      "case_id": "c_c014e3eda796",
+      "passage_id": "p_da69eb6cbf2d47",
+      "label": "insufficient",
+      "rationale": "Return and cause (fallen gantry at North Cut) belong to LO-728; the passage says the desk has no route update for any other vehicle and never mentions ER-651."
+    },
+    {
+      "query_id": "q_63a795ad6b474b",
+      "case_id": "c_c014e3eda796",
+      "passage_id": "p_169cc9508ae54f",
+      "label": "insufficient",
+      "rationale": "States the ER-651 trailer returned to the starting depot but gives no cause."
+    },
+    {
+      "query_id": "q_63a795ad6b474b",
+      "case_id": "c_c014e3eda796",
+      "passage_id": "p_6b7d1e37c04243",
+      "label": "insufficient",
+      "rationale": "Same request, different outcome: the unloading crew was late because a classroom drill overran. Not the return to depot."
+    },
+    {
+      "query_id": "q_63a795ad6b474b",
+      "case_id": "c_c014e3eda796",
+      "passage_id": "p_7aa0f206f3f948",
+      "label": "insufficient",
+      "rationale": "ER-651 return entered on the movement board: status only, no cause."
+    },
+    {
+      "query_id": "q_63a795ad6b474b",
+      "case_id": "c_c014e3eda796",
+      "passage_id": "p_2d815e693fcd49",
+      "label": "insufficient",
+      "rationale": "No request ID; lifejacket demonstration arrangements; no return or cause."
+    },
+    {
+      "query_id": "q_63a795ad6b474b",
+      "case_id": "c_c014e3eda796",
+      "passage_id": "p_638608b45bb34d",
+      "label": "insufficient",
+      "rationale": "The school marshal asks for an update on the ER-651 boat trailer; no return cause given."
+    },
+    {
+      "query_id": "q_63a795ad6b474b",
+      "case_id": "c_c014e3eda796",
+      "passage_id": "p_9b9382a9bf7a44",
+      "label": "insufficient",
+      "rationale": "ER-651 vehicle remains at the starting depot: status only, no cause."
+    },
+    {
+      "query_id": "q_63a795ad6b474b",
+      "case_id": "c_c014e3eda796",
+      "passage_id": "p_472a795203674c",
+      "label": "insufficient",
+      "rationale": "ER-651 trailer parked in its original space with the return time marked; no cause."
+    },
+    {
+      "query_id": "q_957b77d1521542",
+      "case_id": "c_d44a896fc6af",
+      "passage_id": "p_81cb827cc45d47",
+      "label": "insufficient",
+      "rationale": "No request ID; generator-yard housekeeping (fuel cans, tags, starter-motor test); no hold or cause."
+    },
+    {
+      "query_id": "q_957b77d1521542",
+      "case_id": "c_d44a896fc6af",
+      "passage_id": "p_42053d34c4094d",
+      "label": "insufficient",
+      "rationale": "DC-438 generator is ready and the driver can leave once the desk clears the issue sheet: a pending condition, with no statement that release was stopped and no cause."
+    },
+    {
+      "query_id": "q_957b77d1521542",
+      "case_id": "c_d44a896fc6af",
+      "passage_id": "p_0a4226ec04aa40",
+      "label": "insufficient",
+      "rationale": "DC-438 shelter lights are still off; nothing about release or a hold."
+    },
+    {
+      "query_id": "q_957b77d1521542",
+      "case_id": "c_d44a896fc6af",
+      "passage_id": "p_3b26ae3f728940",
+      "label": "insufficient",
+      "rationale": "Same request, different outcome: the departure slot moved for the driver's rest break. That is a schedule change; the passage does not say release was blocked or held."
+    },
+    {
+      "query_id": "q_957b77d1521542",
+      "case_id": "c_d44a896fc6af",
+      "passage_id": "p_00da509d572e4e",
+      "label": "insufficient",
+      "rationale": "Hold and cause (no duty-officer signature) belong to VA-672, not DC-438."
+    },
+    {
+      "query_id": "q_957b77d1521542",
+      "case_id": "c_d44a896fc6af",
+      "passage_id": "p_90cc43914c034d",
+      "label": "insufficient",
+      "rationale": "Same request, different outcome: explains why the DC-438 load sheet was rescanned (hidden column). No hold and no missing sign-off stated."
+    },
+    {
+      "query_id": "q_957b77d1521542",
+      "case_id": "c_d44a896fc6af",
+      "passage_id": "p_380e3fe36e4c46",
+      "label": "sufficient",
+      "rationale": "Names DC-438, states the release hold was entered and the generator stays in bay one, and gives the cause: the duty officer cannot clear it because the electrical assessor's countersignature on the load sheet is absent."
+    },
+    {
+      "query_id": "q_957b77d1521542",
+      "case_id": "c_d44a896fc6af",
+      "passage_id": "p_4e9d7b988be74c",
+      "label": "insufficient",
+      "rationale": "DC-438 bay card reads HOLD: status only, no cause."
+    },
+    {
+      "query_id": "q_957b77d1521542",
+      "case_id": "c_d44a896fc6af",
+      "passage_id": "p_2632470659884b",
+      "label": "insufficient",
+      "rationale": "Explains the shelter team moving its briefing; says the request remains with dispatch but gives no hold cause."
+    },
+    {
+      "query_id": "q_957b77d1521542",
+      "case_id": "c_d44a896fc6af",
+      "passage_id": "p_1b437a990cbc4b",
+      "label": "insufficient",
+      "rationale": "No request ID; routine store-crew checks; no hold or cause."
+    },
+    {
+      "query_id": "q_957b77d1521542",
+      "case_id": "c_d44a896fc6af",
+      "passage_id": "p_bf73337e58424f",
+      "label": "insufficient",
+      "rationale": "DC-438 still held in bay one: status only, no cause."
+    },
+    {
+      "query_id": "q_957b77d1521542",
+      "case_id": "c_d44a896fc6af",
+      "passage_id": "p_8c6f72fcba9241",
+      "label": "insufficient",
+      "rationale": "Same request, different outcome: receiving contact changed because the head teacher is leading a drill. No hold or cause."
+    },
+    {
+      "query_id": "q_957b77d1521542",
+      "case_id": "c_d44a896fc6af",
+      "passage_id": "p_febfb86c1e6e4e",
+      "label": "insufficient",
+      "rationale": "DC-438 generator remains at the marked bay: status only, no cause."
+    },
+    {
+      "query_id": "q_70247aeec8444a",
+      "case_id": "c_7390d9734d8e",
+      "passage_id": "p_4b9c0607b6e44c",
+      "label": "insufficient",
+      "rationale": "No request ID; embankment sign-inspection notice; no hold or cause."
+    },
+    {
+      "query_id": "q_70247aeec8444a",
+      "case_id": "c_7390d9734d8e",
+      "passage_id": "p_af84e6b6526e48",
+      "label": "insufficient",
+      "rationale": "ZT-864 lighting trailer is assembled and tested; no hold or cause."
+    },
+    {
+      "query_id": "q_70247aeec8444a",
+      "case_id": "c_7390d9734d8e",
+      "passage_id": "p_1b1fa56622aa47",
+      "label": "insufficient",
+      "rationale": "ZT-864 work point is getting dark; no hold or cause."
+    },
+    {
+      "query_id": "q_70247aeec8444a",
+      "case_id": "c_7390d9734d8e",
+      "passage_id": "p_33f8c8cbcad949",
+      "label": "insufficient",
+      "rationale": "Same request, different outcome: the bay changed because a forklift exercise occupies the loading lane and the driver waits by bay four. A relocation, not the release hold; no hold stated."
+    },
+    {
+      "query_id": "q_70247aeec8444a",
+      "case_id": "c_7390d9734d8e",
+      "passage_id": "p_ebe29ffd302f44",
+      "label": "sufficient",
+      "rationale": "Names ZT-864, states it remains on release hold, and gives the cause: the joint signoff is incomplete (operations signed, safety has not) and both are required before the lighting trailer can leave."
+    },
+    {
+      "query_id": "q_70247aeec8444a",
+      "case_id": "c_7390d9734d8e",
+      "passage_id": "p_4cd2cb0ec5ce40",
+      "label": "insufficient",
+      "rationale": "ZT-864 crew is waiting by the compound gate; no hold cause."
+    },
+    {
+      "query_id": "q_70247aeec8444a",
+      "case_id": "c_7390d9734d8e",
+      "passage_id": "p_1d53234e72b247",
+      "label": "insufficient",
+      "rationale": "Hold and cause (district desk withdrew release clearance after a location change) belong to XM-204, not ZT-864."
+    },
+    {
+      "query_id": "q_70247aeec8444a",
+      "case_id": "c_7390d9734d8e",
+      "passage_id": "p_f221a7d7d62d40",
+      "label": "insufficient",
+      "rationale": "ZT-864 release hold continues and the trailer stays in bay four: status only, no cause."
+    },
+    {
+      "query_id": "q_70247aeec8444a",
+      "case_id": "c_7390d9734d8e",
+      "passage_id": "p_dd6ad56959df47",
+      "label": "insufficient",
+      "rationale": "Same request, different outcome: the arrival estimate was removed because the works team changed its briefing time. Not the hold."
+    },
+    {
+      "query_id": "q_70247aeec8444a",
+      "case_id": "c_7390d9734d8e",
+      "passage_id": "p_4441df311f614a",
+      "label": "insufficient",
+      "rationale": "ZT-864 driver has the correct map; no hold or cause."
+    },
+    {
+      "query_id": "q_70247aeec8444a",
+      "case_id": "c_7390d9734d8e",
+      "passage_id": "p_f02956a6fcf447",
+      "label": "sufficient",
+      "rationale": "Names ZT-864, states it is still held, and gives the cause: the required safety signoff is absent from the joint release sheet."
+    },
+    {
+      "query_id": "q_70247aeec8444a",
+      "case_id": "c_7390d9734d8e",
+      "passage_id": "p_588ceb80d1d342",
+      "label": "insufficient",
+      "rationale": "No request ID; embankment-crew welfare-cabin notes; no hold or cause."
+    },
+    {
+      "query_id": "q_70247aeec8444a",
+      "case_id": "c_7390d9734d8e",
+      "passage_id": "p_39a116d7000d4c",
+      "label": "insufficient",
+      "rationale": "ZT-864 hold carried into the relief board: status only, no cause."
+    },
+    {
+      "query_id": "q_70247aeec8444a",
+      "case_id": "c_7390d9734d8e",
+      "passage_id": "p_ca453bfd0e4843",
+      "label": "insufficient",
+      "rationale": "ZT-864 is still among the open requests with paperwork locations noted; no hold cause."
+    },
+    {
+      "query_id": "q_c9889cbb3d3347",
+      "case_id": "c_0af9de34c753",
+      "passage_id": "p_4dd753077cba47",
+      "label": "insufficient",
+      "rationale": "No request ID; morning vehicle-board notice; no quantities or shortfall."
+    },
+    {
+      "query_id": "q_c9889cbb3d3347",
+      "case_id": "c_0af9de34c753",
+      "passage_id": "p_bf82e871a15949",
+      "label": "insufficient",
+      "rationale": "MN-583 asks whether its water can be ready early; no issued quantity or shortfall."
+    },
+    {
+      "query_id": "q_c9889cbb3d3347",
+      "case_id": "c_0af9de34c753",
+      "passage_id": "p_f8594d967e8947",
+      "label": "insufficient",
+      "rationale": "MN-583 has twenty-four cases on the shelf count and the seal check has started with a tray for rejects; no reduced issue and no check result stated."
+    },
+    {
+      "query_id": "q_c9889cbb3d3347",
+      "case_id": "c_0af9de34c753",
+      "passage_id": "p_ab42f0fcada148",
+      "label": "insufficient",
+      "rationale": "Same request, different outcome: the van is late because the driver went to the wrong gate. Nothing about quantity."
+    },
+    {
+      "query_id": "q_c9889cbb3d3347",
+      "case_id": "c_0af9de34c753",
+      "passage_id": "p_8852534a305140",
+      "label": "sufficient",
+      "rationale": "Names MN-583; \"eighteen of twenty-four\" issued gives the six-case shortfall within the passage, with the cause: six cases failed the seal check. The passage never says \"requested\"; the 24-case denominator is read as ordinary paraphrase."
+    },
+    {
+      "query_id": "q_c9889cbb3d3347",
+      "case_id": "c_0af9de34c753",
+      "passage_id": "p_a3cfb89a4e2748",
+      "label": "insufficient",
+      "rationale": "No request ID; gym-shelter receiving arrangements; no quantity or shortfall."
+    },
+    {
+      "query_id": "q_c9889cbb3d3347",
+      "case_id": "c_0af9de34c753",
+      "passage_id": "p_7ba030ed8f914a",
+      "label": "insufficient",
+      "rationale": "MN-583 release recorded with eighteen cases loaded; no twenty-four, no shortfall cause."
+    },
+    {
+      "query_id": "q_c9889cbb3d3347",
+      "case_id": "c_0af9de34c753",
+      "passage_id": "p_4f52bf4a34f44e",
+      "label": "insufficient",
+      "rationale": "The six-case shortage and its cause (pallet sent to the annex) belong to QJ-890; MN-583 appears only as a vehicle clearing the ramp."
+    },
+    {
+      "query_id": "q_c9889cbb3d3347",
+      "case_id": "c_0af9de34c753",
+      "passage_id": "p_067ede3efaf142",
+      "label": "insufficient",
+      "rationale": "MN-583 arrived at the gym loading area; no quantity or cause."
+    },
+    {
+      "query_id": "q_c9889cbb3d3347",
+      "case_id": "c_0af9de34c753",
+      "passage_id": "p_dce0f2ec96824c",
+      "label": "insufficient",
+      "rationale": "Same request, different outcome: the receipt is delayed because the shelter tablet has no charge. Nothing about quantity."
+    },
+    {
+      "query_id": "q_c9889cbb3d3347",
+      "case_id": "c_0af9de34c753",
+      "passage_id": "p_d34dc78a7bf641",
+      "label": "insufficient",
+      "rationale": "No request ID; store handover housekeeping; no quantity or shortfall."
+    },
+    {
+      "query_id": "q_c9889cbb3d3347",
+      "case_id": "c_0af9de34c753",
+      "passage_id": "p_e1687588548543",
+      "label": "insufficient",
+      "rationale": "MN-583 eighteen cases acknowledged by the marshal; no shortfall cause."
+    },
+    {
+      "query_id": "q_c9889cbb3d3347",
+      "case_id": "c_0af9de34c753",
+      "passage_id": "p_921620c4df3d45",
+      "label": "insufficient",
+      "rationale": "MN-583 paper receipt filed and a contact number corrected; no quantity cause."
+    },
+    {
+      "query_id": "q_6521a39713e044",
+      "case_id": "c_421d09346716",
+      "passage_id": "p_d77bf1dbd80e44",
+      "label": "insufficient",
+      "rationale": "BW-129 request is legible and the cooler is at the annex store; no return for authorization or cause."
+    },
+    {
+      "query_id": "q_6521a39713e044",
+      "case_id": "c_421d09346716",
+      "passage_id": "p_597216bec8ea46",
+      "label": "insufficient",
+      "rationale": "No request ID; clinic-annex reception arrangements; no return or cause."
+    },
+    {
+      "query_id": "q_6521a39713e044",
+      "case_id": "c_421d09346716",
+      "passage_id": "p_aa06cb281db547",
+      "label": "insufficient",
+      "rationale": "BW-129 cooler is packed; no return or cause."
+    },
+    {
+      "query_id": "q_6521a39713e044",
+      "case_id": "c_421d09346716",
+      "passage_id": "p_67bcdc22e5704c",
+      "label": "sufficient",
+      "rationale": "Names BW-129, states it was returned for authorization, and gives the cause: the named approver's delegation expired last night."
+    },
+    {
+      "query_id": "q_6521a39713e044",
+      "case_id": "c_421d09346716",
+      "passage_id": "p_555bd28c69fb46",
+      "label": "insufficient",
+      "rationale": "Same request, different outcome: the scan was replaced because a fold hid the contact number. Not the return for authorization."
+    },
+    {
+      "query_id": "q_6521a39713e044",
+      "case_id": "c_421d09346716",
+      "passage_id": "p_24186d67c48542",
+      "label": "insufficient",
+      "rationale": "Blocked release and cause (required medical check absent) belong to ME-347, not BW-129."
+    },
+    {
+      "query_id": "q_6521a39713e044",
+      "case_id": "c_421d09346716",
+      "passage_id": "p_339e61e6e89642",
+      "label": "insufficient",
+      "rationale": "States BW-129 was returned to the health desk for authorization and no cooler was released, but gives no cause."
+    },
+    {
+      "query_id": "q_6521a39713e044",
+      "case_id": "c_421d09346716",
+      "passage_id": "p_3b387df94a3c49",
+      "label": "insufficient",
+      "rationale": "Same request, different outcome: the pickup appointment was postponed because the receiving nurse is in a drill. Not the return for authorization."
+    },
+    {
+      "query_id": "q_6521a39713e044",
+      "case_id": "c_421d09346716",
+      "passage_id": "p_7875854ec4d344",
+      "label": "insufficient",
+      "rationale": "BW-129 cooler remains on the marked shelf: status only, no cause."
+    },
+    {
+      "query_id": "q_6521a39713e044",
+      "case_id": "c_421d09346716",
+      "passage_id": "p_42c87c4f53f541",
+      "label": "insufficient",
+      "rationale": "No request ID; south-entrance shift handover; no return or cause."
+    },
+    {
+      "query_id": "q_6521a39713e044",
+      "case_id": "c_421d09346716",
+      "passage_id": "p_03e2619b367742",
+      "label": "insufficient",
+      "rationale": "A BW-129 caller asks when the paperwork will return; no cause given."
+    },
+    {
+      "query_id": "q_6521a39713e044",
+      "case_id": "c_421d09346716",
+      "passage_id": "p_e896a950ef4d41",
+      "label": "insufficient",
+      "rationale": "BW-129 contact sheet was moved in the folder and no new issue entry made; no cause for the return."
+    },
+    {
+      "query_id": "q_6521a39713e044",
+      "case_id": "c_421d09346716",
+      "passage_id": "p_9387be2ff20947",
+      "label": "insufficient",
+      "rationale": "BW-129 remains returned on the authorization board: status only, no cause."
+    },
+    {
+      "query_id": "q_6521a39713e044",
+      "case_id": "c_421d09346716",
+      "passage_id": "p_f304128261eb48",
+      "label": "insufficient",
+      "rationale": "BW-129 desk copy retained; no return cause."
+    }
+  ],
+  "query_issues": [
+    {
+      "case_id": "c_c014e3eda796",
+      "query_ids": [
+        "q_5dfb05ab229b40",
+        "q_63a795ad6b474b"
+      ],
+      "type": "unclear_outcome_no_stated_cause",
+      "severity": "high",
+      "note": "Observation, not an assumption about design: no passage ties a cause to ER-651 returning to the depot. Passages state the return only; the one return cause in the case (fallen gantry at North Cut) is explicitly LO-728's. All 13 passages labelled insufficient for both queries."
+    },
+    {
+      "case_id": "c_c014e3eda796",
+      "query_ids": [
+        "q_5dfb05ab229b40",
+        "q_63a795ad6b474b"
+      ],
+      "type": "equivalent_query_wording",
+      "severity": "low",
+      "note": "\"Trailer carrying ER-651\" treats the request ID as cargo, and \"turn back to where it started\" presupposes an en-route reversal, while passages only say the trailer \"returned to the starting depot\". Read as the same question."
+    },
+    {
+      "case_id": "c_e5f69f72f352",
+      "query_ids": [
+        "q_58821409f5a041",
+        "q_f2bfe837dd1345"
+      ],
+      "type": "unclear_outcome_no_stated_cause",
+      "severity": "high",
+      "note": "Observation: no passage gives a cause for PK-705 being on hold at end of shift. Passages state the hold only; the one hold cause in the case (missing district-controller countersignature) is explicitly TR-506's. All 14 passages labelled insufficient for both queries."
+    },
+    {
+      "case_id": "c_1d20db1385e7",
+      "query_ids": [
+        "q_7ce0da5f1b684b",
+        "q_e158eb3474654a"
+      ],
+      "type": "unclear_outcome_no_stated_cause",
+      "severity": "high",
+      "note": "Observation: no passage gives a cause for QF-247 receiving thirty rather than sixty blanket packs. Passages state the quantities only; the one reduced-quantity cause in the case (wet packs) is LG-112's. All 14 passages labelled insufficient for both queries."
+    },
+    {
+      "case_id": "c_0af9de34c753",
+      "query_ids": [
+        "q_c9889cbb3d3347"
+      ],
+      "type": "equivalent_query_wording",
+      "severity": "medium",
+      "note": "This query gives no numbers (\"six fewer than requested\"), so matching needs arithmetic on \"eighteen of twenty-four\", and the cause passage never says \"requested\". It also says \"receive\" (shelter side) where the passage says \"issued\" (store side). Labelled sufficient as ordinary paraphrase; the sibling query states 18 and 24 outright."
+    },
+    {
+      "case_id": "c_65593a44d7f3",
+      "query_ids": [
+        "q_7fed1c1395a647"
+      ],
+      "type": "unclear_outcome_wording",
+      "severity": "medium",
+      "note": "\"Kept ... waiting at East Yard\" is looser than \"held at East Yard\". A same-request passage explains a later unloading slot (lifting operator in a drill), which a reader could take as a reason for waiting; it was labelled insufficient because it never says the truck is waiting or held at East Yard."
+    },
+    {
+      "case_id": "c_d44a896fc6af",
+      "query_ids": [
+        "q_957b77d1521542"
+      ],
+      "type": "unclear_outcome_wording",
+      "severity": "low",
+      "note": "\"Stopped ... from being released\" is looser than \"put on release hold\" and could be stretched to the rest-break departure-slot change or the pending issue-sheet clearance. Both were labelled insufficient because neither states that release was blocked."
+    },
+    {
+      "case_id": "c_7390d9734d8e",
+      "query_ids": [
+        "q_cd6c9515318646"
+      ],
+      "type": "unclear_outcome_wording",
+      "severity": "low",
+      "note": "\"On hold\" omits \"release\", so the bay-four wait (forklift exercise) is a nearer distractor for this query than for its sibling; labelled insufficient. Two passages (14:34 and 16:12) each independently state the hold and the missing safety signoff."
+    },
+    {
+      "case_id": "c_421d09346716",
+      "query_ids": [
+        "q_048e12d5f3e645"
+      ],
+      "type": "equivalent_query_wording",
+      "severity": "low",
+      "note": "\"Instead of being released\" adds a contrast that the cause passage does not spell out (only the status-only 10:40 entry says no cooler was released). Treated as entailed by \"returned for authorization\"."
+    },
+    {
+      "case_id": "c_d41c8336e869",
+      "query_ids": [
+        "q_8cb28756772745",
+        "q_2d9eef339a6e48"
+      ],
+      "type": "equivalent_query_wording",
+      "severity": "low",
+      "note": "One query says only \"only eight\"; the other adds \"needed twelve\", where passages say twelve were requested or manifested. Treated as ordinary paraphrase; both cause passages state eight versus twelve."
+    },
+    {
+      "case_id": "c_e9ae17ce7647",
+      "query_ids": [
+        "q_a3fabd8645794c",
+        "q_ad435e3a3eee4d"
+      ],
+      "type": "equivalent_query_wording",
+      "severity": "low",
+      "note": "\"Turn back from\" versus \"returned from\" Meadow Spur: the passages use both forms (turning back at 13:51, returned at 15:42) and never say the van reached Meadow Spur. Treated as the same outcome; two passages are sufficient for each query."
+    },
+    {
+      "case_id": null,
+      "query_ids": [],
+      "type": "descriptor_not_in_evidence",
+      "severity": "low",
+      "note": "Several queries add an item descriptor that the cause-bearing passage does not repeat (e.g. fodder truck, portable-toilet truck, field-kitchen van, medicine cooler, pump kit, generator). Targets were identified by request ID alone."
+    }
+  ]
+}

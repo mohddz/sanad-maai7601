@@ -1,0 +1,22 @@
+{
+  "status": "Comparison of AI reviews, not human annotation reliability or validation",
+  "n_pairs": 326,
+  "exact_label_matches": 326,
+  "disagreements": [],
+  "counts": {
+    "codex": {
+      "insufficient": 302,
+      "sufficient": 24
+    },
+    "fable": {
+      "insufficient": 302,
+      "sufficient": 24
+    }
+  },
+  "raw_review_sha256": {
+    "codex.json": "76642efca50b203cf0ac3b3c37bdf77b3f7573d83fd53b4581963b4ae85360de",
+    "fable.json": "8662ff90983f996646d13872b5b42e6f6d58e2416ddbc409bf5f3eef69d6508f"
+  },
+  "public_digest": "c086e3c0926f40b32a5458db3e69134bfe7831eee9756e0d239ace5f022f47d5",
+  "adjudication": "pending before rankings"
+}
