@@ -1,0 +1,70 @@
+# Authentic-text reservoir review case study
+
+This additive case study was selected after the synthetic flood/SciFact results
+and the paired-audit review. It addresses source authenticity, not missing human
+annotation. It does not replace earlier endpoints or claim held-out-event transfer.
+
+## Source and scope, before questions or ranking
+
+Use the Crown-authored narrative in Professor David Balmforth's *Toddbrook
+Reservoir Independent Review Report*, 10 February 2020, published by Defra on
+16 March 2020. The source PDF SHA-256 is
+`670ffe77eddf5c6ba4198a0b92e865f93244270391faf256486c8d3b0909e594`.
+Official publication: https://www.gov.uk/government/publications/toddbrook-reservoir-incident-2019-independent-review
+
+The source explicitly licenses information under OGL v3.0. Redistribute only
+eligible report-authored narrative, with attribution, page/bounding-box provenance
+and licence text. Do not redistribute the full PDF, figures, tables, logos,
+identified third-party content or reproduced inspection quotations. Original PDF
+and licence links permit source verification. The report investigates reservoir
+design, operation, inspection and maintenance; its terms exclude incident response.
+Call this a reservoir-safety review case study, not operational response logs.
+
+Extract all eligible narrative from printed pages 1–50 (PDF pages 5–54), before
+authoring questions. Preserve text wording; normalize layout whitespace only.
+Remove headers/footers, non-prose captions/tables, footnotes and reproduced quotes
+with a documented rule and exclusion manifest. Merge cross-page continuations
+before eligibility checks. Split paragraphs exceeding 240 whitespace words at
+sentence boundaries; no query/gold-dependent boundaries. Stable IDs derive from
+source hash and original page/block spans, not labels or contents selected as gold.
+
+## Questions and judgments
+
+After the corpus is fixed, an AI author proposes 12 questions whose single-passage
+supports explicitly state a documented decision/outcome and reason. Select four
+initial targets in each corpus length tertile to avoid selecting only long notes.
+These are author targets, not final gold. Questions must preserve the report's
+uncertainty, attribution and counterfactual qualifications; do not turn a possible
+explanation into a proven cause. Do not ask about excluded emergency response.
+
+Two separate AI sessions read the full eligible corpus and questions, label every
+query–passage pair and identify multiple, absent or ambiguous supports before
+ranking. Use a complete label matrix, with rationales for sufficient/ambiguous
+labels and query-scope issues. A passage must independently identify the queried
+decision/outcome and its stated explanation. No cross-paragraph joining or premise
+borrowed from the question. Adjudication and any exclusions precede the first run.
+All source text is human-authored; questions, relevance judgments and adjudication
+are AI-created. No human reliability or human qrels are claimed.
+
+## Freeze and fixed analysis
+
+Publish corpus, questions, raw reviews, adjudication, conversion/scoring code,
+settings, environment and model/tokenizer hashes before inference. Use unchanged
+BM25 (k1=1.2,b=0.75), pinned BGE and equal-weight full-list RRF(k=60), top five.
+All questions search the entire eligible corpus. Labels are joined only by the
+scorer. Retain first-run rankings/vectors for replay. No method selection or
+parameter tuning follows results.
+
+Report MRR@5 and Hit@5 over answerable questions, actual denominator, individual
+first hits and paired method wins/losses/ties. Baselines: longest, shortest,
+longest-last (maximum-length tier last), causal-cue count, source order, opaque-ID
+order and exact uniform random expectation, with exact within-score-tie averaging.
+The fixed causal cues match the preceding paired-audit protocol. Report all planned
+controls even if they outperform retrievers. Check input truncation and include
+an example selected by smallest query ID with a method failure.
+
+This is **one investigation/event**. Queries are correlated, so no event-level
+bootstrap interval or broad real-world generalization claim is justified. Give
+descriptive within-case results and label/source limitations. Source/model
+pretraining exposure is unknown, despite newly authored questions. Human source
+authorship does not validate the AI relevance judgments or measure reviewer time.
