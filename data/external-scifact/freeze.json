@@ -1,0 +1,71 @@
+{
+  "status": "external original-SciFact-dev; no tuning",
+  "created_at_utc": "2026-12-08T04:48:52.194973+00:00",
+  "annotation_origin": "Published original SciFact human evidence annotations; no new judgments",
+  "pre_ranking_statement": "No SciFact ranker outputs have been produced or inspected. Dataset chosen as external validation after original flood results were known. This external run is not the original primary test.",
+  "public_path": "data/external-scifact/prepared/public.json",
+  "labels_path": "data/external-scifact/prepared/labels.json",
+  "public_digest": "ff4c3c80756da264a5b99bb3277b12a500ae7c75a3b8014f3bba388159e14af2",
+  "counts": {
+    "documents": 5183,
+    "claims": 300,
+    "claims_with_evidence": 188,
+    "claims_without_annotated_evidence": 112,
+    "relevant_claim_document_pairs": 209,
+    "rationales_by_label": {
+      "CONTRADICT": 122,
+      "SUPPORT": 216
+    }
+  },
+  "settings": {
+    "review_budget": 5,
+    "tie_breaker": "passage_id ascending",
+    "bm25": {
+      "k1": 1.2,
+      "b": 0.75
+    },
+    "bge": {
+      "model": "BAAI/bge-small-en-v1.5",
+      "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+      "query_prefix": "Represent this sentence for searching relevant passages: ",
+      "max_tokens": 512,
+      "batch_size": 32
+    },
+    "rrf_constant": 60,
+    "bootstrap": {
+      "seed": 7601,
+      "resamples": 10000,
+      "unit": "eligible claim"
+    }
+  },
+  "model_files": {
+    "config.json": "094f8e891b932f2000c92cfc663bac4c62069f5d8af5b5278c4306aef3084750",
+    "model.safetensors": "3c9f31665447c8911517620762200d2245a2518d6e7208acc78cd9db317e21ad",
+    "special_tokens_map.json": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+    "tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+    "tokenizer_config.json": "9261e7d79b44c8195c1cada2b453e55b00aeb81e907a6664974b4d7776172ab3",
+    "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+  },
+  "files": {
+    "data/external-scifact/UPSTREAM-LICENSE.md": "56ee69bc639cbab8f0b2e4b67091ec5e9390aa99a1d65f0a35e4274686c9a806",
+    "data/external-scifact/UPSTREAM-SCHEMA.md": "f8f4cc2f7bf32347dd47d419be731a5d0eeb60ebb75423619e02919c7f337df7",
+    "data/external-scifact/model-snapshot.json": "d7365375f03d7568b917dcd146fc1f9f71a09735dc4f1a95df8e13ba20ff58e0",
+    "data/external-scifact/prepared/counts.json": "3e3c184adb95ef010570d512e9ecdc1fcd870a7a91e8e33c8930c6cd8c5543ec",
+    "data/external-scifact/prepared/labels.json": "d88f106b19ed2fe21219ef0d0c8b88560c983bb68dfc39e751bf08b95a83f3a9",
+    "data/external-scifact/prepared/public.json": "62e6ac478b76bde72471193a9bfd1b50dcaccb1164986e4bf7091af5bf723900",
+    "data/external-scifact/source/claims_dev.jsonl": "86f0435d08fdb65d1aa41d1472684f57e6e71930626497bdf4d7a9ec1a632217",
+    "data/external-scifact/source/corpus.jsonl": "b8d6c89624cb2ed74dee8938effc4f5d8bd2086887880af8110d64be4ceade62",
+    "data/external-scifact/source-manifest.json": "1eda5655d1383f2239be2996c11247a57a542215582040a32b8c153a4942f936",
+    "docs/external-scifact-protocol.md": "66811a7e6482c765039f5c1a61e2df9eb1e0ee8002b2af881af054805b17e4c4",
+    "src/sanad/evaluation/diagnostics.py": "fdbd3e1a3893b0ec27888a3cecf3a5b8026ba1f5032923acc79ee1d3cb29d6c2",
+    "src/sanad/evaluation/external.py": "7f74c6baec10e54c45de61cecda154008e15ddbc9b99e3751881bdd6a59b1eb5",
+    "src/sanad/evaluation/external_replay.py": "0a208e0a73d9dd02d16526cd62becdc08394f17fa4059b0ac08ed96f04d6ee9e",
+    "src/sanad/evaluation/external_run.py": "887701f82a7916015f5b271646483561791f231c9bbed419f33b1f97662679f4",
+    "src/sanad/public.py": "74d470f57e6527e30d9f8b7be893ebace6975df49256db9e74ffcb0da057dc02",
+    "src/sanad/retrieval.py": "1d9d70903b9b3448d184d633257cc3fc7eb63633bb814fe3d4cd21fe81a8f594",
+    "tests/test_external.py": "25e077e90ed8d3a07750e5140d663a20a99bfc74145527a9e467501890ab7869",
+    "tests/test_external_replay.py": "6797394c38b601f17dfe1bfceeeb16863352c77a30be26fe75abbcc646f442af",
+    "tests/test_external_run.py": "69da40e7e84ad93c902efe5dffcc6d23841d952af906ad5eb3cd5d7e22a804ce",
+    "uv.lock": "ced1811dbd6fe2ccf5968cb66c4da04ebf69fea0151a918112b93e854d7c9e1a"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "documents": 5183,
+  "claims": 300,
+  "claims_with_evidence": 188,
+  "claims_without_annotated_evidence": 112,
+  "relevant_claim_document_pairs": 209,
+  "rationales_by_label": {
+    "CONTRADICT": 122,
+    "SUPPORT": 216
+  }
+}

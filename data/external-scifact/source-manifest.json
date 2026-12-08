@@ -1,0 +1,27 @@
+{
+  "url": "https://scifact.s3-us-west-2.amazonaws.com/release/latest/data.tar.gz",
+  "archive_bytes": 3115079,
+  "archive_sha256": "11c621288d41ac144d29b13b0f8503b3820b7d6e8b1f6ff24dff335c196d76be",
+  "members": {
+    "corpus.jsonl": {
+      "archive_path": "data/corpus.jsonl",
+      "sha256": "b8d6c89624cb2ed74dee8938effc4f5d8bd2086887880af8110d64be4ceade62",
+      "bytes": 8307875,
+      "rows": 5183
+    },
+    "claims_dev.jsonl": {
+      "archive_path": "data/claims_dev.jsonl",
+      "sha256": "86f0435d08fdb65d1aa41d1472684f57e6e71930626497bdf4d7a9ec1a632217",
+      "bytes": 65007,
+      "rows": 300
+    }
+  },
+  "original_claims_and_annotations_license": "CC BY 4.0",
+  "abstracts_license": "ODC-By 1.0 (S2ORC)",
+  "attribution": "David Wadden, Shanchuan Lin, Kyle Lo, Lucy Lu Wang, Madeleine van Zuylen, Arman Cohan, Hannaneh Hajishirzi. Fact or Fiction: Verifying Scientific Claims. EMNLP 2020, pp. 7534-7550. DOI:10.18653/v1/2020.emnlp-main.609.",
+  "source_repository": "https://github.com/allenai/scifact",
+  "source_schema": "https://github.com/allenai/scifact/blob/master/doc/data.md",
+  "source_license": "https://github.com/allenai/scifact/blob/master/LICENSE.md",
+  "source_download_script": "https://github.com/allenai/scifact/blob/master/script/download-data.sh",
+  "adaptation": "Public document text joins original title and abstract sentences with one space. All 300 original development claims unchanged. Evidence keys, not cited_doc_ids, define relevant abstracts. No new judgments."
+}
