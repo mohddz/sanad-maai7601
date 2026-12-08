@@ -1,0 +1,142 @@
+{
+  "status": "Post hoc explanation of saved outputs; no label or ranker change",
+  "examples": [
+    {
+      "category": "fusion_gain",
+      "selection": "Lowest numeric claim ID meeting the category; post hoc descriptive example",
+      "queries_in_category": 34,
+      "query_id": "48",
+      "claim": "A total of 1,000 people in the UK are asymptomatic carriers of vCJD infection.",
+      "annotated_evidence": [
+        {
+          "document_id": "13734012",
+          "title": "Prevalent abnormal prion protein in human appendixes after bovine spongiform encephalopathy epizootic: large scale survey",
+          "rationales": [
+            {
+              "sentences": [
+                4
+              ],
+              "label": "CONTRADICT"
+            }
+          ]
+        }
+      ],
+      "methods": [
+        {
+          "method": "bm25",
+          "first_document_id": "18617259",
+          "first_title": "Research Letters",
+          "first_annotated_evidence_rank": 2
+        },
+        {
+          "method": "bge",
+          "first_document_id": "11349166",
+          "first_title": "Lack of evidence of transfusion transmission of Creutzfeldt-Jakob disease in a US surveillance study.",
+          "first_annotated_evidence_rank": 4
+        },
+        {
+          "method": "hybrid",
+          "first_document_id": "13734012",
+          "first_title": "Prevalent abnormal prion protein in human appendixes after bovine spongiform encephalopathy epizootic: large scale survey",
+          "first_annotated_evidence_rank": 1
+        }
+      ]
+    },
+    {
+      "category": "fusion_loss",
+      "selection": "Lowest numeric claim ID meeting the category; post hoc descriptive example",
+      "queries_in_category": 12,
+      "query_id": "295",
+      "claim": "Crosstalk between dendritic cells (DCs) and innate lymphoid cells (ILCs) is important in the regulation of intestinal homeostasis.",
+      "annotated_evidence": [
+        {
+          "document_id": "20310709",
+          "title": "The Transcription Factor T-bet Regulates Intestinal Inflammation Mediated by Interleukin-7 Receptor+ Innate Lymphoid Cells",
+          "rationales": [
+            {
+              "sentences": [
+                2,
+                4
+              ],
+              "label": "SUPPORT"
+            },
+            {
+              "sentences": [
+                5,
+                6
+              ],
+              "label": "SUPPORT"
+            }
+          ]
+        }
+      ],
+      "methods": [
+        {
+          "method": "bm25",
+          "first_document_id": "20310709",
+          "first_title": "The Transcription Factor T-bet Regulates Intestinal Inflammation Mediated by Interleukin-7 Receptor+ Innate Lymphoid Cells",
+          "first_annotated_evidence_rank": 1
+        },
+        {
+          "method": "bge",
+          "first_document_id": "24044977",
+          "first_title": "Innate lymphoid cells: emerging insights in development, lineage relationships, and function.",
+          "first_annotated_evidence_rank": null
+        },
+        {
+          "method": "hybrid",
+          "first_document_id": "29423324",
+          "first_title": "Interleukin-12 and -23 Control Plasticity of CD127(+) Group 1 and Group 3 Innate Lymphoid Cells in the Intestinal Lamina Propria.",
+          "first_annotated_evidence_rank": 4
+        }
+      ]
+    },
+    {
+      "category": "all_methods_miss",
+      "selection": "Lowest numeric claim ID meeting the category; post hoc descriptive example",
+      "queries_in_category": 8,
+      "query_id": "239",
+      "claim": "Cellular aging closely links to an older appearance.",
+      "annotated_evidence": [
+        {
+          "document_id": "14079881",
+          "title": "Perceived age as clinically useful biomarker of ageing: cohort study.",
+          "rationales": [
+            {
+              "sentences": [
+                10
+              ],
+              "label": "SUPPORT"
+            },
+            {
+              "sentences": [
+                11
+              ],
+              "label": "SUPPORT"
+            }
+          ]
+        }
+      ],
+      "methods": [
+        {
+          "method": "bm25",
+          "first_document_id": "7042304",
+          "first_title": "The threshold for polyglutamine-expansion protein aggregation and cellular toxicity is dynamic and influenced by aging in Caenorhabditis elegans.",
+          "first_annotated_evidence_rank": null
+        },
+        {
+          "method": "bge",
+          "first_document_id": "3230557",
+          "first_title": "The Hallmarks of Aging",
+          "first_annotated_evidence_rank": null
+        },
+        {
+          "method": "hybrid",
+          "first_document_id": "3230557",
+          "first_title": "The Hallmarks of Aging",
+          "first_annotated_evidence_rank": null
+        }
+      ]
+    }
+  ]
+}

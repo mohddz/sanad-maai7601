@@ -1,0 +1,21 @@
+{
+  "dataset": "original SciFact development split",
+  "freeze_commit": "915b1427fdd7b20cc8f3138eee0f7eef9184a181",
+  "freeze_sha256": "2fe7eee6952a1d03ec6a8e0672d8767b55d536ba10d6ff9db08cf421014352d6",
+  "started_at_utc": "2026-12-08T04:49:34.706475+00:00",
+  "completed_at_utc": "2026-12-08T04:51:45.690054+00:00",
+  "elapsed_seconds": 130.98356437502662,
+  "public_digest": "ff4c3c80756da264a5b99bb3277b12a500ae7c75a3b8014f3bba388159e14af2",
+  "ranking_sha256": "f5a828a19bcb16f641536520c710ec434e12edad883439fde1ae1f7d0d00b574",
+  "embedding_sha256": "a563d64bbea1bb7abcbe34098f1235fb1f882fc41f0f76bfc07879858717f6c2",
+  "python": "3.12.11",
+  "packages": {
+    "numpy": "2.5.5",
+    "torch": "2.15.0",
+    "transformers": "5.23.0",
+    "tokenizers": "0.23.3",
+    "pydantic": "2.14.3"
+  },
+  "label_access": "Scorer loaded labels after writing rankings; encoder and ranker saw public input only.",
+  "limits": "Public benchmark; prior model exposure not excluded. No project-specific adaptation."
+}

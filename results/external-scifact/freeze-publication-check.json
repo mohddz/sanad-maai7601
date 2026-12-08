@@ -1,0 +1,8 @@
+{
+  "freeze_commit": "915b1427fdd7b20cc8f3138eee0f7eef9184a181",
+  "url": "https://raw.githubusercontent.com/mohddz/sanad-maai7601/915b1427fdd7b20cc8f3138eee0f7eef9184a181/data/external-scifact/freeze.json",
+  "anonymous_http_status": 200,
+  "server_date": "Tue, 08 Dec 2026 04:49:34 GMT",
+  "checked_at_utc": "2026-12-08T04:49:34.388522+00:00",
+  "origin": "Parent process HTTP check before invoking inference; server_date recorded from response. This file itself is a local process record."
+}

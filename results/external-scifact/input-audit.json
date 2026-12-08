@@ -1,0 +1,28 @@
+{
+  "kind": "Descriptive input coverage; no ranking outputs read",
+  "documents": 5183,
+  "claims": 300,
+  "evidence_positive_claims": 188,
+  "unique_annotated_evidence_documents": 182,
+  "model_token_lengths_including_special_tokens": {
+    "min": 70,
+    "max": 1939,
+    "median": 316.0,
+    "documents_over_512": 455
+  },
+  "eligible_claims_with_any_relevant_document_over_512": 39,
+  "eligible_claims_with_all_relevant_documents_over_512": 36,
+  "source_positive_doc_length_ranges": {
+    "lexical_min": 74,
+    "lexical_max": 1082
+  },
+  "unannotated_as_positive_doc_length_ranges": {
+    "lexical_min": 34,
+    "lexical_max": 1543
+  },
+  "notes": [
+    "The existence of annotation for one claim does not make a document relevant to another.",
+    "Document length ranges here union evidence documents across claims; per-query controls are scored separately.",
+    "More than 512 tokens indicates document truncation, not necessarily loss of its rationale."
+  ]
+}

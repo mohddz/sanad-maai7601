@@ -1,0 +1,30 @@
+{
+  "source_evidence_join": true,
+  "recomputed_summaries": true,
+  "prepared_public_byte_identical": true,
+  "offline_rankings_byte_identical": true,
+  "offline_metrics_byte_identical": true,
+  "independent_source_scoring": {
+    "bm25": {
+      "n": 188,
+      "relevant_first": 129,
+      "relevant_at_2_to_5": 35,
+      "none_in_five": 24,
+      "mrr_at_5": 0.7582446808510638
+    },
+    "bge": {
+      "n": 188,
+      "relevant_first": 146,
+      "relevant_at_2_to_5": 25,
+      "none_in_five": 17,
+      "mrr_at_5": 0.8320921985815602
+    },
+    "hybrid": {
+      "n": 188,
+      "relevant_first": 142,
+      "relevant_at_2_to_5": 28,
+      "none_in_five": 18,
+      "mrr_at_5": 0.8191489361702128
+    }
+  }
+}

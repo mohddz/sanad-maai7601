@@ -14,6 +14,8 @@ A separate [AI-only exploratory development pilot](results/pilot-ai-only/README.
 
 A later [prospective synthetic stress audit](results/prospective-ai-audit/README.md) uses 12 fresh incidents, full public time windows and process-separated AI author/reviewer/adjudicator sessions. Eight answerable base incidents remain after pre-ranking exclusions. Simple ID and opaque-order controls remain competitive; this does not establish semantic superiority or human-validated transfer.
 
+A separate [external evidence-retrieval validation](results/external-scifact/README.md) applies the unchanged methods to the original SciFact development split: all 300 claims against all 5,183 abstracts, scoring the 188 claims with published human evidence annotations. MRR@5 is 0.758 for BM25, 0.832 for BGE and 0.819 for fusion; length and document-order controls are near zero. The data and implementation were frozen publicly before this run. This scientific-document task does not validate flood-domain usefulness, and prior model exposure to this public dataset is not excluded. Source attribution, license notices, full inputs, rankings, embeddings and offline replay are included.
+
 ## Reproduce the experiment
 
 From the repository root, use Python 3.12 and [uv](https://docs.astral.sh/uv/). The BGE model downloads on first use. Its [revision](https://huggingface.co/BAAI/bge-small-en-v1.5/tree/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a) is pinned in the code.
