@@ -1,0 +1,79 @@
+{
+  "status": "prospective paired-decision AI-only audit",
+  "created_at_utc": "2026-12-08T07:42:12.267920+00:00",
+  "protocol_commit": "e744101f703b56b63e11a812558751aefe50e281",
+  "analytical_bound_commit": "90e2ddd",
+  "source_commit": "d84b737",
+  "human_validation": false,
+  "public_digest": "87f413b567083412b8e8d6ad7b6a8a02ef98a8158aee1c61daf1693b6344654b",
+  "settings": {
+    "review_budget": 5,
+    "tie_breaker": "passage_id ascending",
+    "bm25": {
+      "k1": 1.2,
+      "b": 0.75
+    },
+    "bge": {
+      "model": "BAAI/bge-small-en-v1.5",
+      "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+      "query_prefix": "Represent this sentence for searching relevant passages: "
+    },
+    "rrf_constant": 60
+  },
+  "python": "3.12.11",
+  "dependencies": {
+    "numpy": "2.5.5",
+    "pydantic": "2.14.3",
+    "torch": "2.15.0",
+    "transformers": "5.23.0",
+    "tokenizers": "0.23.3",
+    "safetensors": "0.8.0"
+  },
+  "model_snapshot": {
+    "model": "BAAI/bge-small-en-v1.5",
+    "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+    "files": {
+      "config.json": "094f8e891b932f2000c92cfc663bac4c62069f5d8af5b5278c4306aef3084750",
+      "model.safetensors": "3c9f31665447c8911517620762200d2245a2518d6e7208acc78cd9db317e21ad",
+      "special_tokens_map.json": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+      "tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+      "tokenizer_config.json": "9261e7d79b44c8195c1cada2b453e55b00aeb81e907a6664974b4d7776172ab3",
+      "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+    }
+  },
+  "files": {
+    "data/paired-flood/README.md": "e125325fd2259c7578a0af195d169e7a9b078b7aa9fd2dba52ad6272e4484fac",
+    "data/paired-flood/adjudication-provenance.json": "c4d8e26e2968ccfaa5f5c8744b38adec5900e3bdabcd7c135e9d26ce5e36fb19",
+    "data/paired-flood/adjudication-test.json": "babc1ff5e77988ad142ffa8595466903ec249a2a83f5f0afdc0259ceb4a7a988",
+    "data/paired-flood/annotation-guide.md": "a0c4819fbcf146b9877c3c0c84e9e491d42d68b3b77d37ba204d9f54ed204ea0",
+    "data/paired-flood/author-key.json": "4d5a3d5eb5eb55cc76e8e277d802866b958a59e418ba72cd301d5d4f29fec9a1",
+    "data/paired-flood/author-provenance.json": "210fcc740ace1a7842d9fc6360cd9115ee942a6b9e8feaf00c297c53cb36bbb7",
+    "data/paired-flood/collection.json": "08f79ab869490b07f1e543ff3f2c5e0fd0d8708fe8b1889837db5126d8d85b6a",
+    "data/paired-flood/model-snapshot.json": "d7365375f03d7568b917dcd146fc1f9f71a09735dc4f1a95df8e13ba20ff58e0",
+    "data/paired-flood/pre-adjudication-scope.json": "fc96cd9e11b46710ec411a57bc45423a93f462bd195be1e9533e79aa2a721211",
+    "data/paired-flood/public-dev.json": "691d1cd76cc4d722907e78d509bfcc45117664e586a032ddff8fa28138db6d36",
+    "data/paired-flood/public-test.json": "ed4dbf4a502b8d64d2a43366a1ce31145b31d5dcca507de50d1197993ba9e550",
+    "data/paired-flood/review-dev.json": "f85fbdfa6dee9f58d0997b417baafa1fcf80b1610c232b67bc993356d43ab34a",
+    "data/paired-flood/review-test.json": "93cd2f9dd9854b74202fb35cdc78a659c11150e2d9fd69b3b4262b94af132b2f",
+    "data/paired-flood/reviews/astra.json": "44ae690c4e294ed4c0563bc94dba980c2ca5d1a70d824f69af3eff8e77a5054e",
+    "data/paired-flood/reviews/comparison.json": "3e13ffa9018475cf5723d7adb0673dcc3935d17398d196d3e9a5920c118116ea",
+    "data/paired-flood/reviews/fable.json": "6146680bff20fb00af678b95e10db3ec3bf5f22b979d808ed8c9bc09edbc0cf2",
+    "data/paired-flood/source.json": "086358b86035b0d0295a5741e518704b2575d31c9e5a8310f33414213151fe56",
+    "docs/paired-flood-protocol.md": "a27a6d206f5be2052d7c03a0e21ca1cf336ec90e1d035804923e6071be163ebc",
+    "src/sanad/public.py": "74d470f57e6527e30d9f8b7be893ebace6975df49256db9e74ffcb0da057dc02",
+    "src/sanad/retrieval.py": "1d9d70903b9b3448d184d633257cc3fc7eb63633bb814fe3d4cd21fe81a8f594",
+    "src/sanad/evaluation/paired_flood.py": "62727e90f37afef3879d378d2e4de44e6c5047ebd61ccb05f4402f9db20b0344",
+    "src/sanad/evaluation/tie_audit.py": "ec2a4b569f3f7b0711ccd336243d2012d0712ab90f8b89e1f85385c7af25a5d3",
+    "src/sanad/evaluation/pilot.py": "9411e2e1dac0e1fe53850d7c415c79a05bd5f117000f17b0dedd5aee136e9bd3",
+    "src/sanad/evaluation/stress.py": "a30ca31559a74630b19ae5b6e9f34fda8f0149254f4279d85c47a30937e9f28c",
+    "src/sanad/evaluation/diagnostics.py": "fdbd3e1a3893b0ec27888a3cecf3a5b8026ba1f5032923acc79ee1d3cb29d6c2",
+    "scripts/run_paired_flood.py": "13faaaa98f7b51f796a62585313f0a91ef81bdbf69bc41d70b47da8221a79292",
+    "scripts/compare_paired_reviews.py": "34379efecbd3fa9a84a29f1c1897aecbf38f3d7156c06ab0332279a0ae713b09",
+    "tests/test_paired_flood.py": "cb30e5cfe8f8e48b25737102cca9f2827426d5972b078aeb59d8f1ed01c3aec9",
+    "tests/test_paired_review_process.py": "9052c58d0f760fa0e4212f747444293af949628c3166adf17d92c32a75925940",
+    "tests/test_paired_runner.py": "a79e096e011181c610c65ffa40481943f8e0051354fe0751f4a56902288678fe",
+    "uv.lock": "ced1811dbd6fe2ccf5968cb66c4da04ebf69fea0151a918112b93e854d7c9e1a"
+  },
+  "test_run": "First run after public freeze; no metric-dependent rewriting or selection. Development is construction-only.",
+  "inference_boundary": "Only public text/opaque IDs go to rank_bundle; hashes of protected review files verify identity without joining labels in inference."
+}

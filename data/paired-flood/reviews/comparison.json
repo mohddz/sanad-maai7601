@@ -1,0 +1,63 @@
+{
+  "public_sha256": "ed4dbf4a502b8d64d2a43366a1ce31145b31d5dcca507de50d1197993ba9e550",
+  "pairs": 576,
+  "agreement_pairs": 576,
+  "label_counts": [
+    {
+      "insufficient": 528,
+      "sufficient": 48
+    },
+    {
+      "insufficient": 528,
+      "sufficient": 48
+    }
+  ],
+  "disagreements": [],
+  "query_issues": [
+    {
+      "decision_id": "d_be3c525725e8b8fcb185",
+      "issue": "\u201cServicing\u201d can cover more than emptying the units. Emptying is the scheduled service documented here.",
+      "severity": "low"
+    },
+    {
+      "decision_id": "d_6dcc8c2d838dd7f73327",
+      "issue": "The ordinary question names the dogs and arriving cats. The operational question leaves both groups unspecified. The packet documents one group-separation decision.",
+      "severity": "low"
+    },
+    {
+      "decision_id": "d_2b1f6af75a08898a899b",
+      "issue": "\u201cHow far away must people stay\u201d leaves the area and affected people implicit. The boundary passage identifies the lower path, while a separate entry approval applies to two inspectors on the upper walkway.",
+      "severity": "low"
+    },
+    {
+      "decision_id": "d_52d451998054f5a720f0",
+      "issue": "The ordinary question specifies a water-level trigger. The operational question leaves the type of opening trigger open. Both wordings admit the documented gauge threshold.",
+      "severity": "low"
+    },
+    {
+      "decision_id": "d_be3c525725e8b8fcb185",
+      "issue": "Operational asks for the 'servicing frequency'; ordinary asks how often the units are 'emptied'. Servicing is broader than emptying (cleaning, restocking). The only frequency text in the window is about waste collection, so labels are unaffected, but the two wordings are not strictly the same scope.",
+      "severity": "low"
+    },
+    {
+      "decision_id": "d_256086ffdfe9acae3260",
+      "issue": "Operational asks to which authority the request 'was referred'; ordinary asks who 'must consider' it 'next'. The ordinary wording drops the referral act and adds sequencing/obligation. Same target in this window; labels unaffected.",
+      "severity": "low"
+    },
+    {
+      "decision_id": "d_765ea5b1e95b4cbb4663",
+      "issue": "Operational asks for the 'broadcast medium'; ordinary asks how people will 'hear' it, which limits scope to audible delivery. A same-request printed-backup message sits near the operational scope but outside the ordinary one; it gives no reason for a medium choice under either reading, so labels are unaffected.",
+      "severity": "low"
+    },
+    {
+      "decision_id": "d_6dcc8c2d838dd7f73327",
+      "issue": "Operational is open ('what group-separation decision was made'); ordinary is a yes/no question that itself names the groups (dogs, arriving cats). Same decision and outcome, but the ordinary wording is narrower and carries answer terms the operational one does not.",
+      "severity": "low"
+    }
+  ],
+  "limitation": "Agreement between AI sessions is not human validation or label reliability.",
+  "review_hashes": {
+    "astra.json": "44ae690c4e294ed4c0563bc94dba980c2ca5d1a70d824f69af3eff8e77a5054e",
+    "fable.json": "6146680bff20fb00af678b95e10db3ec3bf5f22b979d808ed8c9bc09edbc0cf2"
+  }
+}
