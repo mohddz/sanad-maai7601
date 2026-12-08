@@ -11,6 +11,9 @@ by support and distractors.
 - A separate AI author creates four development and 24 test incident windows in
   English flood-response exercises. All 12 authored messages per window enter the
   candidate set; no simulator truth or target-dependent selection is used.
+- The four development windows check the construction/export format, not model
+  selection. Blinded reviews and reported retrieval metrics concern the test
+  packet; no settings are chosen from either new split.
 - Each window has two distinct documented decisions about the same request and
   one independently sufficient message for each decision. Both decisions get an
   operational and an equivalent ordinary-language question. This yields 48 test

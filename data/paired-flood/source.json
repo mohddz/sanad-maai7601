@@ -1,0 +1,2469 @@
+{
+  "version": "paired-flood-v1",
+  "cases": [
+    {
+      "source_case_id": "dev01",
+      "split": "dev",
+      "family": "detour-and-payload-clearance",
+      "target_request": "DOVE-17",
+      "messages": [
+        {
+          "record_id": "m01",
+          "text": "06:00 Exercise control confirms rain at the school and a staffed reception desk.",
+          "kind": "context"
+        },
+        {
+          "record_id": "m02",
+          "text": "06:04 DOVE-17 is assigned driver Hadi because he has the school delivery induction.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m03",
+          "text": "06:08 DOVE-21 will take Canal Road because its normal underpass is submerged.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m04",
+          "text": "06:12 DOVE-17 will use Canal Road because the underpass is submerged.",
+          "kind": "support_a"
+        },
+        {
+          "record_id": "m05",
+          "text": "06:16 The DOVE-17 board shows Canal Road and six pallets.",
+          "kind": "symptom"
+        },
+        {
+          "record_id": "m06",
+          "text": "06:20 The DOVE-17 vehicle carries a rear beacon because its reversing alarm failed inspection.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m07",
+          "text": "06:24 DOVE-17 driver reports no movement at the depot barrier.",
+          "kind": "symptom"
+        },
+        {
+          "record_id": "m08",
+          "text": "06:28 For DOVE-17, dispatch fixed the load at six water pallets because the receiving courtyard can hold only six without obstructing ambulance turning space during unloading outside the emergency entrance.",
+          "kind": "support_b"
+        },
+        {
+          "record_id": "m09",
+          "text": "06:32 DOVE-17 has two receiving attendants because the school caretaker cannot leave the registration desk; the attendants have checked their radio batteries, set cones beside the unloading pad and opened the storeroom for the arriving supply crew.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m10",
+          "text": "06:36 DOVE-09 has a blue permit because the same gate marshal requires one.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m11",
+          "text": "06:40 DOVE-17 received a blue windscreen permit because the school gate marshal requires one for every relief vehicle.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m12",
+          "text": "06:44 DOVE-33 carries six pallets because its truck has a six-pallet capacity.",
+          "kind": "wrong_request"
+        }
+      ],
+      "decisions": [
+        {
+          "decision_id": "a",
+          "operational": "Which access route was selected for DOVE-17, and what justified that selection?",
+          "ordinary": "Which way will DOVE-17 go, and why was that way chosen?",
+          "support_record_ids": [
+            "m04"
+          ],
+          "reason": "The underpass is submerged."
+        },
+        {
+          "decision_id": "b",
+          "operational": "What pallet quantity was assigned to DOVE-17, and on what basis?",
+          "ordinary": "How many water pallets will DOVE-17 carry, and why that many?",
+          "support_record_ids": [
+            "m08"
+          ],
+          "reason": "The receiving courtyard can hold six pallets without obstructing ambulance turning space."
+        }
+      ]
+    },
+    {
+      "source_case_id": "dev02",
+      "split": "dev",
+      "family": "pump-admission-and-start-clearance",
+      "target_request": "PUMP-62",
+      "messages": [
+        {
+          "record_id": "m01",
+          "text": "07:00 PUMP-62 will have a stair observer because the hose crosses the visitor entrance; the observer has a folding sign, a torch and a list of the authorised crew, and will log anyone entering the lobby during the exercise.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m02",
+          "text": "07:04 PUMP-62 has a second radio because basement reception is intermittent.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m03",
+          "text": "07:08 PUMP-62 reports to the north supervisor because the south supervisor is handling a separate building.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m04",
+          "text": "07:12 The PUMP-62 job card reads admitted; start 09:20.",
+          "kind": "symptom"
+        },
+        {
+          "record_id": "m05",
+          "text": "07:16 PUMP-65 starts at 09:20 because its isolation certificate becomes valid then.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m06",
+          "text": "07:20 PUMP-62 starts at 09:20 because electrical isolation finishes then.",
+          "kind": "support_b"
+        },
+        {
+          "record_id": "m07",
+          "text": "07:24 PUMP-62 uses an exterior hose ramp because the internal corridor is too narrow.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m08",
+          "text": "07:28 PUMP-48 was admitted because the stairwell was cleared by the fire officer.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m09",
+          "text": "07:32 The exercise coordinator recorded basement water at the marked stair tread.",
+          "kind": "context"
+        },
+        {
+          "record_id": "m10",
+          "text": "07:36 PUMP-62 was admitted to the basement operation because the fire officer confirmed the stairwell was clear of occupants.",
+          "kind": "support_a"
+        },
+        {
+          "record_id": "m11",
+          "text": "07:40 PUMP-62 crew are waiting beside the hose trailer.",
+          "kind": "symptom"
+        },
+        {
+          "record_id": "m12",
+          "text": "07:44 PUMP-70 uses an exterior ramp because its corridor is obstructed.",
+          "kind": "wrong_request"
+        }
+      ],
+      "decisions": [
+        {
+          "decision_id": "a",
+          "operational": "Was PUMP-62 admitted to the basement operation, and why?",
+          "ordinary": "Was PUMP-62 allowed into the basement job, and what made that possible?",
+          "support_record_ids": [
+            "m10"
+          ],
+          "reason": "The fire officer confirmed that the stairwell was clear of occupants."
+        },
+        {
+          "decision_id": "b",
+          "operational": "What start time was set for PUMP-62, and why?",
+          "ordinary": "When will PUMP-62 begin, and why then?",
+          "support_record_ids": [
+            "m06"
+          ],
+          "reason": "Electrical isolation finishes at 09:20."
+        }
+      ]
+    },
+    {
+      "source_case_id": "dev03",
+      "split": "dev",
+      "family": "shelter-destination-and-escort-roster",
+      "target_request": "HAVEN-8",
+      "messages": [
+        {
+          "record_id": "m01",
+          "text": "08:00 HAVEN-11 has three escorts because three groups board separately.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m02",
+          "text": "08:04 HAVEN-8 evacuees go to Willow Hall because its ground-floor rooms accept household pets.",
+          "kind": "support_a"
+        },
+        {
+          "record_id": "m03",
+          "text": "08:08 HAVEN-8 destination sign now reads Willow Hall.",
+          "kind": "symptom"
+        },
+        {
+          "record_id": "m04",
+          "text": "08:12 The HAVEN-8 escort roster is three officers because one officer must accompany each of the three separately boarded groups throughout the journey.",
+          "kind": "support_b"
+        },
+        {
+          "record_id": "m05",
+          "text": "08:16 HAVEN-8 has three officers at the assembly point.",
+          "kind": "symptom"
+        },
+        {
+          "record_id": "m06",
+          "text": "08:20 HAVEN-3 uses paper manifests because its scanner is unavailable.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m07",
+          "text": "08:24 HAVEN-8 received a luggage trailer because the minibus rear compartment is full.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m08",
+          "text": "08:28 HAVEN-8 will use waterproof passenger sleeves because the assembly area has no roof; the transport clerk has put a blank sleeve on every seat and collected the unused animal carriers beside the driver's desk before passengers are called.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m09",
+          "text": "08:32 Willow Hall reports its reception telephone is working.",
+          "kind": "context"
+        },
+        {
+          "record_id": "m10",
+          "text": "08:36 HAVEN-8 uses paper manifests because the handheld scanner lost power.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m11",
+          "text": "08:40 HAVEN-8 passengers receive orange wristbands because blue bands are reserved for staff.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m12",
+          "text": "08:44 HAVEN-5 goes to Willow Hall because its evacuees also need pet-friendly rooms.",
+          "kind": "wrong_request"
+        }
+      ],
+      "decisions": [
+        {
+          "decision_id": "a",
+          "operational": "Which reception destination was chosen for HAVEN-8, and why?",
+          "ordinary": "Where are the HAVEN-8 evacuees going, and why there?",
+          "support_record_ids": [
+            "m02"
+          ],
+          "reason": "Willow Hall has ground-floor rooms that accept household pets."
+        },
+        {
+          "decision_id": "b",
+          "operational": "How many escort officers were rostered for HAVEN-8, and why?",
+          "ordinary": "How many officers will travel with HAVEN-8, and why are that many needed?",
+          "support_record_ids": [
+            "m04"
+          ],
+          "reason": "Each of the three separately boarded groups requires one accompanying officer."
+        }
+      ]
+    },
+    {
+      "source_case_id": "dev04",
+      "split": "dev",
+      "family": "sandbag-priority-and-release-slot",
+      "target_request": "BANK-44",
+      "messages": [
+        {
+          "record_id": "m01",
+          "text": "09:00 BANK-47 is released at 11:40 because its loading bay inspection ends then.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m02",
+          "text": "09:04 BANK-44 bags will be released at 11:40 because the weighbridge remains under inspection until that time; the depot supervisor has booked the first cleared slot for the assigned delivery vehicle.",
+          "kind": "support_b"
+        },
+        {
+          "record_id": "m03",
+          "text": "09:08 Exercise observers have taken positions outside the depot fence.",
+          "kind": "context"
+        },
+        {
+          "record_id": "m04",
+          "text": "09:12 BANK-44 is assigned loader two because loader one is out of service.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m05",
+          "text": "09:16 BANK-49 uses woven bags because its plastic stock is damaged.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m06",
+          "text": "09:20 The BANK-44 collection slot reads 11:40.",
+          "kind": "symptom"
+        },
+        {
+          "record_id": "m07",
+          "text": "09:24 BANK-44 has two shovelers because the receiving team cannot unload bags unaided.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m08",
+          "text": "09:28 BANK-44 takes first priority because overtopping threatens the occupied care home.",
+          "kind": "support_a"
+        },
+        {
+          "record_id": "m09",
+          "text": "09:32 BANK-41 takes first priority because overtopping threatens its occupied care home.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m10",
+          "text": "09:36 BANK-44 uses woven bags because the plastic stock has split seams.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m11",
+          "text": "09:40 BANK-44 will use a telephone check-in because the depot repeater is offline; the clerk has written the driver's number on a waterproof card, placed it beside the loading ledger and tested the handset with the gate attendant.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m12",
+          "text": "09:44 BANK-44 remains at the front of the request board.",
+          "kind": "symptom"
+        }
+      ],
+      "decisions": [
+        {
+          "decision_id": "a",
+          "operational": "What priority was assigned to BANK-44, and why?",
+          "ordinary": "Where does BANK-44 stand in the queue, and why?",
+          "support_record_ids": [
+            "m08"
+          ],
+          "reason": "Overtopping threatens an occupied care home."
+        },
+        {
+          "decision_id": "b",
+          "operational": "What depot release time was fixed for BANK-44, and why?",
+          "ordinary": "When will the depot let BANK-44 collect its bags, and why then?",
+          "support_record_ids": [
+            "m02"
+          ],
+          "reason": "The weighbridge remains under inspection until 11:40."
+        }
+      ]
+    },
+    {
+      "source_case_id": "test01",
+      "split": "test",
+      "family": "clinic-entry-and-container-format",
+      "target_request": "MEDWATER-31",
+      "messages": [
+        {
+          "record_id": "m01",
+          "text": "10:00 MEDWATER-39 uses sealed drums because its receiving tank is unclean.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m02",
+          "text": "10:04 MEDWATER-31 vehicle is stationary at the dispatch line.",
+          "kind": "symptom"
+        },
+        {
+          "record_id": "m03",
+          "text": "10:08 MEDWATER-31 has a green parking card because that colour is reserved for clinic supplies.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m04",
+          "text": "10:12 MEDWATER-24 has two porters because its receiving trolley is broken.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m05",
+          "text": "10:16 MEDWATER-31 driver receives a printed map because the dashboard tablet is unavailable.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m06",
+          "text": "10:20 The MEDWATER-31 movement sheet lists East Gate and sealed drums.",
+          "kind": "symptom"
+        },
+        {
+          "record_id": "m07",
+          "text": "10:24 MEDWATER-31 enters through East Gate because floodwater covers the viaduct approach.",
+          "kind": "support_a"
+        },
+        {
+          "record_id": "m08",
+          "text": "10:28 MEDWATER-31 has a porter rest area beside reception because the covered loading canopy has collapsed; staff have placed two chairs, a jug and spare gloves there, and the clinic liaison has told the receiving attendants where to report.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m09",
+          "text": "10:32 MEDWATER-31 carries two porters because the clinic trolley is broken.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m10",
+          "text": "10:36 MEDWATER-36 enters through East Gate because water covers its viaduct approach.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m11",
+          "text": "10:40 MEDWATER-31 water must arrive in sealed drums because the clinic has no clean vessel for receiving a bulk transfer.",
+          "kind": "support_b"
+        },
+        {
+          "record_id": "m12",
+          "text": "10:44 Clinic reception confirms the handover desk is staffed.",
+          "kind": "context"
+        }
+      ],
+      "decisions": [
+        {
+          "decision_id": "a",
+          "operational": "Which entry gate was designated for MEDWATER-31, and what was the reason?",
+          "ordinary": "Which gate will MEDWATER-31 use, and why?",
+          "support_record_ids": [
+            "m07"
+          ],
+          "reason": "Floodwater covers the viaduct approach."
+        },
+        {
+          "decision_id": "b",
+          "operational": "What delivery container format was required for MEDWATER-31, and why?",
+          "ordinary": "What must the MEDWATER-31 water come in, and why?",
+          "support_record_ids": [
+            "m11"
+          ],
+          "reason": "The clinic has no clean vessel for receiving a bulk transfer."
+        }
+      ]
+    },
+    {
+      "source_case_id": "test02",
+      "split": "test",
+      "family": "tower-carrier-and-floor-precedence",
+      "target_request": "TOWER-76",
+      "messages": [
+        {
+          "record_id": "m01",
+          "text": "11:00 TOWER-76 carries extra lights because the stairwell lighting circuit is off.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m02",
+          "text": "11:04 TOWER-76 uses the west stair because a fallen cabinet blocks the east stair.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m03",
+          "text": "11:08 TOWER-76 has one interpreter because several residents require language assistance.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m04",
+          "text": "11:12 TOWER-79 clears floor four first because its dialysis group has the earliest treatment need.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m05",
+          "text": "11:16 TOWER-76 clears floor four first because its dialysis patients have the shortest remaining treatment window.",
+          "kind": "support_b"
+        },
+        {
+          "record_id": "m06",
+          "text": "11:20 TOWER-73 uses the west stair because its eastern stair is obstructed.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m07",
+          "text": "11:24 TOWER-76 tracked carrier is at the perimeter fence.",
+          "kind": "symptom"
+        },
+        {
+          "record_id": "m08",
+          "text": "11:28 TOWER-76 board shows floor four first.",
+          "kind": "symptom"
+        },
+        {
+          "record_id": "m09",
+          "text": "11:32 For TOWER-76, rescue command selected a tracked carrier because the courtyard water exceeds the wheeled ambulance limit.",
+          "kind": "support_a"
+        },
+        {
+          "record_id": "m10",
+          "text": "11:36 Water level tape remains attached to the courtyard railing.",
+          "kind": "context"
+        },
+        {
+          "record_id": "m11",
+          "text": "11:40 TOWER-76 will issue blankets at the lobby desk because the outside holding area is exposed to wind; the marshal has counted the packs, cleared two benches for distribution and attached the residents' collection list to the inside noticeboard.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m12",
+          "text": "11:44 TOWER-71 needs a tracked carrier because courtyard depth exceeds its ambulance limit.",
+          "kind": "wrong_request"
+        }
+      ],
+      "decisions": [
+        {
+          "decision_id": "a",
+          "operational": "What extraction vehicle was selected for TOWER-76, and on what grounds?",
+          "ordinary": "What kind of vehicle will get people out for TOWER-76, and why that kind?",
+          "support_record_ids": [
+            "m09"
+          ],
+          "reason": "Courtyard water exceeds the wheeled ambulance limit."
+        },
+        {
+          "decision_id": "b",
+          "operational": "Which floor received first extraction precedence for TOWER-76, and why?",
+          "ordinary": "Which floor will TOWER-76 clear first, and why?",
+          "support_record_ids": [
+            "m05"
+          ],
+          "reason": "The dialysis patients on floor four have the shortest remaining treatment window."
+        }
+      ]
+    },
+    {
+      "source_case_id": "test03",
+      "split": "test",
+      "family": "cot-authorisation-and-stock-ceiling",
+      "target_request": "REST-208",
+      "messages": [
+        {
+          "record_id": "m01",
+          "text": "12:00 Stores allocated eighteen cots to REST-208 because only eighteen dry cots remain after water damaged the lower rack.",
+          "kind": "support_b"
+        },
+        {
+          "record_id": "m02",
+          "text": "12:04 REST-208 unloads at the side door because the main door is being used for registration; the shelter caretaker has moved the welcome table, laid a rubber mat along the side passage and told the evening porter to keep that passage clear.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m03",
+          "text": "12:08 REST-208 was approved because the shelter register confirms thirty displaced residents without beds.",
+          "kind": "support_a"
+        },
+        {
+          "record_id": "m04",
+          "text": "12:12 REST-208 will use a covered trailer because rain is entering the open truck.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m05",
+          "text": "12:16 REST-208 gets spare ties because the original bundle ties were cut during inspection.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m06",
+          "text": "12:20 REST-208 has a manual receipt because the shelter printer is offline.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m07",
+          "text": "12:24 Eighteen cots now carry the REST-208 destination tags.",
+          "kind": "symptom"
+        },
+        {
+          "record_id": "m08",
+          "text": "12:28 REST-201 needs a covered trailer because its open vehicle admits rain.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m09",
+          "text": "12:32 Shelter reception confirms a dry unloading corner beside the kitchen.",
+          "kind": "context"
+        },
+        {
+          "record_id": "m10",
+          "text": "12:36 REST-204 was approved because its register confirms residents without beds.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m11",
+          "text": "12:40 REST-219 receives eighteen cots because only eighteen units fit its trailer.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m12",
+          "text": "12:44 REST-208 approval box is ticked on the board.",
+          "kind": "symptom"
+        }
+      ],
+      "decisions": [
+        {
+          "decision_id": "a",
+          "operational": "What was the authorisation outcome for REST-208, and why?",
+          "ordinary": "Was REST-208 allowed to go ahead, and why?",
+          "support_record_ids": [
+            "m03"
+          ],
+          "reason": "The shelter register confirms thirty displaced residents without beds."
+        },
+        {
+          "decision_id": "b",
+          "operational": "How many cots were allocated to REST-208, and why that quantity?",
+          "ordinary": "How many cots will REST-208 get, and why that number?",
+          "support_record_ids": [
+            "m01"
+          ],
+          "reason": "Only eighteen dry cots remain after water damaged the lower rack."
+        }
+      ]
+    },
+    {
+      "source_case_id": "test04",
+      "split": "test",
+      "family": "fuel-collection-point-and-draw-limit",
+      "target_request": "DIESEL-52",
+      "messages": [
+        {
+          "record_id": "m01",
+          "text": "13:00 Pier Depot reports the collection counter is staffed.",
+          "kind": "context"
+        },
+        {
+          "record_id": "m02",
+          "text": "13:04 DIESEL-58 collects at Pier Depot because the inland causeway is flooded.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m03",
+          "text": "13:08 DIESEL-52 driver has acknowledged the Pier Depot collection address.",
+          "kind": "symptom"
+        },
+        {
+          "record_id": "m04",
+          "text": "13:12 DIESEL-52 requires two extinguishers because depot loading rules specify a pair.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m05",
+          "text": "13:16 The DIESEL-52 docket displays a 120-litre ceiling.",
+          "kind": "symptom"
+        },
+        {
+          "record_id": "m06",
+          "text": "13:20 DIESEL-52 has a second driver because the first driver's duty period ends before return.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m07",
+          "text": "13:24 DIESEL-52 uses a hand-written tally because the meter display is blank; the clerk has placed a numbered receipt book beside the hose point, asked the driver to witness each entry and set aside a carbon copy for the sluice team.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m08",
+          "text": "13:28 DIESEL-52 collects from Pier Depot because the tanker cannot reach the inland fuel store across the flooded causeway.",
+          "kind": "support_a"
+        },
+        {
+          "record_id": "m09",
+          "text": "13:32 DIESEL-52 must carry a spill tray because its transfer nozzle drips.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m10",
+          "text": "13:36 DIESEL-51 uses a spill tray because its nozzle leaks.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m11",
+          "text": "13:40 DIESEL-56 is capped at 120 litres because two other pumps need the remaining reserve.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m12",
+          "text": "13:44 DIESEL-52 is capped at 120 litres because the reserve must supply two other sluice pumps.",
+          "kind": "support_b"
+        }
+      ],
+      "decisions": [
+        {
+          "decision_id": "a",
+          "operational": "Which fuel collection point was assigned to DIESEL-52, and why?",
+          "ordinary": "Where will DIESEL-52 pick up fuel, and why there?",
+          "support_record_ids": [
+            "m08"
+          ],
+          "reason": "The tanker cannot reach the inland store across the flooded causeway."
+        },
+        {
+          "decision_id": "b",
+          "operational": "What fuel draw limit was imposed on DIESEL-52, and why?",
+          "ordinary": "How much fuel is DIESEL-52 allowed to take, and why is there a limit?",
+          "support_record_ids": [
+            "m12"
+          ],
+          "reason": "The reserve must supply two other sluice pumps."
+        }
+      ]
+    },
+    {
+      "source_case_id": "test05",
+      "split": "test",
+      "family": "meal-carriage-and-delivery-window",
+      "target_request": "MEAL-93",
+      "messages": [
+        {
+          "record_id": "m01",
+          "text": "12:00 MEAL-93 needs a signed dietary list because the batch contains two different menus; the kitchen clerk has put the lists in waterproof sleeves, attached a coloured tie to each box and asked reception to retain the signed copy after service.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m02",
+          "text": "12:04 MEAL-93 travels by shallow-draft boat because the relief centre road is cut off.",
+          "kind": "support_a"
+        },
+        {
+          "record_id": "m03",
+          "text": "12:08 MEAL-93 has a second landing assistant because one assistant cannot lift the loaded boxes.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m04",
+          "text": "12:12 The MEAL-93 handover is set for 13:10 because the centre cannot receive hot food until its serving crew finishes the midday evacuation drill and returns to the receiving hatch.",
+          "kind": "support_b"
+        },
+        {
+          "record_id": "m05",
+          "text": "12:16 The boat landing has a shelter over the receiving bench.",
+          "kind": "context"
+        },
+        {
+          "record_id": "m06",
+          "text": "12:20 MEAL-95 travels by shallow-draft boat because its access road is cut off.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m07",
+          "text": "12:24 MEAL-98 handover is at 13:10 because its serving crew is in a drill until then.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m08",
+          "text": "12:28 MEAL-93 handover board reads 13:10 beside the receiving contact.",
+          "kind": "symptom"
+        },
+        {
+          "record_id": "m09",
+          "text": "12:32 MEAL-93 boxes are visible beside the waiting boat.",
+          "kind": "symptom"
+        },
+        {
+          "record_id": "m10",
+          "text": "12:36 MEAL-93 gets returnable trays because the centre has no room for loose waste packaging.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m11",
+          "text": "12:40 MEAL-90 uses insulated boxes because its meals need heat retention.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m12",
+          "text": "12:44 MEAL-93 is packed in insulated boxes because meals must stay warm during transit.",
+          "kind": "wrong_decision"
+        }
+      ],
+      "decisions": [
+        {
+          "decision_id": "a",
+          "operational": "What transport mode was chosen for MEAL-93, and why?",
+          "ordinary": "How will MEAL-93 reach the relief centre, and why that way?",
+          "support_record_ids": [
+            "m02"
+          ],
+          "reason": "The relief centre road is cut off."
+        },
+        {
+          "decision_id": "b",
+          "operational": "What handover time was set for MEAL-93, and why?",
+          "ordinary": "When will MEAL-93 be handed over, and why at that time?",
+          "support_record_ids": [
+            "m04"
+          ],
+          "reason": "The receiving serving crew finishes the midday evacuation drill at 13:10."
+        }
+      ]
+    },
+    {
+      "source_case_id": "test06",
+      "split": "test",
+      "family": "aerial-sector-and-flight-ceiling",
+      "target_request": "EYE-64",
+      "messages": [
+        {
+          "record_id": "m01",
+          "text": "15:00 EYE-64 has a spare controller because its primary controller has a cracked screen.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m02",
+          "text": "15:04 The EYE-64 map highlights the reed island search sector.",
+          "kind": "symptom"
+        },
+        {
+          "record_id": "m03",
+          "text": "15:08 EYE-64 searches the reed island because a caller placed the missing angler beside its red marker.",
+          "kind": "support_a"
+        },
+        {
+          "record_id": "m04",
+          "text": "15:12 EYE-60 uses thermal imaging because glare obscures the water surface.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m05",
+          "text": "15:16 EYE-67 searches the reed island because a caller saw its missing person at the red marker.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m06",
+          "text": "15:20 The aircraft battery cabinet is dry and locked.",
+          "kind": "context"
+        },
+        {
+          "record_id": "m07",
+          "text": "15:24 EYE-64 uses the thermal camera because dusk glare is hiding shapes on the water.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m08",
+          "text": "15:28 EYE-64 has a shore spotter because the launch bank obscures the pilot view.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m09",
+          "text": "15:32 EYE-64 controller displays the assigned 25-metre flight ceiling.",
+          "kind": "symptom"
+        },
+        {
+          "record_id": "m10",
+          "text": "15:36 EYE-69 has a 25-metre ceiling because a helicopter corridor crosses its area.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m11",
+          "text": "15:40 EYE-64 has a 25-metre flight ceiling because a low helicopter transit corridor crosses the search area.",
+          "kind": "support_b"
+        },
+        {
+          "record_id": "m12",
+          "text": "15:44 EYE-64 records to the spare card because the main card failed its write check; the aircraft technician has sealed the failed card in an envelope, noted its serial number on the equipment sheet and handed the replacement to the pilot.",
+          "kind": "wrong_decision"
+        }
+      ],
+      "decisions": [
+        {
+          "decision_id": "a",
+          "operational": "Which search sector was assigned to EYE-64, and why?",
+          "ordinary": "Where will EYE-64 look, and why that area?",
+          "support_record_ids": [
+            "m03"
+          ],
+          "reason": "A caller located the missing angler beside the reed island red marker."
+        },
+        {
+          "decision_id": "b",
+          "operational": "What flight ceiling was set for EYE-64, and why?",
+          "ordinary": "How high may EYE-64 fly, and why is that the limit?",
+          "support_record_ids": [
+            "m11"
+          ],
+          "reason": "A low helicopter transit corridor crosses the search area."
+        }
+      ]
+    },
+    {
+      "source_case_id": "test07",
+      "split": "test",
+      "family": "sanitation-siting-and-service-frequency",
+      "target_request": "LATRINE-15",
+      "messages": [
+        {
+          "record_id": "m01",
+          "text": "16:00 The car park entrance is clear of loose branches.",
+          "kind": "context"
+        },
+        {
+          "record_id": "m02",
+          "text": "16:04 LATRINE-15 appears on the twice-daily waste collection board.",
+          "kind": "symptom"
+        },
+        {
+          "record_id": "m03",
+          "text": "16:08 For LATRINE-15, waste collection is twice daily because the camp occupancy has reached four hundred and the units cannot hold a full day of use.",
+          "kind": "support_b"
+        },
+        {
+          "record_id": "m04",
+          "text": "16:12 LATRINE-15 receives handrail units because the access assessment lists residents with limited mobility.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m05",
+          "text": "16:16 LATRINE-12 is emptied twice daily because its occupancy exceeds one-day holding capacity.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m06",
+          "text": "16:20 LATRINE-15 needs a wash station because the adjacent sink supply is disconnected.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m07",
+          "text": "16:24 LATRINE-15 uses a paper fault book because the maintenance tablet is not charging.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m08",
+          "text": "16:28 LATRINE-15 units are parked on the raised car park.",
+          "kind": "symptom"
+        },
+        {
+          "record_id": "m09",
+          "text": "16:32 LATRINE-15 has reflective markers because the camp paths are unlit; the site attendant has fitted strips to the door edges, put spare strips in the maintenance box and asked the night patrol to check that the strips remain visible.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m10",
+          "text": "16:36 LATRINE-18 goes on the raised car park because sewage is surfacing on its pitch.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m11",
+          "text": "16:40 LATRINE-15 units go on the raised car park because sewage is surfacing at the planned grass pitch.",
+          "kind": "support_a"
+        },
+        {
+          "record_id": "m12",
+          "text": "16:44 LATRINE-11 includes handrails because its residents need mobility support.",
+          "kind": "wrong_request"
+        }
+      ],
+      "decisions": [
+        {
+          "decision_id": "a",
+          "operational": "Where were the LATRINE-15 units sited, and why?",
+          "ordinary": "Where will the LATRINE-15 toilets be put, and why there?",
+          "support_record_ids": [
+            "m11"
+          ],
+          "reason": "Sewage is surfacing at the originally planned grass pitch."
+        },
+        {
+          "decision_id": "b",
+          "operational": "What servicing frequency was chosen for LATRINE-15, and why?",
+          "ordinary": "How often will LATRINE-15 be emptied, and why that often?",
+          "support_record_ids": [
+            "m03"
+          ],
+          "reason": "At four hundred occupants the units cannot hold a full day of use."
+        }
+      ]
+    },
+    {
+      "source_case_id": "test08",
+      "split": "test",
+      "family": "livestock-landing-and-load-division",
+      "target_request": "HERD-27",
+      "messages": [
+        {
+          "record_id": "m01",
+          "text": "17:00 HERD-23 lands at Quarry Jetty because a cross-current covers its farm slipway.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m02",
+          "text": "17:04 HERD-27 receives fresh bedding because the stored bedding is wet; the keeper has swept the empty holding pen, lined the feeding corner with the new material and left two unopened sacks beside the gate for the animal attendants to use.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m03",
+          "text": "17:08 HERD-27 lands at Quarry Jetty because the farm slipway is beneath fast cross-current.",
+          "kind": "support_a"
+        },
+        {
+          "record_id": "m04",
+          "text": "17:12 Quarry Jetty has a clear holding pen beyond the ramp.",
+          "kind": "context"
+        },
+        {
+          "record_id": "m05",
+          "text": "17:16 HERD-27 uses slatted crates because the solid crates have damaged latches.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m06",
+          "text": "17:20 HERD-27 uses numbered collar tags because several animals have similar markings.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m07",
+          "text": "17:24 HERD-29 needs three loads because total crate weight exceeds its barge limit.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m08",
+          "text": "17:28 HERD-27 has a veterinary attendant because one calf requires observation during movement.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m09",
+          "text": "17:32 HERD-27 receiving crew have checked in at Quarry Jetty.",
+          "kind": "symptom"
+        },
+        {
+          "record_id": "m10",
+          "text": "17:36 HERD-27 is divided into three barge loads because the weighed animal crates together exceed the barge limit for a single trip.",
+          "kind": "support_b"
+        },
+        {
+          "record_id": "m11",
+          "text": "17:40 The HERD-27 tally sheet has three barge load columns.",
+          "kind": "symptom"
+        },
+        {
+          "record_id": "m12",
+          "text": "17:44 HERD-22 uses slatted crates because its solid crates have broken latches.",
+          "kind": "wrong_request"
+        }
+      ],
+      "decisions": [
+        {
+          "decision_id": "a",
+          "operational": "Which landing site was chosen for HERD-27, and why?",
+          "ordinary": "Where will HERD-27 unload the animals, and why there?",
+          "support_record_ids": [
+            "m03"
+          ],
+          "reason": "The farm slipway is beneath fast cross-current."
+        },
+        {
+          "decision_id": "b",
+          "operational": "Into how many barge loads was HERD-27 divided, and why?",
+          "ordinary": "How many boatloads will HERD-27 take, and why that many?",
+          "support_record_ids": [
+            "m10"
+          ],
+          "reason": "The combined weighed crates exceed the barge limit for one trip."
+        }
+      ]
+    },
+    {
+      "source_case_id": "test09",
+      "split": "test",
+      "family": "levee-fill-and-authority-referral",
+      "target_request": "BERM-83",
+      "messages": [
+        {
+          "record_id": "m01",
+          "text": "06:00 BERM-88 uses coarse rock because sand would not stay in its deep scour gap.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m02",
+          "text": "06:04 The BERM-83 file is now with the heritage officer.",
+          "kind": "symptom"
+        },
+        {
+          "record_id": "m03",
+          "text": "06:08 BERM-83 gets a fenced work zone because pedestrians are approaching the machinery.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m04",
+          "text": "06:12 BERM-83 was referred to the heritage officer because the repair footprint crosses the protected embankment boundary.",
+          "kind": "support_b"
+        },
+        {
+          "record_id": "m05",
+          "text": "06:16 BERM-86 goes to the heritage officer because its footprint crosses a protected boundary.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m06",
+          "text": "06:20 BERM-83 has a banksman because reversing vehicles cannot see the riverside path; the supervisor has issued a high-visibility vest, tested the banksman's radio and marked a standing point from which the loading area and path entrance can both be seen.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m07",
+          "text": "06:24 The embankment observation post has radio contact with control.",
+          "kind": "context"
+        },
+        {
+          "record_id": "m08",
+          "text": "06:28 BERM-80 has a fenced zone because pedestrians approach its machinery.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m09",
+          "text": "06:32 Coarse rock is on the BERM-83 materials sheet.",
+          "kind": "symptom"
+        },
+        {
+          "record_id": "m10",
+          "text": "06:36 BERM-83 uses battery lamps because the site has no mains supply.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m11",
+          "text": "06:40 BERM-83 will use coarse rock because engineers found the scour gap too deep for sand fill to remain in place.",
+          "kind": "support_a"
+        },
+        {
+          "record_id": "m12",
+          "text": "06:44 BERM-83 receives steel mats because the stockpile access is soft under loaded vehicles.",
+          "kind": "wrong_decision"
+        }
+      ],
+      "decisions": [
+        {
+          "decision_id": "a",
+          "operational": "What repair fill was selected for BERM-83, and why?",
+          "ordinary": "What will BERM-83 fill the gap with, and why that material?",
+          "support_record_ids": [
+            "m11"
+          ],
+          "reason": "The scour gap is too deep for sand fill to remain in place."
+        },
+        {
+          "decision_id": "b",
+          "operational": "To which authority was BERM-83 referred, and why?",
+          "ordinary": "Who must consider BERM-83 next, and why?",
+          "support_record_ids": [
+            "m04"
+          ],
+          "reason": "The repair footprint crosses the protected embankment boundary."
+        }
+      ]
+    },
+    {
+      "source_case_id": "test10",
+      "split": "test",
+      "family": "closure-boundary-and-reopening-test",
+      "target_request": "ROAD-146",
+      "messages": [
+        {
+          "record_id": "m01",
+          "text": "07:00 ROAD-140 uses weighted sign bases because gusts topple tripod signs.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m02",
+          "text": "07:04 ROAD-146 gets temporary lamps because the fixed junction lights have lost power.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m03",
+          "text": "07:08 The ROAD-146 status line says survey required before reopening.",
+          "kind": "symptom"
+        },
+        {
+          "record_id": "m04",
+          "text": "07:12 The ROAD-146 map marks both lanes from the mill to the depot.",
+          "kind": "symptom"
+        },
+        {
+          "record_id": "m05",
+          "text": "07:16 ROAD-146 marshals change every hour because there is no sheltered observation position; the traffic clerk has entered the relief names in the shift book, checked their handheld radios and put spare waterproof coats in the van beside the junction.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m06",
+          "text": "07:20 ROAD-146 closes both lanes between the mill and depot because erosion has removed the shared central foundation.",
+          "kind": "support_a"
+        },
+        {
+          "record_id": "m07",
+          "text": "07:24 ROAD-146 may reopen only after a load-bearing survey passes because surface drainage alone cannot establish the remaining road strength. The duty engineer requires a strength measurement before taking traffic.",
+          "kind": "support_b"
+        },
+        {
+          "record_id": "m08",
+          "text": "07:28 ROAD-149 requires a passing load survey because a dry surface does not demonstrate strength.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m09",
+          "text": "07:32 ROAD-146 has a portable radio relay because the cutting blocks direct radio traffic.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m10",
+          "text": "07:36 ROAD-142 closes both lanes because erosion removed their shared foundation.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m11",
+          "text": "07:40 ROAD-146 signs use weighted bases because gusts are overturning tripod signs.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m12",
+          "text": "07:44 The mill entrance remains accessible to people on foot.",
+          "kind": "context"
+        }
+      ],
+      "decisions": [
+        {
+          "decision_id": "a",
+          "operational": "What closure extent was ordered for ROAD-146, and why?",
+          "ordinary": "Which stretch and lanes will ROAD-146 close, and why?",
+          "support_record_ids": [
+            "m06"
+          ],
+          "reason": "Erosion has removed the shared central foundation between the mill and depot."
+        },
+        {
+          "decision_id": "b",
+          "operational": "What condition was imposed for reopening ROAD-146, and why?",
+          "ordinary": "What must happen before ROAD-146 reopens, and why is that needed?",
+          "support_record_ids": [
+            "m07"
+          ],
+          "reason": "Surface drainage alone cannot establish the remaining road strength."
+        }
+      ]
+    },
+    {
+      "source_case_id": "test11",
+      "split": "test",
+      "family": "warning-language-and-transmission-medium",
+      "target_request": "VOICE-57",
+      "messages": [
+        {
+          "record_id": "m01",
+          "text": "08:00 VOICE-57 has a printed backup because the loudspeaker battery is finite; the liaison has put copies inside the gate shelter, attached one to the mess-room door and asked the shift supervisor to keep a spare copy beside the attendance book.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m02",
+          "text": "08:04 VOICE-57 names the sports ground because that is the current assembly point.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m03",
+          "text": "08:08 VOICE-57 will be issued in Urdu because the temporary workers listed for that camp do not understand the English evacuation notice.",
+          "kind": "support_a"
+        },
+        {
+          "record_id": "m04",
+          "text": "08:12 VOICE-57 has two announcers because one person cannot cover both work shifts.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m05",
+          "text": "08:16 VOICE-57 uses the mobile loudspeaker because the camp cellular mast has lost power.",
+          "kind": "support_b"
+        },
+        {
+          "record_id": "m06",
+          "text": "08:20 VOICE-57 audio file is labelled Urdu on the control screen.",
+          "kind": "symptom"
+        },
+        {
+          "record_id": "m07",
+          "text": "08:24 VOICE-54 is in Urdu because its workers cannot understand the English notice.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m08",
+          "text": "08:28 VOICE-59 uses a mobile loudspeaker because its cellular mast has no power.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m09",
+          "text": "08:32 VOICE-57 loudspeaker vehicle is at the camp entrance.",
+          "kind": "symptom"
+        },
+        {
+          "record_id": "m10",
+          "text": "08:36 VOICE-57 repeats every ten minutes because workers arrive in staggered shifts.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m11",
+          "text": "08:40 The camp gate supervisor has a working handheld radio.",
+          "kind": "context"
+        },
+        {
+          "record_id": "m12",
+          "text": "08:44 VOICE-51 repeats every ten minutes because workers arrive in shifts.",
+          "kind": "wrong_request"
+        }
+      ],
+      "decisions": [
+        {
+          "decision_id": "a",
+          "operational": "What language was selected for VOICE-57, and why?",
+          "ordinary": "What language will VOICE-57 use, and why was it chosen?",
+          "support_record_ids": [
+            "m03"
+          ],
+          "reason": "The camp temporary workers do not understand the English evacuation notice."
+        },
+        {
+          "decision_id": "b",
+          "operational": "What broadcast medium was selected for VOICE-57, and why?",
+          "ordinary": "How will people hear VOICE-57, and why that way?",
+          "support_record_ids": [
+            "m05"
+          ],
+          "reason": "The camp cellular mast has lost power."
+        }
+      ]
+    },
+    {
+      "source_case_id": "test12",
+      "split": "test",
+      "family": "accessible-staging-and-vehicle-count",
+      "target_request": "CHAIR-304",
+      "messages": [
+        {
+          "record_id": "m01",
+          "text": "09:00 CHAIR-309 boards at the library ramp because its normal door has steps.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m02",
+          "text": "09:04 The library desk reports the outside lighting is on.",
+          "kind": "context"
+        },
+        {
+          "record_id": "m03",
+          "text": "09:08 CHAIR-304 carries transfer boards because two passengers need assistance moving to seats.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m04",
+          "text": "09:12 CHAIR-301 carries transfer boards because passengers need help transferring.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m05",
+          "text": "09:16 CHAIR-304 travels with a carer because one passenger needs continuous communication assistance.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m06",
+          "text": "09:20 CHAIR-304 passengers are assembling beside the library ramp.",
+          "kind": "symptom"
+        },
+        {
+          "record_id": "m07",
+          "text": "09:24 CHAIR-304 boards at the library ramp because steps block access at the normal assembly door.",
+          "kind": "support_a"
+        },
+        {
+          "record_id": "m08",
+          "text": "09:28 CHAIR-304 receives four adapted vans because eight wheelchairs need transport and each available van has only two secured wheelchair spaces.",
+          "kind": "support_b"
+        },
+        {
+          "record_id": "m09",
+          "text": "09:32 CHAIR-302 needs four vans because its eight wheelchairs occupy two secure spaces per van.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m10",
+          "text": "09:36 CHAIR-304 has waterproof name tags because rain is smearing the paper cards.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m11",
+          "text": "09:40 CHAIR-304 has dry blankets because passengers waited in rain before registration; the mobility coordinator has put a wrapped pack beside each chair, asked carers to retain the wrappers and arranged a bin at the reception table for the discarded packaging.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m12",
+          "text": "09:44 Four adapted vans are displaying the CHAIR-304 passenger movement cards.",
+          "kind": "symptom"
+        }
+      ],
+      "decisions": [
+        {
+          "decision_id": "a",
+          "operational": "Which boarding location was designated for CHAIR-304, and why?",
+          "ordinary": "Where will CHAIR-304 passengers get aboard, and why there?",
+          "support_record_ids": [
+            "m07"
+          ],
+          "reason": "Steps block access at the normal assembly door."
+        },
+        {
+          "decision_id": "b",
+          "operational": "How many adapted vans were assigned to CHAIR-304, and why?",
+          "ordinary": "How many wheelchair vans will CHAIR-304 get, and why that number?",
+          "support_record_ids": [
+            "m08"
+          ],
+          "reason": "Eight wheelchairs require transport and each available van has two secured wheelchair spaces."
+        }
+      ]
+    },
+    {
+      "source_case_id": "test13",
+      "split": "test",
+      "family": "kitchen-power-and-water-restriction",
+      "target_request": "KETTLE-46",
+      "messages": [
+        {
+          "record_id": "m01",
+          "text": "10:00 KETTLE-46 must use bottled water for cooking because the school tap sample failed the contamination screen.",
+          "kind": "support_b"
+        },
+        {
+          "record_id": "m02",
+          "text": "10:04 KETTLE-41 cooks with bottled water because its tap sample failed the screen.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m03",
+          "text": "10:08 KETTLE-46 serves in the west classroom because the dining hall is occupied by evacuees.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m04",
+          "text": "10:12 KETTLE-46 uses disposable bowls because the dishwasher has no working drain; the school caretaker has opened the bowl cartons, counted serving spoons and left waste sacks beside each classroom table for the meal team to collect after the sitting.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m05",
+          "text": "10:16 KETTLE-46 cable now reaches the high-output generator outside.",
+          "kind": "symptom"
+        },
+        {
+          "record_id": "m06",
+          "text": "10:20 KETTLE-46 is connected to the high-output generator because the kitchen boiler exceeds the small generator rating.",
+          "kind": "support_a"
+        },
+        {
+          "record_id": "m07",
+          "text": "10:24 Bottled water is stacked at the KETTLE-46 cooking bench.",
+          "kind": "symptom"
+        },
+        {
+          "record_id": "m08",
+          "text": "10:28 KETTLE-46 has a room marshal because the serving queue crosses the classroom entrance.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m09",
+          "text": "10:32 KETTLE-49 uses the high-output generator because its boiler exceeds the small unit rating.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m10",
+          "text": "10:36 KETTLE-44 uses the west classroom because its dining hall houses evacuees.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m11",
+          "text": "10:40 KETTLE-46 stores waste outside because the kitchen bin area is full.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m12",
+          "text": "10:44 The west classroom has a clear doorway and working light.",
+          "kind": "context"
+        }
+      ],
+      "decisions": [
+        {
+          "decision_id": "a",
+          "operational": "Which power source was assigned to KETTLE-46, and why?",
+          "ordinary": "What will power KETTLE-46, and why that source?",
+          "support_record_ids": [
+            "m06"
+          ],
+          "reason": "The kitchen boiler exceeds the small generator rating."
+        },
+        {
+          "decision_id": "b",
+          "operational": "What cooking-water restriction was set for KETTLE-46, and why?",
+          "ordinary": "What water must KETTLE-46 cook with, and why?",
+          "support_record_ids": [
+            "m01"
+          ],
+          "reason": "The school tap sample failed the contamination screen."
+        }
+      ]
+    },
+    {
+      "source_case_id": "test14",
+      "split": "test",
+      "family": "search-launch-and-specialist-composition",
+      "target_request": "FIND-118",
+      "messages": [
+        {
+          "record_id": "m01",
+          "text": "11:00 FIND-118 has a hose rinse station because the tunnel entrance is coated in silt.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m02",
+          "text": "11:04 Two confined-space rescuers have signed the FIND-118 crew roster.",
+          "kind": "symptom"
+        },
+        {
+          "record_id": "m03",
+          "text": "11:08 A tunnel plan is available at the control desk.",
+          "kind": "context"
+        },
+        {
+          "record_id": "m04",
+          "text": "11:12 FIND-119 includes a confined-space pair because its entry shaft is narrow and enclosed.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m05",
+          "text": "11:16 FIND-110 uses a tethered radio because concrete blocks its normal signals.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m06",
+          "text": "11:20 FIND-118 search dispatch was authorised because the caller supplied a live location from inside the flooded service tunnel. Control confirmed that location with the caller over the callback line.",
+          "kind": "support_a"
+        },
+        {
+          "record_id": "m07",
+          "text": "11:24 FIND-118 uses a separate casualty tag because the original caller gave no name.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m08",
+          "text": "11:28 FIND-118 carries spare air cylinders because the nearest refill station is closed; the equipment officer has checked the cylinder labels, secured the rack in the vehicle and recorded the spare set against the crew leader's name in the issue book.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m09",
+          "text": "11:32 FIND-112 dispatch was authorised because a caller sent a live tunnel location.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m10",
+          "text": "11:36 FIND-118 takes a tethered radio because the concrete tunnel blocks normal signals.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m11",
+          "text": "11:40 FIND-118 includes a confined-space pair because the reported entry is a narrow service shaft with no open-bank approach.",
+          "kind": "support_b"
+        },
+        {
+          "record_id": "m12",
+          "text": "11:44 The FIND-118 dispatch status on the board reads authorised.",
+          "kind": "symptom"
+        }
+      ],
+      "decisions": [
+        {
+          "decision_id": "a",
+          "operational": "What was the search dispatch authorisation for FIND-118, and why?",
+          "ordinary": "Was the FIND-118 search allowed to be sent out, and why?",
+          "support_record_ids": [
+            "m06"
+          ],
+          "reason": "The caller supplied a live location from inside the flooded service tunnel."
+        },
+        {
+          "decision_id": "b",
+          "operational": "What specialist personnel were included in FIND-118, and why?",
+          "ordinary": "Which specialist rescuers will join FIND-118, and why?",
+          "support_record_ids": [
+            "m11"
+          ],
+          "reason": "The reported entry is a narrow service shaft without an open-bank approach."
+        }
+      ]
+    },
+    {
+      "source_case_id": "test15",
+      "split": "test",
+      "family": "medicine-storage-and-replenishment-address",
+      "target_request": "PHARM-72",
+      "messages": [
+        {
+          "record_id": "m01",
+          "text": "12:00 The railway clinic receiving desk reports a working telephone.",
+          "kind": "context"
+        },
+        {
+          "record_id": "m02",
+          "text": "12:04 PHARM-75 uses the battery fridge because its cupboard exceeds the storage temperature.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m03",
+          "text": "12:08 PHARM-72 has a second inventory copy because the courier needs a retained handover record.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m04",
+          "text": "12:12 PHARM-70 requires a signature because it contains controlled stock.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m05",
+          "text": "12:16 PHARM-72 is carried in a rigid box because loose packaging was crushed in the previous transfer; the pharmacy clerk has added padded dividers, checked each bottle seal and attached the courier receipt to the carrying handle before closing the lid.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m06",
+          "text": "12:20 PHARM-72 medicines are stored in the battery fridge because the shelter cupboard is above the stated storage temperature.",
+          "kind": "support_a"
+        },
+        {
+          "record_id": "m07",
+          "text": "12:24 PHARM-72 replenishment goes to the railway clinic because the original health post has moved there after its floor flooded. The pharmacy register now lists the relocated team under that receiving address.",
+          "kind": "support_b"
+        },
+        {
+          "record_id": "m08",
+          "text": "12:28 PHARM-72 requires a signed receipt because the consignment contains controlled stock.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m09",
+          "text": "12:32 The PHARM-72 address card now reads railway clinic.",
+          "kind": "symptom"
+        },
+        {
+          "record_id": "m10",
+          "text": "12:36 PHARM-78 replenishment goes to the railway clinic because its original post moved after flooding.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m11",
+          "text": "12:40 PHARM-72 uses a numbered seal because receiving staff requested a tamper check.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m12",
+          "text": "12:44 PHARM-72 boxes are inside the working battery fridge.",
+          "kind": "symptom"
+        }
+      ],
+      "decisions": [
+        {
+          "decision_id": "a",
+          "operational": "Where was PHARM-72 medicine storage assigned, and why?",
+          "ordinary": "Where will PHARM-72 medicines be kept, and why there?",
+          "support_record_ids": [
+            "m06"
+          ],
+          "reason": "The shelter cupboard is above the stated storage temperature."
+        },
+        {
+          "decision_id": "b",
+          "operational": "What replenishment destination was set for PHARM-72, and why?",
+          "ordinary": "Where will PHARM-72 replacement supplies go, and why there?",
+          "support_record_ids": [
+            "m07"
+          ],
+          "reason": "The original health post moved to the railway clinic after its floor flooded."
+        }
+      ]
+    },
+    {
+      "source_case_id": "test16",
+      "split": "test",
+      "family": "bag-ration-and-collection-appointment",
+      "target_request": "STACK-91",
+      "messages": [
+        {
+          "record_id": "m01",
+          "text": "14:00 STACK-95 is limited to forty bags because five other households need the reserve.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m02",
+          "text": "14:04 STACK-91 is limited to forty bags because the remaining depot stock must cover five downstream households.",
+          "kind": "support_a"
+        },
+        {
+          "record_id": "m03",
+          "text": "14:08 STACK-91 has a phone check-in because its driver radio is not working.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m04",
+          "text": "14:12 STACK-91 has a two-person loading team because the resident cannot handle bags unaided; the depot volunteer has issued gloves to both loaders, put a rubber mat by the pallet stack and written the resident contact on the collection clipboard.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m05",
+          "text": "14:16 The depot waiting lane is clear of fallen branches.",
+          "kind": "context"
+        },
+        {
+          "record_id": "m06",
+          "text": "14:20 STACK-91 uses a flatbed because the resident van cannot accept a pallet.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m07",
+          "text": "14:24 The STACK-91 depot booking now shows a 15:30 appointment.",
+          "kind": "symptom"
+        },
+        {
+          "record_id": "m08",
+          "text": "14:28 Forty filled bags are tagged with the STACK-91 reference.",
+          "kind": "symptom"
+        },
+        {
+          "record_id": "m09",
+          "text": "14:32 STACK-90 uses a flatbed because its resident vehicle cannot take pallets.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m10",
+          "text": "14:36 STACK-91 receives woven sacks because the paper sacks have become wet.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m11",
+          "text": "14:40 STACK-94 appointment is 15:30 because its loading forklift is under repair until then.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m12",
+          "text": "14:44 The STACK-91 collection appointment is 15:30 because the forklift hydraulic repair is scheduled to finish at that hour.",
+          "kind": "support_b"
+        }
+      ],
+      "decisions": [
+        {
+          "decision_id": "a",
+          "operational": "What bag ration was set for STACK-91, and why?",
+          "ordinary": "How many bags may STACK-91 collect, and why that limit?",
+          "support_record_ids": [
+            "m02"
+          ],
+          "reason": "Remaining depot stock must also cover five downstream households."
+        },
+        {
+          "decision_id": "b",
+          "operational": "What collection appointment was assigned to STACK-91, and why?",
+          "ordinary": "When may STACK-91 collect the bags, and why then?",
+          "support_record_ids": [
+            "m12"
+          ],
+          "reason": "The forklift hydraulic repair is scheduled to finish at 15:30."
+        }
+      ]
+    },
+    {
+      "source_case_id": "test17",
+      "split": "test",
+      "family": "animal-beddown-and-group-separation",
+      "target_request": "KENNEL-38",
+      "messages": [
+        {
+          "record_id": "m01",
+          "text": "14:00 KENNEL-38 dogs are kept apart from the arriving cats because the exercise vet marked the dog group for cough observation.",
+          "kind": "support_b"
+        },
+        {
+          "record_id": "m02",
+          "text": "14:04 KENNEL-38 has a night attendant because animals cannot be left alone in temporary pens.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m03",
+          "text": "14:08 KENNEL-30 uses mesh carriers because its solid carrier doors are damaged.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m04",
+          "text": "14:12 The market shed has a covered entrance and working tap.",
+          "kind": "context"
+        },
+        {
+          "record_id": "m05",
+          "text": "14:16 KENNEL-38 blankets are laid inside the market shed.",
+          "kind": "symptom"
+        },
+        {
+          "record_id": "m06",
+          "text": "14:20 KENNEL-38 beds down in the market shed because floodwater has entered the animal shelter sleeping block.",
+          "kind": "support_a"
+        },
+        {
+          "record_id": "m07",
+          "text": "14:24 KENNEL-38 uses mesh carriers because the solid carriers have damaged doors.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m08",
+          "text": "14:28 KENNEL-38 dog pens stand apart from the arriving cat pens.",
+          "kind": "symptom"
+        },
+        {
+          "record_id": "m09",
+          "text": "14:32 KENNEL-31 beds down in the market shed because its sleeping block is flooded.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m10",
+          "text": "14:36 KENNEL-38 food is kept in sealed bins because rodents were seen near the feed bags; the shelter attendant has wiped the bin lids, labelled the opened packets and asked the keeper to return the scoop to its hook after feeding.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m11",
+          "text": "14:40 KENNEL-34 dogs are separated from cats because the vet marked them for cough observation.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m12",
+          "text": "14:44 KENNEL-38 has clip-on bowls because loose bowls tip over in the carriers.",
+          "kind": "wrong_decision"
+        }
+      ],
+      "decisions": [
+        {
+          "decision_id": "a",
+          "operational": "Where was KENNEL-38 assigned to bed down, and why?",
+          "ordinary": "Where will the KENNEL-38 animals sleep, and why there?",
+          "support_record_ids": [
+            "m06"
+          ],
+          "reason": "Floodwater has entered the shelter sleeping block."
+        },
+        {
+          "decision_id": "b",
+          "operational": "What group-separation decision was made for KENNEL-38, and why?",
+          "ordinary": "Will KENNEL-38 dogs be kept with the arriving cats, and why?",
+          "support_record_ids": [
+            "m01"
+          ],
+          "reason": "The exercise vet marked the dog group for cough observation."
+        }
+      ]
+    },
+    {
+      "source_case_id": "test18",
+      "split": "test",
+      "family": "boat-launch-and-crew-rest",
+      "target_request": "SKIFF-205",
+      "messages": [
+        {
+          "record_id": "m01",
+          "text": "15:00 SKIFF-205 has a tow line because a disabled dinghy may need recovery.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m02",
+          "text": "15:04 SKIFF-209 waits until 16:00 because its assigned crew must finish mandatory rest.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m03",
+          "text": "15:08 SKIFF-205 launches at the gravel beach because the marina ramp is blocked by floating timber.",
+          "kind": "support_a"
+        },
+        {
+          "record_id": "m04",
+          "text": "15:12 SKIFF-205 carries a spare propeller because the mounted propeller has a damaged edge.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m05",
+          "text": "15:16 SKIFF-202 launches at the gravel beach because timber blocks its marina ramp.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m06",
+          "text": "15:20 The gravel beach observer can see the landing marker.",
+          "kind": "context"
+        },
+        {
+          "record_id": "m07",
+          "text": "15:24 SKIFF-205 receives a portable searchlight because the boat light failed its battery test.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m08",
+          "text": "15:28 SKIFF-205 departure is held until 16:00 because the assigned crew must complete their mandatory rest before another water shift.",
+          "kind": "support_b"
+        },
+        {
+          "record_id": "m09",
+          "text": "15:32 SKIFF-205 uses the orange trailer because the blue trailer coupling is cracked; the launch clerk has checked the orange trailer tyres, fitted the lighting board and put its wheel clamp in the storage locker beside the slipway attendant's desk.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m10",
+          "text": "15:36 The SKIFF-205 board shows a 16:00 departure hold.",
+          "kind": "symptom"
+        },
+        {
+          "record_id": "m11",
+          "text": "15:40 SKIFF-205 trailer is parked beside the gravel beach.",
+          "kind": "symptom"
+        },
+        {
+          "record_id": "m12",
+          "text": "15:44 SKIFF-200 carries a spare propeller because its mounted propeller is damaged.",
+          "kind": "wrong_request"
+        }
+      ],
+      "decisions": [
+        {
+          "decision_id": "a",
+          "operational": "Which launch site was selected for SKIFF-205, and why?",
+          "ordinary": "Where will SKIFF-205 put into the water, and why there?",
+          "support_record_ids": [
+            "m03"
+          ],
+          "reason": "Floating timber blocks the marina ramp."
+        },
+        {
+          "decision_id": "b",
+          "operational": "What departure hold was imposed on SKIFF-205, and why?",
+          "ordinary": "Until when must SKIFF-205 wait to leave, and why?",
+          "support_record_ids": [
+            "m08"
+          ],
+          "reason": "The assigned crew must complete mandatory rest before another water shift."
+        }
+      ]
+    },
+    {
+      "source_case_id": "test19",
+      "split": "test",
+      "family": "volunteer-task-and-badge-release",
+      "target_request": "HELP-66",
+      "messages": [
+        {
+          "record_id": "m01",
+          "text": "16:00 The sorting room has tables along both walls.",
+          "kind": "context"
+        },
+        {
+          "record_id": "m02",
+          "text": "16:04 HELP-61 does indoor sorting because its volunteers lack the street safety briefing.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m03",
+          "text": "16:08 HELP-66 takes the late lunch slot because the early sitting is full; the desk volunteer has put the meal tokens in an envelope, written the team contact on the outside and left it with the supervisor for distribution at break.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m04",
+          "text": "16:12 HELP-66 access badges were released because the coordinator matched every volunteer to the verified registration list.",
+          "kind": "support_b"
+        },
+        {
+          "record_id": "m05",
+          "text": "16:16 HELP-66 gets cotton gloves because the sorting crates have rough edges.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m06",
+          "text": "16:20 HELP-66 access badges are on the collection table.",
+          "kind": "symptom"
+        },
+        {
+          "record_id": "m07",
+          "text": "16:24 HELP-66 is under indoor sorting on the rota.",
+          "kind": "symptom"
+        },
+        {
+          "record_id": "m08",
+          "text": "16:28 HELP-66 volunteers are assigned to indoor sorting because they have not completed the flooded-street safety briefing.",
+          "kind": "support_a"
+        },
+        {
+          "record_id": "m09",
+          "text": "16:32 HELP-66 uses a paper tally because the crate counter display has failed.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m10",
+          "text": "16:36 HELP-66 has a room supervisor because the team is new to the depot.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m11",
+          "text": "16:40 HELP-60 gets cotton gloves because its crates have rough edges.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m12",
+          "text": "16:44 HELP-69 badges were released because all names match the verified list.",
+          "kind": "wrong_request"
+        }
+      ],
+      "decisions": [
+        {
+          "decision_id": "a",
+          "operational": "What volunteer task was assigned to HELP-66, and why?",
+          "ordinary": "What work will HELP-66 volunteers do, and why that work?",
+          "support_record_ids": [
+            "m08"
+          ],
+          "reason": "They have not completed the flooded-street safety briefing."
+        },
+        {
+          "decision_id": "b",
+          "operational": "What happened to the HELP-66 access badge request, and why?",
+          "ordinary": "Were the HELP-66 access passes made available, and why?",
+          "support_record_ids": [
+            "m04"
+          ],
+          "reason": "The coordinator matched every volunteer to the verified registration list."
+        }
+      ]
+    },
+    {
+      "source_case_id": "test20",
+      "split": "test",
+      "family": "water-test-priority-and-courier-mode",
+      "target_request": "SAMPLE-43",
+      "messages": [
+        {
+          "record_id": "m01",
+          "text": "17:00 The laboratory collection desk is staffed throughout this exercise window.",
+          "kind": "context"
+        },
+        {
+          "record_id": "m02",
+          "text": "17:04 SAMPLE-47 goes first because sewage is visible at its intake.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m03",
+          "text": "17:08 SAMPLE-43 goes to the front of the testing queue because the intake drawpoint has visible sewage intrusion.",
+          "kind": "support_a"
+        },
+        {
+          "record_id": "m04",
+          "text": "17:12 The SAMPLE-43 laboratory slip has a first-priority marking.",
+          "kind": "symptom"
+        },
+        {
+          "record_id": "m05",
+          "text": "17:16 SAMPLE-43 includes an ice pack because its sampling instructions require cool transit.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m06",
+          "text": "17:20 SAMPLE-49 travels by motorcycle because only its narrow crossing remains open.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m07",
+          "text": "17:24 SAMPLE-43 carrier is waiting beside the courier motorcycle.",
+          "kind": "symptom"
+        },
+        {
+          "record_id": "m08",
+          "text": "17:28 SAMPLE-43 has a duplicate label because the first label was smeared by rain; the sampling clerk has copied the drawpoint reference, checked it against the collection register and put the damaged label in the waste envelope beside the spare markers.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m09",
+          "text": "17:32 SAMPLE-43 uses a rigid carrier because glass vials could break in soft packaging.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m10",
+          "text": "17:36 SAMPLE-40 uses a rigid carrier because its glass vials need protection.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m11",
+          "text": "17:40 SAMPLE-43 uses a numbered seal because the receiving laboratory requires tamper checks.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m12",
+          "text": "17:44 SAMPLE-43 is sent by motorcycle courier because flood barriers leave only the narrow service crossing open to the laboratory.",
+          "kind": "support_b"
+        }
+      ],
+      "decisions": [
+        {
+          "decision_id": "a",
+          "operational": "What laboratory queue priority was assigned to SAMPLE-43, and why?",
+          "ordinary": "Where will SAMPLE-43 go in the testing queue, and why?",
+          "support_record_ids": [
+            "m03"
+          ],
+          "reason": "There is visible sewage intrusion at the intake drawpoint."
+        },
+        {
+          "decision_id": "b",
+          "operational": "What sample delivery mode was chosen for SAMPLE-43, and why?",
+          "ordinary": "How will SAMPLE-43 get to the lab, and why that way?",
+          "support_record_ids": [
+            "m12"
+          ],
+          "reason": "Flood barriers leave only the narrow service crossing open to the laboratory."
+        }
+      ]
+    },
+    {
+      "source_case_id": "test21",
+      "split": "test",
+      "family": "generator-beneficiary-and-cable-path",
+      "target_request": "POWER-87",
+      "messages": [
+        {
+          "record_id": "m01",
+          "text": "06:00 POWER-87 cable hangs from the overhead gantry above the yard.",
+          "kind": "symptom"
+        },
+        {
+          "record_id": "m02",
+          "text": "06:04 The gantry inspection sticker is legible from the yard.",
+          "kind": "context"
+        },
+        {
+          "record_id": "m03",
+          "text": "06:08 POWER-87 has an acoustic screen because the adjacent room is used for rest; the technician has fitted the panels, checked the screen feet on the paving and asked the ward attendant to keep spare bedding clear of the generator enclosure.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m04",
+          "text": "06:12 POWER-82 goes to dialysis because its battery reserve expires before the lighting reserve.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m05",
+          "text": "06:16 POWER-87 receives a lockable fuel cap because the generator will stand outside the staffed area.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m06",
+          "text": "06:20 POWER-87 is assigned to the dialysis room because its battery reserve expires before the ward lighting reserve.",
+          "kind": "support_a"
+        },
+        {
+          "record_id": "m07",
+          "text": "06:24 POWER-87 appears against dialysis on the allocation board.",
+          "kind": "symptom"
+        },
+        {
+          "record_id": "m08",
+          "text": "06:28 POWER-80 has a lockable cap because it stands outside the staffed area.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m09",
+          "text": "06:32 POWER-89 cable uses the gantry because water fills its ground channel.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m10",
+          "text": "06:36 POWER-87 needs a drip tray because the fuel hose coupling is seeping.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m11",
+          "text": "06:40 POWER-87 has a fuel watch because its tank gauge is unreliable.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m12",
+          "text": "06:44 POWER-87 cable runs over the overhead gantry because water is pooling across the ground cable channel.",
+          "kind": "support_b"
+        }
+      ],
+      "decisions": [
+        {
+          "decision_id": "a",
+          "operational": "Which service received the POWER-87 generator, and why?",
+          "ordinary": "Who will get power from POWER-87, and why were they chosen?",
+          "support_record_ids": [
+            "m06"
+          ],
+          "reason": "The dialysis room battery reserve expires before the ward lighting reserve."
+        },
+        {
+          "decision_id": "b",
+          "operational": "Which cable route was selected for POWER-87, and why?",
+          "ordinary": "Where will POWER-87 run its cable, and why there?",
+          "support_record_ids": [
+            "m12"
+          ],
+          "reason": "Water is pooling across the ground cable channel."
+        }
+      ]
+    },
+    {
+      "source_case_id": "test22",
+      "split": "test",
+      "family": "bus-diversion-and-fare-entitlement",
+      "target_request": "BUS-131",
+      "messages": [
+        {
+          "record_id": "m01",
+          "text": "07:00 BUS-131 uses a manual clicker because its passenger counter is not registering.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m02",
+          "text": "07:04 BUS-131 has a rear-door marshal because the boarding queue reaches the cycle lane.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m03",
+          "text": "07:08 BUS-137 uses the ring road because debris damage closed its station bridge.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m04",
+          "text": "07:12 BUS-131 keeps two seats clear because the passenger list includes two mobility assistants.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m05",
+          "text": "07:16 The BUS-131 display now reads ring road diversion.",
+          "kind": "symptom"
+        },
+        {
+          "record_id": "m06",
+          "text": "07:20 BUS-139 waives Zone C fares because that zone has a mandatory evacuation order.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m07",
+          "text": "07:24 The assembly shelter has a dry bench and information point.",
+          "kind": "context"
+        },
+        {
+          "record_id": "m08",
+          "text": "07:28 BUS-130 uses a rear-door marshal because its queue reaches a cycle lane.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m09",
+          "text": "07:32 The BUS-131 fare notice names Zone C residents.",
+          "kind": "symptom"
+        },
+        {
+          "record_id": "m10",
+          "text": "07:36 BUS-131 takes the ring road because the station bridge has been closed after flood debris struck its pier.",
+          "kind": "support_a"
+        },
+        {
+          "record_id": "m11",
+          "text": "07:40 BUS-131 fares are waived for residents of Zone C because that zone is under the mandatory evacuation order.",
+          "kind": "support_b"
+        },
+        {
+          "record_id": "m12",
+          "text": "07:44 BUS-131 receives a larger vehicle because the waiting queue exceeds minibus capacity; the transport clerk has copied the passenger count, told the driver to retain the empty-seat tally and placed extra destination cards in the dispatch shelter beside the radio.",
+          "kind": "wrong_decision"
+        }
+      ],
+      "decisions": [
+        {
+          "decision_id": "a",
+          "operational": "What route diversion was selected for BUS-131, and why?",
+          "ordinary": "Which way will BUS-131 go, and why has that way been chosen?",
+          "support_record_ids": [
+            "m10"
+          ],
+          "reason": "The station bridge closed after flood debris struck its pier."
+        },
+        {
+          "decision_id": "b",
+          "operational": "Who received the BUS-131 fare waiver, and why?",
+          "ordinary": "Who may ride BUS-131 free, and why?",
+          "support_record_ids": [
+            "m11"
+          ],
+          "reason": "Zone C is under the mandatory evacuation order."
+        }
+      ]
+    },
+    {
+      "source_case_id": "test23",
+      "split": "test",
+      "family": "inspection-entry-and-exclusion-radius",
+      "target_request": "WALL-58",
+      "messages": [
+        {
+          "record_id": "m01",
+          "text": "08:00 WALL-58 has a road lookout because traffic still passes the site entrance; the gate clerk has given the lookout a radio, checked the reflective vest and marked the agreed standing point on the site sketch held at the entry desk.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m02",
+          "text": "08:04 WALL-58 barriers stand ten metres away from the wall.",
+          "kind": "symptom"
+        },
+        {
+          "record_id": "m03",
+          "text": "08:08 WALL-58 has spare helmet lamps because the lower inspection niche is dark.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m04",
+          "text": "08:12 The WALL-58 permit says inspection entry has been approved.",
+          "kind": "symptom"
+        },
+        {
+          "record_id": "m05",
+          "text": "08:16 WALL-58 uses a pole camera because the rear face is hidden from the walkway.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m06",
+          "text": "08:20 WALL-58 has a ten-metre exclusion boundary because the undercut retaining wall could fall across the full lower path.",
+          "kind": "support_b"
+        },
+        {
+          "record_id": "m07",
+          "text": "08:24 WALL-58 inspection entry was approved because the engineer certified the upper walkway stable for two inspectors.",
+          "kind": "support_a"
+        },
+        {
+          "record_id": "m08",
+          "text": "08:28 WALL-58 receives waterproof notebooks because rain has soaked the paper forms.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m09",
+          "text": "08:32 WALL-59 sets ten metres because its undercut wall could fall across the lower path.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m10",
+          "text": "08:36 WALL-55 entry was approved because its upper walkway was certified stable.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m11",
+          "text": "08:40 The gate desk has a site sketch under clear plastic.",
+          "kind": "context"
+        },
+        {
+          "record_id": "m12",
+          "text": "08:44 WALL-50 uses a pole camera because its rear face is hidden from the walkway.",
+          "kind": "wrong_request"
+        }
+      ],
+      "decisions": [
+        {
+          "decision_id": "a",
+          "operational": "What was the entry approval outcome for WALL-58, and why?",
+          "ordinary": "Were WALL-58 inspectors allowed in, and why?",
+          "support_record_ids": [
+            "m07"
+          ],
+          "reason": "The engineer certified the upper walkway stable for two inspectors."
+        },
+        {
+          "decision_id": "b",
+          "operational": "What exclusion boundary was set for WALL-58, and why?",
+          "ordinary": "How far away must people stay for WALL-58, and why?",
+          "support_record_ids": [
+            "m06"
+          ],
+          "reason": "The undercut retaining wall could fall across the full lower path."
+        }
+      ]
+    },
+    {
+      "source_case_id": "test24",
+      "split": "test",
+      "family": "footbridge-deck-and-opening-trigger",
+      "target_request": "SPAN-24",
+      "messages": [
+        {
+          "record_id": "m01",
+          "text": "09:00 SPAN-24 uses a wheeled trolley because the panel bundles are too heavy to carry by hand; the works clerk has checked the wheel pins, put spare straps in the trolley tray and shown the crew the marked storage bay beside the fence.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m02",
+          "text": "09:04 SPAN-24 opens when the upstream gauge falls below 1.4 metres because higher water leaves insufficient clearance beneath the temporary deck.",
+          "kind": "support_b"
+        },
+        {
+          "record_id": "m03",
+          "text": "09:08 Aluminium deck panels are stacked under the SPAN-24 sign.",
+          "kind": "symptom"
+        },
+        {
+          "record_id": "m04",
+          "text": "09:12 The upstream gauge camera sends a clear image to control.",
+          "kind": "context"
+        },
+        {
+          "record_id": "m05",
+          "text": "09:16 SPAN-29 opens below 1.4 metres because higher water gives too little deck clearance.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m06",
+          "text": "09:20 SPAN-24 has a sign at each approach because walkers can enter from either bank.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m07",
+          "text": "09:24 SPAN-24 uses aluminium deck panels because the timber stock is waterlogged and failed the load check.",
+          "kind": "support_a"
+        },
+        {
+          "record_id": "m08",
+          "text": "09:28 SPAN-24 has rope handrails because the rigid rail set is unavailable.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m09",
+          "text": "09:32 SPAN-20 has rope handrails because its rigid rails are unavailable.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m10",
+          "text": "09:36 SPAN-21 uses aluminium panels because its waterlogged timber failed the load check.",
+          "kind": "wrong_request"
+        },
+        {
+          "record_id": "m11",
+          "text": "09:40 SPAN-24 needs a night watch because the approach is accessible from an unlit public path.",
+          "kind": "wrong_decision"
+        },
+        {
+          "record_id": "m12",
+          "text": "09:44 The SPAN-24 opening board shows a below-1.4-metre trigger.",
+          "kind": "symptom"
+        }
+      ],
+      "decisions": [
+        {
+          "decision_id": "a",
+          "operational": "Which deck material was selected for SPAN-24, and why?",
+          "ordinary": "What will the SPAN-24 bridge deck be made of, and why?",
+          "support_record_ids": [
+            "m07"
+          ],
+          "reason": "The timber stock is waterlogged and failed the load check."
+        },
+        {
+          "decision_id": "b",
+          "operational": "What opening trigger was fixed for SPAN-24, and why?",
+          "ordinary": "What water-level condition must be met before SPAN-24 opens, and why?",
+          "support_record_ids": [
+            "m02"
+          ],
+          "reason": "Water at or above 1.4 metres leaves insufficient clearance under the temporary deck."
+        }
+      ]
+    }
+  ]
+}
