@@ -1,0 +1,18 @@
+{
+  "commit": "afee6949bf7c0da604b8243d17aa6aef98f5f789",
+  "anonymous_url": "https://raw.githubusercontent.com/mohddz/sanad-maai7601/afee6949bf7c0da604b8243d17aa6aef98f5f789/data/toddbrook/freeze.json",
+  "http_status": 200,
+  "response_date": "Tue, 08 Dec 2026 09:24:05 GMT",
+  "verified_at_utc": "2026-12-08T09:24:05.970458+00:00",
+  "freeze_sha256": "d10fa0ac34972abc4117b4d7d4a0dff60fb00c0e3acb71a99a85460918238b80",
+  "observation": "Frozen bytes fetched anonymously before starting local encoder inference; observation itself locally recorded.",
+  "github_ci": {
+    "id": 48028969330,
+    "head_sha": "afee6949bf7c0da604b8243d17aa6aef98f5f789",
+    "created_at": "2026-12-08T09:23:51Z",
+    "run_started_at": "2026-12-08T09:23:51Z",
+    "html_url": "https://github.com/mohddz/sanad-maai7601/actions/runs/48028969330",
+    "conclusion": "success"
+  },
+  "chronology_limit": "CI timestamps independently date the public freeze commit; inference start remains locally recorded."
+}

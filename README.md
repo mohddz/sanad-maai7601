@@ -29,6 +29,25 @@ Original data, settings and results are preserved. See the protocol, raw reviews
 freeze, full controls and saved-vector replay rather than treating this as real
 flood-domain validation.
 
+## Authentic-source reservoir-review extension
+
+A [separately frozen authentic-text case study](results/toddbrook/README.md)
+searches 177 retained narrative paragraphs from the official Toddbrook Reservoir
+review. The human prose was fixed before 12 AI-authored questions. AI reviews and
+adjudication retain 11 answerable queries, without human label validation.
+BM25/BGE/fusion score 0.955/0.932/1.000 MRR@5, with all support within five citations;
+fusion's improvement is confined to one query. Length and source/ID-order controls
+score zero. This single reservoir-safety report excludes incident response and
+does not establish performance on operational logs or measured reviewer benefit.
+Source spans, OGL attribution, raw judgments, both frozen label sets and replay
+artifacts are included.
+
+The paired audit also has a newly quantified **post hoc length shortcut**: moving
+the uniquely longest insufficient note last gives 0.726 MRR@5 and 99.0% expected
+Hit@5. Fusion's 17/24 certified paired support preferences show narrower question-
+specific matching, not correct first citations in every case. Original frozen
+data and rankings are unchanged; see the paired-results diagnostic section.
+
 ## Reproduce the experiment
 
 From the repository root, use Python 3.12 and [uv](https://docs.astral.sh/uv/). The BGE model downloads on first use. Its [revision](https://huggingface.co/BAAI/bge-small-en-v1.5/tree/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a) is pinned in the code.
