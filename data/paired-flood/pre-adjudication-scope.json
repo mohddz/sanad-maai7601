@@ -1,0 +1,257 @@
+{
+  "created_at_utc": "2026-12-08T07:33:28.069685+00:00",
+  "session": "parent orchestrator /root",
+  "model": "gpt-6.1-sol (runtime label)",
+  "role": "pre-adjudication scope check, not another full independent annotation",
+  "public_sha256": "ed4dbf4a502b8d64d2a43366a1ce31145b31d5dcca507de50d1197993ba9e550",
+  "exposure": "Read protocol and full neutral test packet; knows earlier project results. Has not opened author-key, source.json, either blinded review or any rankings for this audit. Separate author session created the text.",
+  "decisions": [
+    {
+      "decision_id": "d_98f3e3de4df04f9d3752",
+      "passage_id": "p_22062bd5cec1256b4395",
+      "check": "This message itself states the request, the questioned decision/outcome and its documented reason."
+    },
+    {
+      "decision_id": "d_67c0e9d029d6de40ca1b",
+      "passage_id": "p_80f285f9eb24c1d9403e",
+      "check": "This message itself states the request, the questioned decision/outcome and its documented reason."
+    },
+    {
+      "decision_id": "d_428c261d289d55c81259",
+      "passage_id": "p_69b5118767a0629aabac",
+      "check": "This message itself states the request, the questioned decision/outcome and its documented reason."
+    },
+    {
+      "decision_id": "d_4b89438561cf516e0c35",
+      "passage_id": "p_cb580bc2e54bfc1cd019",
+      "check": "This message itself states the request, the questioned decision/outcome and its documented reason."
+    },
+    {
+      "decision_id": "d_1af855178eb69ddd8023",
+      "passage_id": "p_ba5410438a9f80e3f09f",
+      "check": "This message itself states the request, the questioned decision/outcome and its documented reason."
+    },
+    {
+      "decision_id": "d_ae5d69439964af6141f4",
+      "passage_id": "p_0dbfb189a9d1a5fc92c4",
+      "check": "This message itself states the request, the questioned decision/outcome and its documented reason."
+    },
+    {
+      "decision_id": "d_a7d07104e38d70b384e1",
+      "passage_id": "p_d1a48e0369656fdaaf13",
+      "check": "This message itself states the request, the questioned decision/outcome and its documented reason."
+    },
+    {
+      "decision_id": "d_5d3d1c343d7d82343a68",
+      "passage_id": "p_4079397710ef0ce375cb",
+      "check": "This message itself states the request, the questioned decision/outcome and its documented reason."
+    },
+    {
+      "decision_id": "d_eb969a23fdbf125daec8",
+      "passage_id": "p_fecebbfce292f7d363a2",
+      "check": "This message itself states the request, the questioned decision/outcome and its documented reason."
+    },
+    {
+      "decision_id": "d_476b4dc1292d10db4e2c",
+      "passage_id": "p_d59b06940e1821617ca3",
+      "check": "This message itself states the request, the questioned decision/outcome and its documented reason."
+    },
+    {
+      "decision_id": "d_49154d4cb6f5160f50b4",
+      "passage_id": "p_e2fd700f880e285d3bfc",
+      "check": "This message itself states the request, the questioned decision/outcome and its documented reason."
+    },
+    {
+      "decision_id": "d_2c6589eab81c01ebcb4c",
+      "passage_id": "p_716a568059f2c33f22cf",
+      "check": "This message itself states the request, the questioned decision/outcome and its documented reason."
+    },
+    {
+      "decision_id": "d_faf291b2b39ff3e1177e",
+      "passage_id": "p_bad10d819ffe8774d6af",
+      "check": "This message itself states the request, the questioned decision/outcome and its documented reason."
+    },
+    {
+      "decision_id": "d_be3c525725e8b8fcb185",
+      "passage_id": "p_3c316eec8e6e45d62374",
+      "check": "This message itself states the request, the questioned decision/outcome and its documented reason."
+    },
+    {
+      "decision_id": "d_0970b87c5c9acca231ca",
+      "passage_id": "p_46572ee96184ff1d5bc6",
+      "check": "This message itself states the request, the questioned decision/outcome and its documented reason."
+    },
+    {
+      "decision_id": "d_4393b8f114970bdda7a1",
+      "passage_id": "p_85e102a5a002f3f08568",
+      "check": "This message itself states the request, the questioned decision/outcome and its documented reason."
+    },
+    {
+      "decision_id": "d_4812592e41396dc0c9ba",
+      "passage_id": "p_c2e89e6049d5c2cab2ff",
+      "check": "This message itself states the request, the questioned decision/outcome and its documented reason."
+    },
+    {
+      "decision_id": "d_256086ffdfe9acae3260",
+      "passage_id": "p_1aaa7915172f1b78a5c0",
+      "check": "This message itself states the request, the questioned decision/outcome and its documented reason."
+    },
+    {
+      "decision_id": "d_29327c605fdd7a564f61",
+      "passage_id": "p_60bb72595038b1211082",
+      "check": "This message itself states the request, the questioned decision/outcome and its documented reason."
+    },
+    {
+      "decision_id": "d_7196b8bf9401e08eb399",
+      "passage_id": "p_0083401407e4af10c0eb",
+      "check": "This message itself states the request, the questioned decision/outcome and its documented reason."
+    },
+    {
+      "decision_id": "d_025616532971287440ad",
+      "passage_id": "p_eaf2c0793c00f675fcc6",
+      "check": "This message itself states the request, the questioned decision/outcome and its documented reason."
+    },
+    {
+      "decision_id": "d_765ea5b1e95b4cbb4663",
+      "passage_id": "p_a39200027e3750140ba7",
+      "check": "This message itself states the request, the questioned decision/outcome and its documented reason."
+    },
+    {
+      "decision_id": "d_6dcf5cd861e054872e0e",
+      "passage_id": "p_0f443259819eadf4202e",
+      "check": "This message itself states the request, the questioned decision/outcome and its documented reason."
+    },
+    {
+      "decision_id": "d_010ecef7c37cd479c6d4",
+      "passage_id": "p_45a1b8da3114aa4f776d",
+      "check": "This message itself states the request, the questioned decision/outcome and its documented reason."
+    },
+    {
+      "decision_id": "d_4caded5180709aa135ff",
+      "passage_id": "p_cea1964b5f9b0927c506",
+      "check": "This message itself states the request, the questioned decision/outcome and its documented reason."
+    },
+    {
+      "decision_id": "d_2f232bfc79835df52131",
+      "passage_id": "p_dc61d2c073d4ddfd74cb",
+      "check": "This message itself states the request, the questioned decision/outcome and its documented reason."
+    },
+    {
+      "decision_id": "d_892fc4b135c98ca4042b",
+      "passage_id": "p_0d67425773f33cddbf1f",
+      "check": "This message itself states the request, the questioned decision/outcome and its documented reason."
+    },
+    {
+      "decision_id": "d_c3b642f5b6765688fedf",
+      "passage_id": "p_fa5f369b5183f2fd7165",
+      "check": "This message itself states the request, the questioned decision/outcome and its documented reason."
+    },
+    {
+      "decision_id": "d_b2d88cbfe1cdf373ec05",
+      "passage_id": "p_5d3934c80f531b4a995f",
+      "check": "This message itself states the request, the questioned decision/outcome and its documented reason."
+    },
+    {
+      "decision_id": "d_21ae5057b33ac2affe13",
+      "passage_id": "p_3f75e945e343c60e31b5",
+      "check": "This message itself states the request, the questioned decision/outcome and its documented reason."
+    },
+    {
+      "decision_id": "d_69b949907775ffbe27b1",
+      "passage_id": "p_12276a69e9e0ad91aa10",
+      "check": "This message itself states the request, the questioned decision/outcome and its documented reason."
+    },
+    {
+      "decision_id": "d_e461da1f9f701765ce7f",
+      "passage_id": "p_9b401ddf21d2ac103173",
+      "check": "This message itself states the request, the questioned decision/outcome and its documented reason."
+    },
+    {
+      "decision_id": "d_afda246c4c18e600a477",
+      "passage_id": "p_08dae5715be6561f1040",
+      "check": "This message itself states the request, the questioned decision/outcome and its documented reason."
+    },
+    {
+      "decision_id": "d_6dcc8c2d838dd7f73327",
+      "passage_id": "p_b83cefb122ef9dc52191",
+      "check": "This message itself states the request, the questioned decision/outcome and its documented reason."
+    },
+    {
+      "decision_id": "d_7a42dd4a35ce6398cc2f",
+      "passage_id": "p_f53c32900205f69a5ffe",
+      "check": "This message itself states the request, the questioned decision/outcome and its documented reason."
+    },
+    {
+      "decision_id": "d_269b13c5864e7b3b4f36",
+      "passage_id": "p_4f75234ec8d9d5210a03",
+      "check": "This message itself states the request, the questioned decision/outcome and its documented reason."
+    },
+    {
+      "decision_id": "d_522efd73e5febb17c550",
+      "passage_id": "p_95e2db4417c7eca702a6",
+      "check": "This message itself states the request, the questioned decision/outcome and its documented reason."
+    },
+    {
+      "decision_id": "d_83cb4598202c2c1c41a0",
+      "passage_id": "p_08671f2c5423af2b4d88",
+      "check": "This message itself states the request, the questioned decision/outcome and its documented reason."
+    },
+    {
+      "decision_id": "d_cd5f4ba0c6290f8ee735",
+      "passage_id": "p_746a0486eefda042fd93",
+      "check": "This message itself states the request, the questioned decision/outcome and its documented reason."
+    },
+    {
+      "decision_id": "d_826447afcd435c7254c1",
+      "passage_id": "p_11383cea4e9b0f16e9ee",
+      "check": "This message itself states the request, the questioned decision/outcome and its documented reason."
+    },
+    {
+      "decision_id": "d_8c310156eb69b42c5e69",
+      "passage_id": "p_04893a61d9b03160b287",
+      "check": "This message itself states the request, the questioned decision/outcome and its documented reason."
+    },
+    {
+      "decision_id": "d_ab8ebe9ff3b16f84c945",
+      "passage_id": "p_eb53b5ffad7d7b9fa743",
+      "check": "This message itself states the request, the questioned decision/outcome and its documented reason."
+    },
+    {
+      "decision_id": "d_1ed36eda792be7aac4a0",
+      "passage_id": "p_a87fd0fd874c30033190",
+      "check": "This message itself states the request, the questioned decision/outcome and its documented reason."
+    },
+    {
+      "decision_id": "d_31c040f2ca1061b7450f",
+      "passage_id": "p_a7a96922e595fa6d47cb",
+      "check": "This message itself states the request, the questioned decision/outcome and its documented reason."
+    },
+    {
+      "decision_id": "d_8f58accfc91df10e62ae",
+      "passage_id": "p_29cbc321929faf01637f",
+      "check": "This message itself states the request, the questioned decision/outcome and its documented reason."
+    },
+    {
+      "decision_id": "d_2b1f6af75a08898a899b",
+      "passage_id": "p_8ec87abdeaa3b81b9b8d",
+      "check": "This message itself states the request, the questioned decision/outcome and its documented reason."
+    },
+    {
+      "decision_id": "d_0ad2bb2e33cbb8b86490",
+      "passage_id": "p_6d09ebb95eaae36c72f4",
+      "check": "This message itself states the request, the questioned decision/outcome and its documented reason."
+    },
+    {
+      "decision_id": "d_52d451998054f5a720f0",
+      "passage_id": "p_34771bf4bebd73b5fdb1",
+      "check": "This message itself states the request, the questioned decision/outcome and its documented reason."
+    }
+  ],
+  "scope_notes": [
+    {
+      "decision_id": "d_faf291b2b39ff3e1177e",
+      "issue": "Operational wording uses past sited while ordinary asks future placement. Both ask designated location; support says units go on raised car park with reason. Treat as siting decision, not evidence that physical placement already happened."
+    }
+  ],
+  "limitation": "AI scope check; not human validation or a third independent model vote."
+}

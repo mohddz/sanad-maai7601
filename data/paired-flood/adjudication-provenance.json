@@ -1,0 +1,81 @@
+{
+  "created_at_utc": "2026-12-08T07:41:18.255456+00:00",
+  "adjudicator": {
+    "session": "parent /root",
+    "model": "gpt-6.1-sol (runtime label)",
+    "authorship": "Did not author these messages; designed protocol and had seen earlier project results."
+  },
+  "order": [
+    "Full neutral packet scope check saved before opening either raw review or author key",
+    "Validated complete raw review coverage and compared labels",
+    "Examined all reported scope issues and loose phrases against public text",
+    "Accepted 48 answerable decision tasks, no exclusions, before any ranking",
+    "Compared the finalized labels with provisional author key only as a provenance check"
+  ],
+  "counts": {
+    "pairs_per_reviewer": 576,
+    "initial_sufficient_each": 48,
+    "initial_insufficient_each": 528,
+    "initial_agreement_pairs": 576,
+    "final_answerable_decisions": 48,
+    "excluded_decisions": 0
+  },
+  "scope_resolutions": [
+    {
+      "decision_id": "d_be3c525725e8b8fcb185",
+      "resolution": "Waste collection from the named units twice daily is the documented emptying/service frequency. This does not label every maintenance action as waste servicing."
+    },
+    {
+      "decision_id": "d_256086ffdfe9acae3260",
+      "resolution": "The explicit referral to the heritage officer supplies who considers the request next. Neither wording is treated as proof the officer already approved the work."
+    },
+    {
+      "decision_id": "d_765ea5b1e95b4cbb4663",
+      "resolution": "Broadcast refers to the audible announcement medium. The separate printed backup is not an audible broadcast and does not replace the selected loudspeaker medium."
+    },
+    {
+      "decision_id": "d_6dcc8c2d838dd7f73327",
+      "resolution": "Both ask the documented dog/cat separation. Ordinary wording names the groups and is more explicit; this is not claimed to be a harder paraphrase."
+    },
+    {
+      "decision_id": "d_2b1f6af75a08898a899b",
+      "resolution": "The boundary passage explicitly states ten metres and the lower-path collapse risk. The question concerns that exclusion boundary, not a claim every inspector is barred from the upper walkway."
+    },
+    {
+      "decision_id": "d_52d451998054f5a720f0",
+      "resolution": "The documented gauge threshold is the opening trigger in both wordings. Ordinary wording explicitly specifies water level; no other trigger is silently labelled sufficient."
+    },
+    {
+      "decision_id": "d_428c261d289d55c81259",
+      "resolution": "The passage explicitly states rescue command selected a tracked carrier and why. Selection of the vehicle is the questioned decision; no completed extraction is inferred."
+    },
+    {
+      "decision_id": "d_c3b642f5b6765688fedf",
+      "resolution": "Confined-space pair is operational shorthand for a two-person specialist team in this entry-composition decision. It is accepted as ordinary paraphrase, without using the separate roster message."
+    },
+    {
+      "decision_id": "d_8c310156eb69b42c5e69",
+      "resolution": "The assignment to dialysis and its stated battery-reserve comparison are explicit. The pronoun does not prevent faithfully citing the documented reason; no factual correctness of the asserted reason is inferred."
+    }
+  ],
+  "general_scope": "Questions ask a recorded decision/assignment and its stated reason, not proof that the physical operation completed. Time tense differences do not supply a missing decision. No scope or text was edited after reviews.",
+  "reviewer_provenance_corrections": {
+    "fable": {
+      "advisor": "Before saving, an advisor supplied process suggestions and specific passages/query pairs to scrutinize; no labels or severities. A second advisor consult followed saving and did not alter the review. This corrects the raw review statement that advice was process-only and consulted once.",
+      "session_id": "Raw session identifier was derived from a scratchpad directory, not a harness-reported identifier.",
+      "model": "Configured claude-fable-5-2, reviewer could not independently verify serving revision.",
+      "access": "Existence tests, failed initial directory listing, and git status restricted to own output; reviewer reports no author-key/other-review/results access."
+    }
+  },
+  "raw_review_hashes": {
+    "astra.json": "44ae690c4e294ed4c0563bc94dba980c2ca5d1a70d824f69af3eff8e77a5054e",
+    "fable.json": "6146680bff20fb00af678b95e10db3ec3bf5f22b979d808ed8c9bc09edbc0cf2"
+  },
+  "limitations": [
+    "AI-assisted annotation and adjudication, no human validation.",
+    "Process blinding is documented/self-attested, not technical isolation.",
+    "AI agreement cannot establish label reliability or real-domain transfer.",
+    "One author and recurring causal syntax limit language diversity.",
+    "The 4 development windows were not independently reviewed or used for tuning."
+  ]
+}

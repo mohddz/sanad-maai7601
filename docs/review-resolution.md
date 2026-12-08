@@ -29,3 +29,18 @@ did not identify a verified replacement with independent causal-log evidence
 judgments. Neither another AI-authored packet nor a different task is represented
 as resolving this requirement. Independently judged emergency records and an
 actual reviewer study remain future research.
+
+## Subsequent paired-decision extension
+
+A separate public protocol now specifies an AI-authored paired-decision flood audit.
+It is an additive controlled test, not a replacement for the original primary
+benchmark or independent real records. Its judgments and results must be frozen
+and reported even if they disfavor fusion. Legacy API-key configuration and unused
+proposal outcome-scoring helpers are removed. The original CLI is retained byte
+for byte because its checksum belongs to the original freeze; its help commands
+list the actual retrieval entry points despite its historical module docstring.
+
+The paired-decision run is now frozen and complete. It supplies a more relevant
+controlled comparison and counted status/decision errors, while retaining the
+original negative result. The lack of independent human judgments and real
+records remains explicit. It is not claimed to remove those research limitations.
