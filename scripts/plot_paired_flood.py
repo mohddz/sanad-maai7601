@@ -8,7 +8,8 @@ from pathlib import Path
 import matplotlib
 
 matplotlib.use("Agg")
-from matplotlib import font_manager, pyplot as plt  # noqa: E402
+from matplotlib import font_manager  # noqa: E402
+from matplotlib import pyplot as plt  # noqa: E402
 
 
 def main():
@@ -75,7 +76,9 @@ def main():
                 "font": "Times New Roman 10 pt at 6.3 inches",
                 "counts_by_rank": counts,
                 "method_order": list(names),
-                "interpretation": "Saved ordinary-language ranks; no independent human validation or time study",
+                "interpretation": (
+                    "Saved ordinary-language ranks; no independent human validation or time study"
+                ),
                 "files": {p.name: sha256(p.read_bytes()).hexdigest() for p in files},
             },
             indent=2,
