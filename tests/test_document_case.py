@@ -202,6 +202,10 @@ def test_score_multiple_supports_status_counts_and_denominator(tmp_path):
     assert {row["method"] for row in result["summary"]} == {*METHODS, *dc.CONTROLS}
     assert all(row["query_id"] == qid(1) for row in result["examples"])
     assert "bootstrap_95_percentile_interval" not in json.dumps(result)
+    assert result["query_blind_upper_bound"]["applicable"] is True
+    assert result["query_blind_upper_bound"]["n_queries"] == 2
+    assert result["query_blind_upper_bound"]["mrr_at_5"] == 0.75
+    assert result["query_blind_upper_bound"]["hit_at_5"] == 1
 
 
 def test_no_answerable_queries_has_no_metric_denominator(tmp_path):
@@ -211,6 +215,41 @@ def test_no_answerable_queries_has_no_metric_denominator(tmp_path):
     result = dc.score(*inputs)
     assert all(row["n"] == 0 and row["mrr_at_5"] is None for row in result["summary"])
     assert result["queries"] == []
+    assert result["query_blind_upper_bound"]["applicable"] is False
+    assert result["query_blind_upper_bound"]["mrr_at_5"] is None
+
+
+def test_query_blind_bound_with_disjoint_multiple_supports_and_budget_cutoff():
+    labels = [
+        dc.QueryLabel(
+            query_id=qid(i),
+            status="answerable",
+            sufficient_ids=[pid(2 * i), pid(2 * i + 1)],
+            reason="Two independently sufficient toy passages.",
+        )
+        for i in range(6)
+    ]
+    bound = dc.query_blind_upper_bound(labels)
+    assert bound["applicable"] is True
+    assert bound["n_queries"] == 6
+    assert bound["mrr_at_5"] == pytest.approx(sum(1 / i for i in range(1, 6)) / 6)
+    assert bound["hit_at_5"] == pytest.approx(5 / 6)
+    # A single support from each query placed consecutively attains the ceiling.
+    order = [pid(2 * i) for i in range(6)] + [pid(2 * i + 1) for i in range(6)]
+    metrics = [dc._metrics(order, set(label.sufficient_ids)) for label in labels]
+    assert sum(row["mrr_at_5"] for row in metrics) / 6 == bound["mrr_at_5"]
+    assert sum(row["hit_at_5"] for row in metrics) / 6 == bound["hit_at_5"]
+
+
+def test_query_blind_bound_rejects_cross_query_support_overlap(tmp_path):
+    inputs = score_inputs(tmp_path)
+    inputs[1].queries[1].sufficient_ids = [pid(0), pid(1)]
+    bound = dc.score(*inputs)["query_blind_upper_bound"]
+    assert bound["applicable"] is False
+    assert bound["n_queries"] == 2
+    assert bound["mrr_at_5"] is None
+    assert bound["hit_at_5"] is None
+    assert "overlap" in bound["reason"]
 
 
 @pytest.mark.parametrize(

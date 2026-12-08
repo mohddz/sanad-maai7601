@@ -71,3 +71,26 @@ bootstrap interval or broad real-world generalization claim is justified. Give
 descriptive within-case results and label/source limitations. Source/model
 pretraining exposure is unknown, despite newly authored questions. Human source
 authorship does not validate the AI relevance judgments or measure reviewer time.
+
+## Adjudication supplement, fixed before first inference
+
+The two blinded matrices cover all 2,124 pairs and disagree on four. One question
+is excluded before ranking: it attributes urgency judgments specifically to
+spillway measures, while its staff-account passage discusses MIOS collectively.
+The primary denominator is therefore 11 questions with 12 sufficient links.
+All 12 questions remain in inference. No question or source paragraph is rewritten.
+
+A repeated recommendation-list item has a genuinely looser reading than the
+explicit recommendation paragraph. Primary labels require the explicit
+recommendation framing and omit this item. A second label file, frozen at the
+same time, adds that item as sufficient for a sensitivity analysis. Both use the
+same rankings and 11-question denominator; results will be reported regardless of
+whether this changes any score. No post-result choice of relevance set is allowed.
+
+If the eligible questions have pairwise-disjoint support sets, report the exact
+shared-order upper bounds: MRR@5 <= H[min(5,n)]/n and Hit@5 <= min(5,n)/n, where n
+is the answerable-question count. At most one new question can receive its first
+support at each rank. This is a gold-aware mathematical bound over one common
+question-blind ranking, not a runnable baseline or a population claim. If supports
+overlap across questions, do not apply this bound. The check is added before the
+first authentic-case inference, after label adjudication and before any scores.

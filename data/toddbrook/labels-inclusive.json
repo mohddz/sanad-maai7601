@@ -1,0 +1,101 @@
+{
+  "public_sha256": "c6df812489eccf43ffe3337aef2fd4191a901a72be29d73896c17189f84338d6",
+  "queries": [
+    {
+      "query_id": "q_10f44a59d0afd2c1e33c",
+      "status": "answerable",
+      "sufficient_ids": [
+        "p_de13a2f7914b81df574e"
+      ],
+      "reason": "Adjudicated from both blinded AI matrices against the single-paragraph outcome-and-explanation rule; qualifiers must be preserved."
+    },
+    {
+      "query_id": "q_cc515d5ccbf0e8343f82",
+      "status": "answerable",
+      "sufficient_ids": [
+        "p_9e410e801933632e0f04"
+      ],
+      "reason": "Adjudicated from both blinded AI matrices against the single-paragraph outcome-and-explanation rule; qualifiers must be preserved."
+    },
+    {
+      "query_id": "q_36760e6b8cfddce94d40",
+      "status": "answerable",
+      "sufficient_ids": [
+        "p_d2db26a542a4c17a967d"
+      ],
+      "reason": "Adjudicated from both blinded AI matrices against the single-paragraph outcome-and-explanation rule; qualifiers must be preserved."
+    },
+    {
+      "query_id": "q_35a1e691e1b949e61511",
+      "status": "answerable",
+      "sufficient_ids": [
+        "p_1998e3c6b1251a0d5c10"
+      ],
+      "reason": "Adjudicated from both blinded AI matrices against the single-paragraph outcome-and-explanation rule; qualifiers must be preserved."
+    },
+    {
+      "query_id": "q_ec15a4535c77fa6a2067",
+      "status": "answerable",
+      "sufficient_ids": [
+        "p_612c864ffd98b5dd8d57"
+      ],
+      "reason": "Adjudicated from both blinded AI matrices against the single-paragraph outcome-and-explanation rule; qualifiers must be preserved."
+    },
+    {
+      "query_id": "q_dacc2ee1d3c7b23cdf93",
+      "status": "answerable",
+      "sufficient_ids": [
+        "p_47260c07fc64fbe840a6"
+      ],
+      "reason": "Adjudicated from both blinded AI matrices against the single-paragraph outcome-and-explanation rule; qualifiers must be preserved."
+    },
+    {
+      "query_id": "q_b63faf629f99871502ff",
+      "status": "answerable",
+      "sufficient_ids": [
+        "p_2fc5452c5b3724ef830c",
+        "p_7634c0047350884a1ce9",
+        "p_4db9fa519954883f6f68"
+      ],
+      "reason": "Adjudicated from both blinded AI matrices against the single-paragraph outcome-and-explanation rule; qualifiers must be preserved."
+    },
+    {
+      "query_id": "q_f9f9a08df861e84999d3",
+      "status": "answerable",
+      "sufficient_ids": [
+        "p_21dc4aacc4e6571e0819"
+      ],
+      "reason": "Adjudicated from both blinded AI matrices against the single-paragraph outcome-and-explanation rule; qualifiers must be preserved."
+    },
+    {
+      "query_id": "q_0f208045f6708039a6ee",
+      "status": "excluded",
+      "sufficient_ids": [],
+      "reason": "Excluded before ranking: the question narrows CRT staff urgency judgments to spillway measures, requiring context absent from either standalone passage."
+    },
+    {
+      "query_id": "q_594fa870dbaf41e57b8d",
+      "status": "answerable",
+      "sufficient_ids": [
+        "p_86cb44206cf2ec66a149"
+      ],
+      "reason": "Adjudicated from both blinded AI matrices against the single-paragraph outcome-and-explanation rule; qualifiers must be preserved."
+    },
+    {
+      "query_id": "q_e7d8c3241efef6c77561",
+      "status": "answerable",
+      "sufficient_ids": [
+        "p_df1d58291fdf5a360033"
+      ],
+      "reason": "Adjudicated from both blinded AI matrices against the single-paragraph outcome-and-explanation rule; qualifiers must be preserved."
+    },
+    {
+      "query_id": "q_0cf03c19cce0859ea9d2",
+      "status": "answerable",
+      "sufficient_ids": [
+        "p_f704ffc01e9677d6db1f"
+      ],
+      "reason": "Adjudicated from both blinded AI matrices against the single-paragraph outcome-and-explanation rule; qualifiers must be preserved."
+    }
+  ]
+}

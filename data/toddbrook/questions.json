@@ -1,0 +1,112 @@
+{
+  "questions": [
+    {
+      "query_id": "q_10f44a59d0afd2c1e33c",
+      "text": "Why was the compensation channel along the north side of Toddbrook Reservoir provided?",
+      "author_support_ids": [
+        "p_de13a2f7914b81df574e"
+      ],
+      "length_stratum": "short",
+      "rationale": "The passage itself identifies the compensation channel and states that it was provided to protect downstream water mills. The question asks for that documented purpose without supplying it."
+    },
+    {
+      "query_id": "q_cc515d5ccbf0e8343f82",
+      "text": "According to the review, why did the Inspecting Engineer require a substantial increase in Toddbrook Reservoir’s overflow capacity in the 1960s?",
+      "author_support_ids": [
+        "p_9e410e801933632e0f04"
+      ],
+      "length_stratum": "medium",
+      "rationale": "The passage explicitly links damage to the primary spillway during the extreme rainfall of December 1964 to the requirement for a considerable increase in overflow capacity. It also records construction of the auxiliary spillway."
+    },
+    {
+      "query_id": "q_36760e6b8cfddce94d40",
+      "text": "According to the review, why were the first two attempts to build a dam near Toddbrook’s present dam site abandoned?",
+      "author_support_ids": [
+        "p_d2db26a542a4c17a967d"
+      ],
+      "length_stratum": "long",
+      "rationale": "The passage identifies the two earlier construction attempts and their abandonment dates, and explicitly attributes abandonment to poor ground conditions and mining activities. No neighbouring paragraph is needed."
+    },
+    {
+      "query_id": "q_35a1e691e1b949e61511",
+      "text": "Why was part of the embankment core beneath the left side of the spillway grouted in 1983?",
+      "author_support_ids": [
+        "p_1998e3c6b1251a0d5c10"
+      ],
+      "length_stratum": "short",
+      "rationale": "The passage specifies both the 1983 grouting of the core beneath the spillway’s left side and its precautionary purpose against seepage and internal erosion. The question does not imply that those hazards had already caused damage."
+    },
+    {
+      "query_id": "q_ec15a4535c77fa6a2067",
+      "text": "Why did the review conclude that no underlying rotational failure was taking place in the embankment?",
+      "author_support_ids": [
+        "p_612c864ffd98b5dd8d57"
+      ],
+      "length_stratum": "medium",
+      "rationale": "The passage states that laser monitoring revealed no movement in the lower embankment zones and expressly says this indicated no underlying slip circle or other rotational failure. It also describes photographic evidence of liquefied rather than solid scoured material."
+    },
+    {
+      "query_id": "q_dacc2ee1d3c7b23cdf93",
+      "text": "According to the review, why was a close inspection by direct access not carried out over the whole auxiliary spillway?",
+      "author_support_ids": [
+        "p_47260c07fc64fbe840a6"
+      ],
+      "length_stratum": "long",
+      "rationale": "The passage explicitly records that close inspection did not cover the full auxiliary spillway and gives the difficulty of safely accessing the central steep section without ropes as the reason. Its reference to the Inspecting Engineer and inspection supplies the action locally."
+    },
+    {
+      "query_id": "q_b63faf629f99871502ff",
+      "text": "Why did the review recommend reconsidering the statutory maximum interval between reservoir inspections?",
+      "author_support_ids": [
+        "p_7634c0047350884a1ce9"
+      ],
+      "length_stratum": "short",
+      "rationale": "The recommendation itself asks whether the maximum interval remains appropriate in every case in light of the ageing reservoir stock. Both the proposed review and its reason are present within this short passage."
+    },
+    {
+      "query_id": "q_f9f9a08df861e84999d3",
+      "text": "Why does the review emphasise closely inspecting joints and cracks in spillway slabs?",
+      "author_support_ids": [
+        "p_21dc4aacc4e6571e0819"
+      ],
+      "length_stratum": "medium",
+      "rationale": "The passage says small details at slab joints and cracks were likely to have influenced the spillway failure, then expressly calls for close inspection. The question asks for the review’s motivation without converting the qualified influence into a proven cause."
+    },
+    {
+      "query_id": "q_0f208045f6708039a6ee",
+      "text": "According to the review, why did CRT’s engineering staff consider the spillway safety measures required by the Inspecting Engineer to be less than urgent?",
+      "author_support_ids": [
+        "p_72367399409bd2425032"
+      ],
+      "length_stratum": "long",
+      "rationale": "The passage attributes the view to CRT’s Principal Asset Engineer and Regional Engineer and explicitly connects their assessment of urgency to the specified 18-month completion period. The question preserves this attribution rather than asserting that the measures objectively lacked urgency."
+    },
+    {
+      "query_id": "q_594fa870dbaf41e57b8d",
+      "text": "Why does the review suggest that other dams might have spillways with problems similar to Toddbrook’s?",
+      "author_support_ids": [
+        "p_86cb44206cf2ec66a149"
+      ],
+      "length_stratum": "short",
+      "rationale": "The passage explicitly connects Toddbrook’s poor spillway design, deterioration and intermittent maintenance with the possibility of similar spillways in a similar condition elsewhere. Its qualification about designs of similar age on embankment dams is retained as part of the explanation, and the question preserves possibility rather than asserting confirmed defects elsewhere."
+    },
+    {
+      "query_id": "q_e7d8c3241efef6c77561",
+      "text": "What does the review identify as part of the reason why some regular dam-monitoring measurements were not being taken at the time of the 2018 inspection?",
+      "author_support_ids": [
+        "p_df1d58291fdf5a360033"
+      ],
+      "length_stratum": "medium",
+      "rationale": "The passage records the Inspecting Engineer’s observation that regular measurements that might indicate dam defects were not being undertaken, and explicitly gives inadequate maintenance of monitoring equipment as part of the reason. The question requests a partial explanation, not an exhaustive or sole cause."
+    },
+    {
+      "query_id": "q_0cf03c19cce0859ea9d2",
+      "text": "Why did the Panel find no case for adding checks on individual reservoir inspections?",
+      "author_support_ids": [
+        "p_f704ffc01e9677d6db1f"
+      ],
+      "length_stratum": "long",
+      "rationale": "The passage states that the Panel found no argument for additional scrutiny or checking of individual inspections, and explains its concern that added checks would likely divide responsibility and worsen the process. Asking why the Panel reached its view preserves attribution and does not assert that such worsening is certain."
+    }
+  ]
+}

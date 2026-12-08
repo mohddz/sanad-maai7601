@@ -491,6 +491,40 @@ def _metrics(order: list[str], sufficient: set[str]) -> dict:
     }
 
 
+def query_blind_upper_bound(labels: list[QueryLabel]) -> dict:
+    """Gold-aware ceiling for one shared order when query supports are disjoint."""
+    eligible = [label for label in labels if label.status == "answerable"]
+    n = len(eligible)
+    seen = set()
+    overlap = False
+    for label in eligible:
+        supports = set(label.sufficient_ids)
+        overlap |= bool(seen & supports)
+        seen.update(supports)
+    applicable = bool(n) and not overlap
+    cutoff = min(REVIEW_BUDGET, n)
+    return {
+        "applicable": applicable,
+        "reason": (
+            "No eligible answerable queries."
+            if not n
+            else "Support sets overlap across eligible queries; the disjoint-set bound is invalid."
+            if overlap
+            else (
+                "Eligible sufficient-ID sets are pairwise disjoint. A shared ranking's first "
+                "supports occupy distinct ranks, at best 1 through min(5, n_queries); "
+                "multiple supports within one query do not change this ceiling."
+            )
+        ),
+        "n_queries": n,
+        "mrr_at_5": sum(1 / rank for rank in range(1, cutoff + 1)) / n if applicable else None,
+        "hit_at_5": cutoff / n if applicable else None,
+        "scope": (
+            "gold-aware bound over a single shared order, not runnable baseline/population claim"
+        ),
+    }
+
+
 def score(public: PublicBundle, labels: Labels, rankings: Run, public_sha256: str) -> dict:
     """Join labels only here; score answerable questions over one shared corpus."""
     public = PublicBundle.model_validate(public.model_dump())
@@ -632,6 +666,7 @@ def score(public: PublicBundle, labels: Labels, rankings: Run, public_sha256: st
         },
         "summary": summary,
         "paired_contrasts": paired,
+        "query_blind_upper_bound": query_blind_upper_bound(list(judgments.values())),
         "queries": rows,
         "exclusions": [q.model_dump() for q in judgments.values() if q.status != "answerable"],
         "examples": examples,
