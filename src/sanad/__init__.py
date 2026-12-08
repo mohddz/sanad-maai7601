@@ -1,3 +1,3 @@
-"""Sanad: institutional learning for crisis management, verified on a simulated island."""
+"""Sanad: reproducible evidence retrieval over controlled exercise records."""
 
 __version__ = "0.1.0"

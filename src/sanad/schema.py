@@ -1,4 +1,4 @@
-"""Shared record schema: everything the island writes and the learning loop reads."""
+"""Simulator records; retrieval uses a separate allowlisted public schema."""
 
 from __future__ import annotations
 
@@ -36,7 +36,7 @@ class Event(BaseModel):
 
 
 class GroundTruth(BaseModel):
-    """Known to the simulator, hidden from the learning loop."""
+    """Simulator state excluded from retrieval input."""
 
     seed: int
     faults: list[str]
@@ -52,40 +52,5 @@ class ExerciseRecord(BaseModel):
     truth: GroundTruth
 
     def public_view(self) -> list[Event]:
-        """What the learning loop is allowed to see."""
+        """Debugging view; retrieval must use PublicBundle, which excludes Event.data."""
         return self.events
-
-
-# --- Learning-loop outputs -------------------------------------------------------------------
-
-
-class Evidence(BaseModel):
-    event_id: str
-    quote: str = ""
-
-
-class CapabilityGap(BaseModel):
-    capability: str
-    expected: str
-    actual: str
-    evidence: list[Evidence]
-
-
-class Cause(BaseModel):
-    description: str
-    capability: str
-    evidence: list[Evidence]
-    confidence: float = Field(ge=0.0, le=1.0)
-    matched_fault: str | None = Field(
-        default=None, description="filled only by the evaluator, never by the learning loop"
-    )
-
-
-class CorrectiveAction(BaseModel):
-    cause: str
-    action: str
-    owner: str
-    plan_change: dict[str, Any] = Field(
-        default_factory=dict, description="machine-applicable change to the island config / SOP"
-    )
-    status: str = "proposed"

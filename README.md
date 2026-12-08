@@ -44,4 +44,10 @@ uv run --locked ruff format --check src tests
 
 `sanad simulate` still generates debugging records and simulator truth. Use `sanad build-benchmark` for ranking inputs. The original proposal's multilingual agents, broader learning loop and repeated-exercise verification are future work.
 
-`src/sanad/learning/` contains legacy, unimplemented proposal scaffolding. It is outside the evidence-ranking experiment and is not a delivered cause-analysis or corrective-action system.
+The unused proposal learning-loop scaffolding has been removed from the delivered package. See [method choices and interpretation](docs/method-choices.md) for fixed-setting rationales, scope and known benchmark overlap.
+
+## Component analysis and rights
+
+The [post hoc component audit](results/external-scifact/README.md#additional-post-hoc-component-and-budget-analysis) adds paired fusion-versus-BGE uncertainty and an inspection-budget figure from the same saved ranks. No original labels, settings or rankings change. The report distinguishes this known-benchmark implementation check from independent validation of real flood explanations.
+
+Original Sanad code is [MIT licensed](LICENSE). [Third-party notices](NOTICE.md) preserve the separate SciFact claims/abstracts and model terms. The historical optional environment remains compatible with all frozen lockfile hashes; base installation supports BM25 and offline replay.
