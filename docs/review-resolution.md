@@ -39,3 +39,8 @@ and reported even if they disfavor fusion. Legacy API-key configuration and unus
 proposal outcome-scoring helpers are removed. The original CLI is retained byte
 for byte because its checksum belongs to the original freeze; its help commands
 list the actual retrieval entry points despite its historical module docstring.
+
+The paired-decision run is now frozen and complete. It supplies a more relevant
+controlled comparison and counted status/decision errors, while retaining the
+original negative result. The lack of independent human judgments and real
+records remains explicit. It is not claimed to remove those research limitations.

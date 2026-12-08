@@ -80,3 +80,18 @@ References: Robertson and Zaragoza (2009), *The Probabilistic Relevance Framewor
 BM25 and Beyond*; Cormack, Clarke and Büttcher (2009), *Reciprocal Rank Fusion
 Outperforms Condorcet and Individual Rank Learning Methods*; BAAI's pinned model
 card; Wadden et al. (2020), *Fact or Fiction: Verifying Scientific Claims*.
+
+## Additive paired-decision audit
+
+The subsequent prospective audit keeps all three rankers fixed and asks two
+different decisions in each complete authored window. This directly tests the
+query dependence absent from the original single-gold design. Overlapping length
+ranges and shared causal/identifier cues weaken the original shortcut; they do
+not statistically match every feature or establish human-valid labels.
+
+Fusion improves ordinary-wording early ranking in the frozen test, but correctly
+resolves both decisions first in only four of 24 windows. Its frequent top-one
+status updates indicate that similarity is not a causal-sufficiency constraint.
+The known query-blind oracle bound and every planned control are reported, even
+where they limit the favorable component comparison. No methods were tuned on
+the new test and no later re-authoring selected a successful result.

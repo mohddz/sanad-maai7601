@@ -16,6 +16,19 @@ A later [prospective synthetic stress audit](results/prospective-ai-audit/README
 
 A separate [external evidence-retrieval validation](results/external-scifact/README.md) applies the unchanged methods to the original SciFact development split: all 300 claims against all 5,183 abstracts, scoring the 188 claims with published human evidence annotations. MRR@5 is 0.758 for BM25, 0.832 for BGE and 0.819 for fusion; length and document-order controls are near zero. The data and implementation were frozen publicly before this run. This scientific-document task does not validate flood-domain usefulness, and prior model exposure to this public dataset is not excluded. Source attribution, license notices, full inputs, rankings, embeddings and offline replay are included.
 
+## Paired-decision flood extension
+
+A separately frozen [24-window paired audit](results/paired-flood/README.md) asks two
+different decision questions about every complete 12-message window. Blinded AI
+reviews precede ranking; no new human validation is claimed. On 48 ordinary-wording
+decisions, BM25/BGE/RRF score 0.489/0.492/0.576 MRR@5. Fusion improves both component
+means with positive unadjusted incident-bootstrap intervals, but selects both
+correct explanations first in only 4/24 windows. Status-only retrieval remains a
+major failure; length-only Hit@5 is 96.9%, so recall alone remains unpersuasive.
+Original data, settings and results are preserved. See the protocol, raw reviews,
+freeze, full controls and saved-vector replay rather than treating this as real
+flood-domain validation.
+
 ## Reproduce the experiment
 
 From the repository root, use Python 3.12 and [uv](https://docs.astral.sh/uv/). The BGE model downloads on first use. Its [revision](https://huggingface.co/BAAI/bge-small-en-v1.5/tree/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a) is pinned in the code.

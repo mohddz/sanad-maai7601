@@ -1,0 +1,50 @@
+{
+  "conversion_byte_identical": {
+    "public-dev.json": true,
+    "public-test.json": true,
+    "review-dev.json": true,
+    "review-test.json": true,
+    "collection.json": true,
+    "author-key.json": true
+  },
+  "replay_byte_identical": {
+    "metrics.json": true,
+    "rankings.json": true
+  },
+  "independent_first_hit_join": {
+    "ordinary/bm25": {
+      "mrr_at_5": 0.48923611111111104,
+      "hit_at_5": 0.7083333333333334
+    },
+    "ordinary/bge": {
+      "mrr_at_5": 0.49166666666666653,
+      "hit_at_5": 0.8541666666666666
+    },
+    "ordinary/hybrid": {
+      "mrr_at_5": 0.5756944444444444,
+      "hit_at_5": 0.875
+    },
+    "operational/bm25": {
+      "mrr_at_5": 0.5,
+      "hit_at_5": 0.6875
+    },
+    "operational/bge": {
+      "mrr_at_5": 0.46388888888888885,
+      "hit_at_5": 0.7708333333333334
+    },
+    "operational/hybrid": {
+      "mrr_at_5": 0.5513888888888889,
+      "hit_at_5": 0.7708333333333334
+    }
+  },
+  "embedding_shape": [
+    384,
+    384
+  ],
+  "max_norm_error": 1.1920928955078125e-07,
+  "input_text_count": 384,
+  "max_input_tokens": 59,
+  "inputs_over_512": 0,
+  "method": "Source-to-public rebuild, saved-vector rank replay, scorer replay and separate raw-ID first-hit join; no second encoder run.",
+  "freeze_entries_verified": 31
+}

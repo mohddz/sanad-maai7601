@@ -1,0 +1,47 @@
+{
+  "metrics_sha256": "3f263fe3a75f9557c2857faa1e2294c4984b94908b6470df522e4c94703304eb",
+  "matplotlib": "3.10.0",
+  "font": "Times New Roman 10 pt at 6.3 inches",
+  "counts_by_rank": {
+    "1": [
+      17,
+      13,
+      19
+    ],
+    "2": [
+      8,
+      12,
+      10
+    ],
+    "3": [
+      4,
+      9,
+      7
+    ],
+    "4": [
+      3,
+      4,
+      2
+    ],
+    "5": [
+      2,
+      3,
+      4
+    ],
+    "None": [
+      14,
+      7,
+      6
+    ]
+  },
+  "method_order": [
+    "bm25",
+    "bge",
+    "hybrid"
+  ],
+  "interpretation": "Saved ordinary-language ranks; no independent human validation or time study",
+  "files": {
+    "first-support-ranks.png": "f2aa1a7631527db5b7a9815232a3bcdb7a72c5ebc0a289d2fbec8237a3395b26",
+    "first-support-ranks.pdf": "5c3baeb485a61821e6e53dbcd8290d2cc7b36d6e9948673092c262ae91cdb151"
+  }
+}
