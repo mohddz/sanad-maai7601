@@ -66,3 +66,14 @@ wrong-request and symptom-only top-one errors using pre-ranking author metadata.
 
 This is an additive controlled query-sensitivity test. It cannot establish real
 flood-domain transfer, human judgment validity, abstention, or reviewer time saved.
+
+## Analytical check added before inference
+
+For two equally weighted decisions with disjoint support sets, any one shared
+question-blind order has mean reciprocal rank at most (1 + 1/2)/2 = 0.75: the two
+first supports cannot occupy the same rank. This is an oracle upper bound over all
+shared orders, not a usable retrieval baseline. If only one decision in a window
+survives adjudication, that window's bound is 1 instead. Report each method's mean
+and clustered interval relative to this bound, alongside the predeclared component
+comparisons. It is a diagnostic derived from the paired design, not selected by
+observing results; all intervals are unadjusted and conditional on this collection.

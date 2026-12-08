@@ -60,6 +60,15 @@ def run(public_path: Path, freeze_path: Path, out: Path, model_dir=None, replay=
     if out.exists():
         raise ValueError("Choose a new output directory; existing runs cannot be overwritten")
     public = PublicBundle.model_validate_json(public_path.read_bytes())
+    packages = (
+        ("numpy", "pydantic")
+        if replay
+        else ("numpy", "pydantic", "torch", "transformers", "tokenizers", "safetensors")
+    )
+    for package in packages:
+        expected = freeze.get("dependencies", {}).get(package)
+        if expected is not None and version(package) != expected:
+            raise ValueError(f"Runtime dependency differs from freeze: {package}")
     captured = {}
     if replay is not None:
         names = json.loads((replay / "embedding-texts.json").read_text())

@@ -648,6 +648,26 @@ def score(
                     **incident_bootstrap(deltas),
                 }
             )
+    blind_bounds = {}
+    for cid in cases:
+        eligible = [d for d in labels.values() if d.case_id == cid and d.status == "answerable"]
+        if eligible:
+            blind_bounds[cid] = 0.75 if len(eligible) == 2 else 1.0
+    blind_contrasts = []
+    for style in STYLES:
+        for method in METHODS:
+            differences = [
+                {"case_id": r["case_id"], "delta": r["mrr_at_5"] - blind_bounds[r["case_id"]]}
+                for r in rows
+                if r["wording"] == style and r["method"] == method
+            ]
+            blind_contrasts.append(
+                {
+                    "wording": style,
+                    "method": method,
+                    **incident_bootstrap(differences),
+                }
+            )
     return {
         "analysis": "prospective_ai_only_paired_flood",
         "public_sha256": public_sha256,
@@ -666,6 +686,16 @@ def score(
         "exclusions": excluded,
         "summary": summaries,
         "paired_contrasts": paired,
+        "query_blind_oracle_bound": {
+            "mrr_at_5": mean(blind_bounds.values()) if blind_bounds else None,
+            "per_incident": blind_bounds,
+            "derivation": (
+                "For two disjoint support sets and one shared ranking, the first sufficient "
+                "ranks are at best 1 and 2, giving mean RR <= 0.75. A lone eligible decision "
+                "has bound 1. This is an oracle upper bound, not a runnable baseline."
+            ),
+            "method_minus_bound": blind_contrasts,
+        },
         "both_decisions_top1": both,
         "queries": rows,
         "controls": {

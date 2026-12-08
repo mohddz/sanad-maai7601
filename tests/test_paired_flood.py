@@ -288,3 +288,29 @@ def test_adjudication_draft_cannot_be_scored(tmp_path):
     draft["decisions"][0]["status"] = "needs_review"
     with pytest.raises(ValidationError, match="Input should be"):
         Adjudication.model_validate(draft)
+
+
+def test_shared_order_is_bounded_but_question_sensitive_order_can_exceed_it(tmp_path):
+    inputs = build_toy(tmp_path)
+    result = score(*inputs)
+    bound = result["query_blind_oracle_bound"]
+    assert bound["mrr_at_5"] == 0.75
+    assert all(r["mean_delta"] == 0 for r in bound["method_minus_bound"])
+    # Put the second decision's distinct support first only for its own queries.
+    second = inputs[2].decisions[1]
+    qids = {second.operational_query_id, second.ordinary_query_id}
+    for ranking in inputs[3].rankings:
+        if ranking.query_id in qids:
+            ranking.passages[0], ranking.passages[1] = ranking.passages[1], ranking.passages[0]
+    result = score(*inputs)
+    assert all(
+        r["mean_delta"] == 0.25 for r in result["query_blind_oracle_bound"]["method_minus_bound"]
+    )
+
+
+def test_query_blind_bound_accounts_for_a_single_remaining_decision(tmp_path):
+    inputs = build_toy(tmp_path, [toy_case("toy-1"), toy_case("toy-2")])
+    inputs[2].decisions[2].status = "excluded"
+    inputs[2].decisions[2].sufficient_ids = []
+    result = score(*inputs)
+    assert result["query_blind_oracle_bound"]["mrr_at_5"] == 0.875
