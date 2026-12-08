@@ -92,3 +92,70 @@ leaderboard that uses another split, relevance definition, tokenizer or cutoff.
 Attribution and source-specific CC BY 4.0 / ODC-By 1.0 license notices are preserved
 with the data. Cite Wadden et al., *Fact or Fiction: Verifying Scientific Claims*,
 EMNLP 2020: https://aclanthology.org/2020.emnlp-main.609/.
+
+## Additional post hoc component and budget analysis
+
+`component-audit.json` adds the missing fusion-minus-BGE comparison from the same
+saved query ranks: **-0.012943 MRR@5**, with a conditional 95% percentile interval
+**[-0.051332, +0.023143]** (18 wins, 15 losses, 155 ties). This leaves a population
+advantage unresolved; a lower observed score alone does not establish inferiority.
+The first two contrasts exactly reproduce the original saved intervals. These
+additional comparisons are post hoc and have no multiplicity adjustment.
+
+The audit also records all rank-position counts, cumulative evidence retrieval at
+each budget from one to five, shared misses, and individual query IDs recovered or
+lost by fusion. Against BM25, fusion recovers ten top-five misses but loses four
+hits. Against BGE, it recovers six and loses seven. A capped inspection-count
+diagnostic assumes equal cost per passage and an oracle recognizing the source
+annotations. It is not measured human effort or time saved.
+
+![Post hoc inspection-budget curves](figures/inspection-budget.png)
+
+The figure is also available as a standalone vector PDF in `figures/`. Every curve
+uses the same 188 eligible claims and the saved citations. Reproduce the analysis
+without encoder inference:
+
+```bash
+uv run --locked python -m sanad.evaluation.component_audit \
+  --metrics results/external-scifact/metrics.json --out runs/component-audit-check.json
+```
+
+Plotting is separate from the frozen environment (published with Matplotlib 3.10.0
+and Times New Roman). With that font installed:
+
+```bash
+uv run --no-project --with matplotlib==3.10.0 python scripts/plot_component_audit.py \
+  --audit results/external-scifact/component-audit.json --out-dir runs/component-figures
+```
+
+## Explicit known-benchmark overlap
+
+`benchmark-overlap.json` checks the official BEIR archive and pinned BGE model
+card. All 300 original claim texts match the BEIR test queries; all 5,183 document
+IDs match. Document texts match after whitespace normalization (4,128 match before
+normalization). The model card already reports MTEB SciFact test results. Thus
+external source annotations are independent of this project, but the collection
+is not new to the model-evaluation process. Specific training exposure remains
+unestablished. Our 209 evidence links differ from the official 339 retrieval qrels.
+
+This network-only provenance check performs no retrieval or model selection:
+
+```bash
+uv run --locked python scripts/check_scifact_overlap.py \
+  --source data/external-scifact/source --out runs/scifact-overlap-check.json
+```
+
+The [method-choice note](../../docs/method-choices.md) gives the fixed-setting
+rationales, and the [disaster-data suitability check](../../docs/disaster-data-suitability.md)
+explains why nearby public datasets were not substituted for causal flood evidence.
+
+## Encoder execution verification
+
+The pinned encoder was executed a second time with the same frozen files and all
+six verified model/tokenizer hashes. `encoder-verification.json` records the repeat
+provenance and direct numerical comparisons: all 5,483 x 384 embedding values are
+exactly equal (maximum absolute difference 0), and both rankings and metrics are
+byte-identical. This checks actual encoder execution, in addition to offline
+replay. No saved primary artifacts are replaced, no weights are trained, and no
+settings are selected from the outcome. This is software reproduction, not
+another independent dataset or human validation.

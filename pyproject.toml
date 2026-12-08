@@ -4,6 +4,7 @@ version = "0.1.0"
 description = "Evidence retrieval over English flood exercise logs (MAAI7601 Applied NLP project)"
 authors = [{ name = "Mohamed Saqer Mohamed Saif Alzaabi" }]
 readme = "README.md"
+license = "MIT"
 requires-python = ">=3.12"
 dependencies = [
     "pydantic>=2.10,<3",
@@ -14,7 +15,8 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-# Installed once the NLP modules are implemented (`uv sync --extra nlp`).
+# Frozen experiment environment (`uv sync --locked --extra nlp`).
+# Inference uses transformers and torch. Legacy extras remain for lockfile compatibility.
 nlp = [
     "openai>=1.50,<3",
     "transformers>=4.56,<6",

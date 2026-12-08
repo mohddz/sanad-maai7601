@@ -1,0 +1,13 @@
+{
+  "status": "Post hoc visualization of saved citations; not a reviewer-time study",
+  "source_audit": "results/external-scifact/component-audit.json",
+  "source_sha256": "3dc6dd0c9c4790d405c42d76b16c9510ae2d2e114c297513da10953ae63139da",
+  "matplotlib": "3.10.0",
+  "font": "Times New Roman, 10 pt at 6.3-inch figure width",
+  "scored_claims": 188,
+  "definition": "Fraction of evidence-positive claims with annotated evidence at rank <=k",
+  "figures": {
+    "inspection-budget.png": "234d90088733bd463913062510a6351619b9c45c0352ec9f4b507ec69a4bfd35",
+    "inspection-budget.pdf": "3aac94ff27a02421be58993ab2668600285045c2d7c2b8e159d86b33d3c06c31"
+  }
+}
