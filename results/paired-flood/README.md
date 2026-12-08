@@ -66,6 +66,27 @@ gold to define a bound, is not a deployable baseline, and does not imply a known
 blind method achieves it. The 4/24 correct paired top-one outcomes demonstrate
 limited question sensitivity, not robust explanation recognition.
 
+## Post hoc residual-length and support-preference diagnostics
+
+Independent release review found a surviving shortcut: the uniquely longest note
+is insufficient for both questions in all 24 windows. Move it last, then rank the
+rest by decreasing token count. Exact within-tie expectation reaches **0.725521
+MRR@5 and 98.9583% Hit@5**, above all retrievers. This rule was discovered after
+results and is not an independently validated method. It cannot reverse support
+preferences between the two questions.
+
+A separate post hoc diagnostic asks whether each question's known support ranks
+before the other decision's support, in both directions. Ordinary-wording counts
+(certified / failed / unresolved) are BM25 **6/12/6**, BGE **15/7/2**, fusion
+**17/6/1**, out of 24 windows. If both notes are absent from the saved top five,
+that comparison is unresolved; unresolved cases are retained in the denominator.
+These compare known supports, not accuracy against every distractor. Fusion still
+puts both sufficient passages first in only 4/24 windows. A common question-blind
+order cannot pass both preferences. The result establishes limited question-
+specific selection, while the length control and status-only winners prevent a
+claim of robust explanation recognition. See `posthoc-diagnostics.json` and
+`src/sanad/evaluation/paired_diagnostics.py` (toy-fixture tests only).
+
 ## Freeze, runtime and reproduction
 
 The 31-file freeze was published at

@@ -1,0 +1,183 @@
+{
+  "author": "AI question-author session /root/toddbrook_query_author",
+  "model": {
+    "family": "GPT-6, as stated in developer instructions",
+    "exact_configured_model": "not exposed to this session",
+    "model_revision": "not exposed to this session"
+  },
+  "session": {
+    "task_path": "/root/toddbrook_query_author",
+    "date": "2026-12-08",
+    "subagents_used": false
+  },
+  "read_inputs": [
+    "AGENTS.md",
+    "CLAUDE.md",
+    "docs/toddbrook-case-protocol.md",
+    "data/toddbrook/annotation-guide.md",
+    "data/toddbrook/author-packet.json"
+  ],
+  "blinding": {
+    "read_complete_author_packet": true,
+    "read_prior_benchmark_questions_or_labels": false,
+    "read_results_or_rankings": false,
+    "read_other_author_expectations": false,
+    "read_source_pdf_or_excluded_text": false,
+    "read_reviews_or_adjudication": false,
+    "read_review_packet": false,
+    "ran_retrieval_or_models": false,
+    "source": "Only the five listed files were read. File discovery listed names without reading unassigned files. The parent supplied the corpus commit and scope before authorship."
+  },
+  "corpus": {
+    "commit": "d1b205c",
+    "commit_provenance": "Supplied by parent as the fixed, public corpus commit preceding question authorship; no git commands run by this author.",
+    "source_sha256": "670ffe77eddf5c6ba4198a0b92e865f93244270391faf256486c8d3b0909e594",
+    "paragraphs_sha256": "e675758f6ee2ea6757e3b666d9f4004b919aa2bc0666d638eec49a679c1c6119",
+    "author_packet_sha256": "8b70ca363ee2dcbcf0e96fcf0c27e8009c21447a57bc5c4da4783d89b4764cc6",
+    "passage_count": 177,
+    "source_title": "Toddbrook Reservoir Independent Review Report",
+    "source_scope": "Official human-authored reservoir design/operation/inspection/maintenance review; incident response outside scope."
+  },
+  "query_ids": {
+    "algorithm": "q_ + SHA256(source_sha256 + |toddbrook-query| + decimal ordinal)[:20]",
+    "ordinal_base": 1,
+    "ordinal_order": "questions.json array order, 1 through 12",
+    "independent_of": [
+      "support IDs",
+      "labels",
+      "question text"
+    ]
+  },
+  "target_selection": {
+    "status": "Initial author targets only; not final relevance labels. Blind reviews may identify zero, multiple or ambiguous supports.",
+    "length_stratum_source": "Supplied author-packet length_stratum, without recomputing strata.",
+    "tertile_rule": "Sort by retrieval_token_count then source order; three equal groups of59.",
+    "counts": {
+      "short": 4,
+      "medium": 4,
+      "long": 4
+    },
+    "distinct_initial_targets": 12,
+    "targets": [
+      {
+        "query_id": "q_10f44a59d0afd2c1e33c",
+        "paragraph_id": "p_de13a2f7914b81df574e",
+        "length_stratum": "short",
+        "printed_pages": [
+          14
+        ]
+      },
+      {
+        "query_id": "q_cc515d5ccbf0e8343f82",
+        "paragraph_id": "p_9e410e801933632e0f04",
+        "length_stratum": "medium",
+        "printed_pages": [
+          14,
+          15
+        ]
+      },
+      {
+        "query_id": "q_36760e6b8cfddce94d40",
+        "paragraph_id": "p_d2db26a542a4c17a967d",
+        "length_stratum": "long",
+        "printed_pages": [
+          13
+        ]
+      },
+      {
+        "query_id": "q_35a1e691e1b949e61511",
+        "paragraph_id": "p_1998e3c6b1251a0d5c10",
+        "length_stratum": "short",
+        "printed_pages": [
+          23
+        ]
+      },
+      {
+        "query_id": "q_ec15a4535c77fa6a2067",
+        "paragraph_id": "p_612c864ffd98b5dd8d57",
+        "length_stratum": "medium",
+        "printed_pages": [
+          25
+        ]
+      },
+      {
+        "query_id": "q_dacc2ee1d3c7b23cdf93",
+        "paragraph_id": "p_47260c07fc64fbe840a6",
+        "length_stratum": "long",
+        "printed_pages": [
+          30
+        ]
+      },
+      {
+        "query_id": "q_b63faf629f99871502ff",
+        "paragraph_id": "p_7634c0047350884a1ce9",
+        "length_stratum": "short",
+        "printed_pages": [
+          38
+        ]
+      },
+      {
+        "query_id": "q_f9f9a08df861e84999d3",
+        "paragraph_id": "p_21dc4aacc4e6571e0819",
+        "length_stratum": "medium",
+        "printed_pages": [
+          30
+        ]
+      },
+      {
+        "query_id": "q_0f208045f6708039a6ee",
+        "paragraph_id": "p_72367399409bd2425032",
+        "length_stratum": "long",
+        "printed_pages": [
+          34,
+          35
+        ]
+      },
+      {
+        "query_id": "q_594fa870dbaf41e57b8d",
+        "paragraph_id": "p_86cb44206cf2ec66a149",
+        "length_stratum": "short",
+        "printed_pages": [
+          42
+        ]
+      },
+      {
+        "query_id": "q_e7d8c3241efef6c77561",
+        "paragraph_id": "p_df1d58291fdf5a360033",
+        "length_stratum": "medium",
+        "printed_pages": [
+          41
+        ]
+      },
+      {
+        "query_id": "q_0cf03c19cce0859ea9d2",
+        "paragraph_id": "p_f704ffc01e9677d6db1f",
+        "length_stratum": "long",
+        "printed_pages": [
+          37
+        ]
+      }
+    ]
+  },
+  "author_checks": {
+    "question_count": 12,
+    "unique_query_ids": 12,
+    "target_ids_exist": true,
+    "unique_target_ids": 12,
+    "exact_stratum_match": true,
+    "targets_per_stratum": 4,
+    "manual_source_match": "Each of the 12 selected passages was checked to contain both the named action, outcome or conclusion and its explanation within the same passage. Rationales are provisional author assessments for blind review, not adjudicated qrels.",
+    "scope": "Questions cover design history, construction precautions, inspection, monitoring, maintenance-related vulnerability and legal/safety management. None asks about emergency response effectiveness.",
+    "uncertainty": "Questions retain attributed judgments; the question about similar spillways asks what might be the case, the inspection-detail question asks for the review’s motivation, the monitoring question asks for part of a reason, and the checking question asks why the Panel held its view rather than asserting a certain future consequence.",
+    "answer_leakage": "Questions identify the target action or conclusion without giving the supporting reason, passage ID or page number.",
+    "corpus_unchanged": true,
+    "method_selection_or_parameter_tuning": false
+  },
+  "limitations": [
+    "The narrative passages are human-authored Crown text; the evaluation questions and provisional targets are AI-authored.",
+    "No human question validation, human relevance labels, human reliability estimate or measured reviewer-time claim is made.",
+    "The source concerns one reservoir investigation/event, so questions are correlated and do not establish held-out-event generalization.",
+    "Source or report exposure during model pretraining is unknown.",
+    "Independent blind AI reviews and adjudication are still required before final relevance labels are frozen; these author supports do not constrain those judgments."
+  ]
+}

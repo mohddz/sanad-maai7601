@@ -1,0 +1,63 @@
+{
+  "created_at_utc": "2026-12-08T09:06:41.006503+00:00",
+  "adjudicator": {
+    "session": "parent /root",
+    "model": "gpt-6.1-sol (runtime label)",
+    "prior_exposure": "Selected source/protocol and read source examples and both AI reviews; did not author the source/queries. No authentic-case ranking or metric existed."
+  },
+  "source": "Human-authored Crown narrative; AI-authored questions and AI-only relevance judgments/adjudication.",
+  "review_pairs_each": 2124,
+  "review_agreement_pairs": 2120,
+  "raw_review_sha256": {
+    "astra.json": "e0d7f321be8874c29a8ab9a4e2becd737d555e45ebecf6b35ea7ef2f8f46750b",
+    "fable.json": "f6950580bfe1def8f9d60bac7fe1d69cf105be4a0a6881b6cfad62aeb0febdf8"
+  },
+  "resolutions": [
+    {
+      "query_id": "q_b63faf629f99871502ff",
+      "passage_id": "p_4db9fa519954883f6f68",
+      "primary": "I",
+      "inclusive_sensitivity": "S",
+      "reason": "Bare present-tense numbered item lacks explicit recommendation/should wording. Strict reading does not import the list heading. Primary still has two independently explicit supports (reasoning paragraph and I-recommend paragraph). Inclusive reading of the summary is frozen as a sensitivity, before rankings."
+    },
+    {
+      "query_id": "q_0f208045f6708039a6ee",
+      "passage_id": "p_19b3b1fa3173e79dae34",
+      "primary": "I",
+      "reason": "Panel speculation about how spillway requirements might have been perceived does not establish the actual judgment attributed to named CRT staff."
+    },
+    {
+      "query_id": "q_0f208045f6708039a6ee",
+      "passage_id": "p_72367399409bd2425032",
+      "primary": "A",
+      "reason": "CRT staff explain required MIOS collectively, not specifically spillway work. Exclude the question rather than import the missing scope or rewrite it."
+    },
+    {
+      "query_id": "q_e7d8c3241efef6c77561",
+      "passage_id": "p_bf354783661344504d60",
+      "primary": "I",
+      "reason": "The generic deficient monitoring explanation has no 2018-inspection anchor; the separate 2018 paragraph independently answers the question."
+    }
+  ],
+  "query_scope_notes": [
+    "1960s requirement is inferred within the same paragraph between the 1964 damaging event and 1969-70 construction; exact requirement date is not claimed.",
+    "Both abandoned dam attempts share the stated reason; no separate cause is assigned to each.",
+    "No rotational failure is the report inference from monitoring; not an independent engineering safety conclusion.",
+    "Joint/crack inspection rationale preserves likely causal language.",
+    "Inspection-period review is not a recommendation to shorten it in every case."
+  ],
+  "primary_counts": {
+    "inference_questions": 12,
+    "answerable": 11,
+    "excluded_scope": 1,
+    "no_support": 0,
+    "sufficient_links": 12
+  },
+  "sensitivity": "A second pre-frozen label set adds only the ambiguous summary-list recommendation as sufficient for the interval question. Same questions/passages/rankings/settings; no after-results label selection.",
+  "limitations": [
+    "AI blinding follows recorded process/self-attestation, not technical isolation.",
+    "Agreement dominated by negative pairs is not label reliability or human validation.",
+    "One investigation/event; no event-level uncertainty or real-world generalization claim.",
+    "Source authenticity does not independently validate the AI qrels."
+  ]
+}

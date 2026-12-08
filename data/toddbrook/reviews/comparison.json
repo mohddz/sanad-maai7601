@@ -1,0 +1,132 @@
+{
+  "public_sha256": "c6df812489eccf43ffe3337aef2fd4191a901a72be29d73896c17189f84338d6",
+  "pairs_per_reviewer": 2124,
+  "agreement_pairs": 2120,
+  "label_counts": [
+    {
+      "I": 2110,
+      "S": 13,
+      "A": 1
+    },
+    {
+      "I": 2108,
+      "S": 13,
+      "A": 3
+    }
+  ],
+  "disagreements": [
+    {
+      "query_id": "q_b63faf629f99871502ff",
+      "passage_id": "p_4db9fa519954883f6f68",
+      "left": "S",
+      "right": "A",
+      "left_rationale": {
+        "passage_id": "p_4db9fa519954883f6f68",
+        "label": "S",
+        "rationale": "This statement of recommendation 14 independently gives both the proposed review of the statutory maximum interval and the ageing reservoir stock as its reason."
+      },
+      "right_rationale": {
+        "passage_id": "p_4db9fa519954883f6f68",
+        "label": "A",
+        "rationale": "Same wording as recommendation 14 including the reason ('in the light of the ageing reservoir stock'), but as a bare numbered list item without 'I recommend'; that it is a recommendation of the review depends on a list heading that is not in this passage, so sufficiency turns on whether the numbered subjunctive item alone counts as the stated recommendation."
+      }
+    },
+    {
+      "query_id": "q_0f208045f6708039a6ee",
+      "passage_id": "p_19b3b1fa3173e79dae34",
+      "left": "I",
+      "right": "A",
+      "left_rationale": null,
+      "right_rationale": {
+        "passage_id": "p_19b3b1fa3173e79dae34",
+        "label": "A",
+        "rationale": "Gives the review's own explanation that, with the 18 month investigation period added to the 6 month report period and the wording of the MIOS, 'it is easy to understand why the requirements might not have been considered to be that urgent'; but it names no CRT engineering staff as holding that view and is hedged ('might not have been'), so whether it establishes the queried attributed view is ambiguous."
+      }
+    },
+    {
+      "query_id": "q_0f208045f6708039a6ee",
+      "passage_id": "p_72367399409bd2425032",
+      "left": "A",
+      "right": "S",
+      "left_rationale": {
+        "passage_id": "p_72367399409bd2425032",
+        "label": "A",
+        "rationale": "The CRT Principal Asset Engineer and Regional Engineer say the Inspecting Engineer allowed 18 months, which made the required safety measures seem less urgent. Their account identifies the measures collectively as reservoir MIOS. It answers for that set, but leaves open which measures concerned the spillway."
+      },
+      "right_rationale": {
+        "passage_id": "p_72367399409bd2425032",
+        "label": "S",
+        "rationale": "Reports that in a meeting with the CRT Principal Asset Engineer and CRT Regional Engineer 'the Panel was told that ... the measures in the interests of safety (MIOS) required by the Inspecting Engineer were not considered to be that urgent, as an 18 month period for completion had been specified' - CRT engineering staff's view and their stated reason in one passage."
+      }
+    },
+    {
+      "query_id": "q_e7d8c3241efef6c77561",
+      "passage_id": "p_bf354783661344504d60",
+      "left": "I",
+      "right": "A",
+      "left_rationale": null,
+      "right_rationale": {
+        "passage_id": "p_bf354783661344504d60",
+        "label": "A",
+        "rationale": "States 'There have been deficiencies in recording potential seepage flows and pore pressures in the dam due to inadequate maintenance of instruments' - the same explanation for missing monitoring records, but with no link to the 2018 inspection or its timing and framed as the cause rather than 'part of the reason'; sufficiency depends on whether the 2018 anchor is required."
+      }
+    }
+  ],
+  "query_issues": [
+    {
+      "query_id": "q_cc515d5ccbf0e8343f82",
+      "severity": "low",
+      "issue": "The passage dates the damaging rainfall event (1964) and the auxiliary spillway construction (1969-1970) but not the Inspecting Engineer's requirement itself; 'in the 1960s' is an inference from those dates. 'Substantial' paraphrases 'considerably'."
+    },
+    {
+      "query_id": "q_36760e6b8cfddce94d40",
+      "severity": "low",
+      "issue": "The source gives one joint reason (poor ground conditions and mining activities) for both abandoned attempts without separating them; an answer should not assign a distinct cause to each attempt."
+    },
+    {
+      "query_id": "q_ec15a4535c77fa6a2067",
+      "severity": "low",
+      "issue": "The source frames this as what the laser monitoring 'indicated' during the emergency stabilisation, not as a formally headed review conclusion; the question's 'the review concluded' slightly firms up the wording."
+    },
+    {
+      "query_id": "q_b63faf629f99871502ff",
+      "severity": "medium",
+      "issue": "Not a single-support question: the reasoning paragraph and the numbered recommendation both independently state the reconsideration and the ageing-stock reason, and the summary list repeats the recommendation without its 'I recommend' framing."
+    },
+    {
+      "query_id": "q_b63faf629f99871502ff",
+      "severity": "low",
+      "issue": "The source recommends that the period 'is reviewed to determine if it is still appropriate in every case'; it does not recommend shortening it. The reasoning paragraph adds a second reason (risk not consistent across reservoirs or lifespans) that the recommendation text omits."
+    },
+    {
+      "query_id": "q_f9f9a08df861e84999d3",
+      "severity": "low",
+      "issue": "The stated reason is hedged ('likely to have been influenced by small detail at joints and cracks'); an answer must keep that qualification rather than assert joints and cracks as the proven cause."
+    },
+    {
+      "query_id": "q_0f208045f6708039a6ee",
+      "severity": "high",
+      "issue": "The question attaches CRT engineering staff\u2019s judgment specifically to spillway measures. The staff give the 18-month deadline as their reason for judging the required MIOS collectively less urgent, without specifying the works. The separate account about the spillway describes why the requirements might have seemed less urgent, without attributing an actual judgment to those staff. The narrower attribution has no sufficient standalone passage."
+    },
+    {
+      "query_id": "q_0f208045f6708039a6ee",
+      "severity": "medium",
+      "issue": "The question says 'spillway safety measures'; the passage that attributes the view to CRT staff refers to 'the measures in the interests of safety (MIOS) required by the Inspecting Engineer' without limiting them to the spillway. The spillway scope has to be supplied from other paragraphs."
+    },
+    {
+      "query_id": "q_0f208045f6708039a6ee",
+      "severity": "low",
+      "issue": "Attribution is layered: the review reports what CRT's Principal Asset Engineer and Regional Engineer told the Panel, and 'engineering staff' is a paraphrase of those two roles. A separate paragraph gives the Panel's own hedged, broader explanation (report delay and MIOS wording) without naming CRT staff."
+    },
+    {
+      "query_id": "q_e7d8c3241efef6c77561",
+      "severity": "low",
+      "issue": "A second paragraph attributes deficiencies in recording seepage flows and pore pressures to inadequate instrument maintenance without the 2018-inspection anchor, so the question's time qualifier is what separates one support from two."
+    }
+  ],
+  "limitation": "AI consistency check, not human validation or reliability.",
+  "raw_review_sha256": {
+    "astra.json": "e0d7f321be8874c29a8ab9a4e2becd737d555e45ebecf6b35ea7ef2f8f46750b",
+    "fable.json": "f6950580bfe1def8f9d60bac7fe1d69cf105be4a0a6881b6cfad62aeb0febdf8"
+  }
+}

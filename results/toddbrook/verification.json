@@ -1,0 +1,104 @@
+{
+  "rankings_byte_identical": true,
+  "metrics_byte_identical": true,
+  "independent_first_hit_join": {
+    "bm25": {
+      "n": 11,
+      "mrr_at_5": 0.9545454545454546,
+      "hit_at_5": 1.0,
+      "ranks": [
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "bge": {
+      "n": 11,
+      "mrr_at_5": 0.9318181818181818,
+      "hit_at_5": 1.0,
+      "ranks": [
+        1,
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "hybrid": {
+      "n": 11,
+      "mrr_at_5": 1.0,
+      "hit_at_5": 1.0,
+      "ranks": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "strict_inclusive_retriever_scores_equal": true,
+  "n_encoder_inputs": 189,
+  "max_encoder_tokens": 284,
+  "truncated_inputs": 0,
+  "source_freeze_files": 33,
+  "interpretation": "Recorded-vector replay and independent raw-ID scoring join; not a second encoder execution or human validation.",
+  "prepared_conversion_byte_identical": {
+    "review-packet.json": true,
+    "public.json": true,
+    "collection.json": true
+  },
+  "freeze_checks": [
+    {
+      "manifest": "data/benchmark/frozen.json",
+      "entries": 13,
+      "all_match": true
+    },
+    {
+      "manifest": "data/benchmark-v2/pilot-freeze.json",
+      "entries": 13,
+      "all_match": true
+    },
+    {
+      "manifest": "data/prospective-ai-audit/freeze.json",
+      "entries": 18,
+      "all_match": true
+    },
+    {
+      "manifest": "data/external-scifact/freeze.json",
+      "entries": 20,
+      "all_match": true
+    },
+    {
+      "manifest": "data/paired-flood/freeze.json",
+      "entries": 31,
+      "all_match": true
+    },
+    {
+      "manifest": "data/toddbrook/freeze.json",
+      "entries": 33,
+      "all_match": true
+    }
+  ],
+  "freeze_entries_verified": 128
+}

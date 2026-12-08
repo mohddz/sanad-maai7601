@@ -1,0 +1,238 @@
+{
+  "title": "Toddbrook Reservoir Independent Review Report",
+  "author": "Professor David Balmforth",
+  "report_date": "2020-02-10",
+  "publisher": "Department for Environment, Food & Rural Affairs (Defra)",
+  "publication_date": "2020-03-16",
+  "source_pdf_url": "https://assets.publishing.service.gov.uk/media/5e6f3f56d3bf7f2690785d52/toddbrook-reservoir-independent-review-reporta.pdf",
+  "official_publication_url": "https://www.gov.uk/government/publications/toddbrook-reservoir-incident-2019-independent-review",
+  "source_sha256": "670ffe77eddf5c6ba4198a0b92e865f93244270391faf256486c8d3b0909e594",
+  "source_pdf_pages": 89,
+  "extracted_pdf_pages": [
+    5,
+    54
+  ],
+  "extracted_printed_pages": [
+    1,
+    50
+  ],
+  "licence": "OGL-UK-3.0",
+  "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+  "licence_evidence": "PDF page 2: © Crown copyright 2020; This information is licensed under the Open Government Licence v3.0.",
+  "attribution": "Contains public sector information licensed under the Open Government Licence v3.0. © Crown copyright 2020. Source: Professor David Balmforth, Toddbrook Reservoir Independent Review Report, 10 February 2020, published by Defra on 16 March 2020.",
+  "scope": "One reservoir-safety review covering design, operation, inspection and maintenance; its terms exclude incident response. This is not an operational-response log corpus.",
+  "redistribution_scope": "Only eligible report-authored narrative is redistributed. Full PDF, figures, tables, logos, footnotes and paragraphs containing double-quoted content are excluded; OGL does not grant third-party rights.",
+  "extraction": {
+    "script": "scripts/extract_toddbrook.py",
+    "rules": [
+      "Read only PDF pages 5-54 (printed pages 1-50); all positions are 1-based pages and 0-based PyMuPDF block/line indices.",
+      "Use original text-dictionary order; join spans within each line without adding punctuation. Normalize Unicode whitespace only; retain source hyphens, superscript digits and wording.",
+      "Split blocks at blank lines, standalone punctuation-only lines, and new bullet starts. Original numbered prose recommendations are retained, including repeated summary recommendations.",
+      "Exclude margins (line top <80 or >=790), captions beginning Figure/Table, text below 11pt except inline superscripts, headings with dominant size >=13pt, and the two full table pages (PDF 20-21).",
+      "PDF 14 block 10 is a footnote with an anomalous 12pt span; exclude the complete footnote explicitly. Fragmented TOR lists, the summary question list, an unfinished list lead-in and panel biographies (personal data/authorship uncertainty) have fixed source-position exclusions.",
+      "Before quotation/eligibility filtering, merge the last body unit on a page with the first on the next page when the former lacks terminal punctuation and the latter starts at y<=100. Headings, captions and list lead-ins are barriers. No same-page unrelated paragraphs are joined.",
+      "Exclude a whole merged paragraph containing any curly or straight double quotation mark, including report-authored terminology in quotes; this intentionally over-excludes to avoid retained third-party quotation continuations.",
+      "Exclude non-bold italic body passages unless they are numbered report recommendations; inspected italic quotations also contain double quotes. Indentation alone is not evidence of third-party authorship.",
+      "Exclude colon-terminated list lead-ins, bullet items without terminal sentence punctuation, and paragraphs with fewer than 15 whitespace words, except complete non-bullet sentences of at least 10 words. No relevance, question or ranking information is consulted.",
+      "Split eligible paragraphs over 240 whitespace words at sentence boundaries; if a single sentence exceeds that limit, exclude it rather than invent a boundary. Sentence-end detection protects common abbreviations and numbered recommendation prefixes.",
+      "Each retained text must reconstruct exactly from the recorded normalized original line character spans. Opaque IDs hash source-PDF hash plus original page/block/line/character spans, never questions or labels."
+    ],
+    "fixed_source_position_exclusions": [
+      {
+        "pdf_page": 8,
+        "block_index": 11,
+        "reason": "terms_of_reference_fragmented_numbered_list"
+      },
+      {
+        "pdf_page": 8,
+        "block_index": 12,
+        "reason": "terms_of_reference_fragmented_numbered_list"
+      },
+      {
+        "pdf_page": 8,
+        "block_index": 13,
+        "reason": "terms_of_reference_fragmented_numbered_list"
+      },
+      {
+        "pdf_page": 8,
+        "block_index": 14,
+        "reason": "terms_of_reference_fragmented_numbered_list"
+      },
+      {
+        "pdf_page": 8,
+        "block_index": 15,
+        "reason": "terms_of_reference_fragmented_numbered_list"
+      },
+      {
+        "pdf_page": 9,
+        "block_index": 14,
+        "reason": "terms_of_reference_fragmented_lettered_list"
+      },
+      {
+        "pdf_page": 9,
+        "block_index": 15,
+        "reason": "terms_of_reference_fragmented_lettered_list"
+      },
+      {
+        "pdf_page": 9,
+        "block_index": 16,
+        "reason": "terms_of_reference_fragmented_lettered_list"
+      },
+      {
+        "pdf_page": 9,
+        "block_index": 17,
+        "reason": "terms_of_reference_fragmented_lettered_list"
+      },
+      {
+        "pdf_page": 9,
+        "block_index": 18,
+        "reason": "terms_of_reference_fragmented_lettered_list"
+      },
+      {
+        "pdf_page": 9,
+        "block_index": 21,
+        "reason": "panel_biography_personal_data_or_authorship_uncertain"
+      },
+      {
+        "pdf_page": 10,
+        "block_index": 3,
+        "reason": "panel_biography_personal_data_or_authorship_uncertain"
+      },
+      {
+        "pdf_page": 10,
+        "block_index": 4,
+        "reason": "panel_biography_personal_data_or_authorship_uncertain"
+      },
+      {
+        "pdf_page": 10,
+        "block_index": 5,
+        "reason": "panel_biography_personal_data_or_authorship_uncertain"
+      },
+      {
+        "pdf_page": 10,
+        "block_index": 6,
+        "reason": "panel_biography_personal_data_or_authorship_uncertain"
+      },
+      {
+        "pdf_page": 10,
+        "block_index": 7,
+        "reason": "panel_biography_personal_data_or_authorship_uncertain"
+      },
+      {
+        "pdf_page": 26,
+        "block_index": 8,
+        "reason": "unfinished_list_lead_in_without_colon"
+      },
+      {
+        "pdf_page": 47,
+        "block_index": 6,
+        "reason": "summary_question_list_not_narrative"
+      },
+      {
+        "pdf_page": 47,
+        "block_index": 7,
+        "reason": "summary_question_list_not_narrative"
+      },
+      {
+        "pdf_page": 47,
+        "block_index": 8,
+        "reason": "summary_question_list_not_narrative"
+      },
+      {
+        "pdf_page": 47,
+        "block_index": 9,
+        "reason": "summary_question_list_not_narrative"
+      }
+    ],
+    "whitespace_normalization": "str.split joined with one ASCII space; no spelling correction, dehyphenation, paraphrase or punctuation repair",
+    "retrieval_token_pattern": "\\w+(?:-\\w+)*",
+    "token_length_note": "Lexical tokenizer counts, not BGE subword counts; embedding truncation must be checked separately.",
+    "id_rule": "p_ + sha256(source_sha256 + '|' + '|'.join(pdf_page:block_index:line_index:char_start:char_end))[:20]",
+    "source_span_note": "Character offsets address the normalized original line; bbox is the original complete line bounding box in PDF points. Partial sentence chunks retain exact line-character offsets."
+  },
+  "curation_runtime": {
+    "python": "3.13.5",
+    "pymupdf": "1.27.2.3",
+    "mupdf": "1.27.2",
+    "separate_from_retrieval_lock": true,
+    "reference_executable": "/opt/anaconda3/bin/python3",
+    "install_if_needed": "python -m pip install PyMuPDF==1.27.2.3"
+  },
+  "curation_controls": {
+    "questions_seen": false,
+    "gold_labels_seen": false,
+    "model_or_ranking_outputs_seen": false,
+    "selection_basis": "source layout, paragraph coherence and redistribution eligibility only",
+    "source_authorship": "human-authored source; AI-assisted extraction and curation"
+  },
+  "manual_inspection": {
+    "all_retained_narrative_passages_read": true,
+    "rendered_pdf_pages_checked": [
+      2,
+      27,
+      34,
+      36,
+      49,
+      50
+    ],
+    "rights_policy": "Conservative double-quote exclusion intentionally loses some eligible report terminology; no retained italic inspection quotation was found.",
+    "remaining_uncertainty": "Report-level Crown/OGL notice is used for report-authored narrative. This is not a legal determination of every passage's authorship; embedded quotes and identified third-party material are conservatively removed."
+  },
+  "counts": {
+    "source_text_units_before_cross_page_merge": 441,
+    "cross_page_continuations_merged": 23,
+    "eligible_paragraphs_before_length_split": 176,
+    "additional_passages_from_length_split": 1,
+    "paragraphs": 177,
+    "excluded_units": 243,
+    "exclusion_reasons": {
+      "figure_or_table_caption": 10,
+      "footnote_or_figure_label_small_type": 12,
+      "footnote_with_anomalous_large_span": 1,
+      "fragmentary_bullet_item": 25,
+      "list_lead_in_not_standalone_narrative": 16,
+      "panel_biography_personal_data_or_authorship_uncertain": 6,
+      "punctuation_only_line": 1,
+      "repeating_header_or_footer": 48,
+      "section_heading": 49,
+      "short_fragment_under_15_words": 8,
+      "summary_question_list_not_narrative": 4,
+      "table_page": 24,
+      "terms_of_reference_fragmented_lettered_list": 5,
+      "terms_of_reference_fragmented_numbered_list": 5,
+      "unfinished_list_lead_in_without_colon": 1,
+      "whole_paragraph_double_quotation_conservative_rights_exclusion": 28
+    },
+    "whitespace_words": 13074,
+    "retrieval_tokens": 13110,
+    "retrieval_token_min": 10,
+    "retrieval_token_max": 236,
+    "retrieval_token_length_bins": {
+      "0-49": 64,
+      "50-99": 65,
+      "100-149": 38,
+      "150-199": 7,
+      "200+": 3
+    },
+    "source_order_tie_broken_length_tertiles": [
+      {
+        "tertile": 1,
+        "count": 59,
+        "min_tokens": 10,
+        "max_tokens": 49
+      },
+      {
+        "tertile": 2,
+        "count": 59,
+        "min_tokens": 49,
+        "max_tokens": 83
+      },
+      {
+        "tertile": 3,
+        "count": 59,
+        "min_tokens": 84,
+        "max_tokens": 236
+      }
+    ]
+  }
+}
