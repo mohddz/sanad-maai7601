@@ -67,6 +67,10 @@ metadata. The encoder start is locally recorded in `raw/run-provenance.json`.
 All six model/tokenizer files match the pinned hashes; rankers/settings are
 unchanged. The source manifest and raw reviews precede inference.
 
+Run replay from a **Git clone checked out at the submitted commit**. The runner
+records `git rev-parse HEAD`, so Git metadata is required; a source archive alone
+is insufficient. This provenance requirement does not change the saved rankings.
+
 Offline replay with base locked dependencies, without downloading a model:
 
 ```bash
