@@ -1,0 +1,91 @@
+{
+  "status": "authentic-text AI-judged case study",
+  "created_at_utc": "2026-12-08T09:23:44.838123+00:00",
+  "protocol_commit": "7cae835",
+  "corpus_before_questions_commit": "d1b205c",
+  "adjudication_before_inference_commit": "733e1e1895d706605197120521f92c7766adde14",
+  "source_human_authored": true,
+  "human_relevance_judgments": false,
+  "scoring_labels": "data/toddbrook/labels.json",
+  "inclusive_sensitivity_labels": "data/toddbrook/labels-inclusive.json",
+  "public_digest": "c7d4037c991b33925e916341f72f36e6bf24478423c39071eabcfcab586333c2",
+  "settings": {
+    "review_budget": 5,
+    "tie_breaker": "passage_id ascending",
+    "bm25": {
+      "k1": 1.2,
+      "b": 0.75
+    },
+    "bge": {
+      "model": "BAAI/bge-small-en-v1.5",
+      "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+      "query_prefix": "Represent this sentence for searching relevant passages: "
+    },
+    "rrf_constant": 60
+  },
+  "python": "3.12.11",
+  "dependencies": {
+    "numpy": "2.5.5",
+    "pydantic": "2.14.3",
+    "torch": "2.15.0",
+    "transformers": "5.23.0",
+    "tokenizers": "0.23.3",
+    "safetensors": "0.8.0"
+  },
+  "model_snapshot": {
+    "model": "BAAI/bge-small-en-v1.5",
+    "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+    "files": {
+      "config.json": "094f8e891b932f2000c92cfc663bac4c62069f5d8af5b5278c4306aef3084750",
+      "model.safetensors": "3c9f31665447c8911517620762200d2245a2518d6e7208acc78cd9db317e21ad",
+      "special_tokens_map.json": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+      "tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+      "tokenizer_config.json": "9261e7d79b44c8195c1cada2b453e55b00aeb81e907a6664974b4d7776172ab3",
+      "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+    }
+  },
+  "files": {
+    "data/toddbrook/README.md": "e16610215dbda564a505cb8fb3c0e7e25d09f08017fe5318083be0a6360ef0f2",
+    "data/toddbrook/UPSTREAM-LICENSE.md": "11098bf6a377ce7b8909d128b2e29533a0f3dcbda8238ee33c611f12d3b0d188",
+    "data/toddbrook/adjudication-provenance.json": "cd6d077535e86b289376126806385ee5079b54f19d52b75825ed93aec79b55d8",
+    "data/toddbrook/annotation-guide.md": "a3e5ba8a0ed8f03aea83ae34956e27a58b5ffe9243374557321e4ac661f14d3d",
+    "data/toddbrook/author-packet.json": "8b70ca363ee2dcbcf0e96fcf0c27e8009c21447a57bc5c4da4783d89b4764cc6",
+    "data/toddbrook/exclusions.json": "7f0824e0de21bfcacbdde2c88806bcee20fe012c446be976c1f5e6ae08168d09",
+    "data/toddbrook/labels-inclusive.json": "09a4ebdac4c9277bd68527be4ddb2559b6fd5a85dc310ecc57d249331aeb2587",
+    "data/toddbrook/labels.json": "a77798727b977b274c8cf8e71add3b226827c637721c5af8d3ee56bd18c08a57",
+    "data/toddbrook/model-snapshot.json": "d7365375f03d7568b917dcd146fc1f9f71a09735dc4f1a95df8e13ba20ff58e0",
+    "data/toddbrook/paragraphs.json": "e675758f6ee2ea6757e3b666d9f4004b919aa2bc0666d638eec49a679c1c6119",
+    "data/toddbrook/prepared/collection.json": "7036ce7bb85915fdb16bb8be3dcc46a07120829d9511d548502a919c435b0448",
+    "data/toddbrook/prepared/public.json": "c6df812489eccf43ffe3337aef2fd4191a901a72be29d73896c17189f84338d6",
+    "data/toddbrook/prepared/review-packet.json": "343298b9975047639f814a34b4e2c1f094f990e2d799224a2780f5ae69bca05e",
+    "data/toddbrook/question-author-provenance.json": "df99a0db2fdd407a241ca22230e39cd693f542dd11b6691f4048df72c4e4e9f8",
+    "data/toddbrook/questions.json": "d200d4ce6626fd01b1bbcafc727f958684fe3a12ffe0a4dc9d440ab5a48e3dfd",
+    "data/toddbrook/reviews/astra.json": "e0d7f321be8874c29a8ab9a4e2becd737d555e45ebecf6b35ea7ef2f8f46750b",
+    "data/toddbrook/reviews/comparison.json": "bc6b639f9557a6a46d5294084b863d47690b14def1a10f566edeb4889bc7768c",
+    "data/toddbrook/reviews/fable.json": "f6950580bfe1def8f9d60bac7fe1d69cf105be4a0a6881b6cfad62aeb0febdf8",
+    "data/toddbrook/source-manifest.json": "0bb0cb33360356e23f3302413a1b800e5c2699df0b4ed13d98a92ef7731b4c76",
+    "docs/toddbrook-case-protocol.md": "9be580cc702428c3c83c7a53b69225598c1029aa3253dece4a25dc77fb0ddd84",
+    "scripts/extract_toddbrook.py": "20abde1b2912518eacf4b80180d8196b0aea6876fe5e4a39e87643a68e395a51",
+    "scripts/compare_document_reviews.py": "78a9a722f45f66e89f1c73106f2fd226b325c0a6874ea3300bf4340ee482b4a8",
+    "src/sanad/evaluation/document_case.py": "b67535af839f157b5b9bdeffa2f829091097809deec2712a78ff835105766c64",
+    "src/sanad/public.py": "74d470f57e6527e30d9f8b7be893ebace6975df49256db9e74ffcb0da057dc02",
+    "src/sanad/retrieval.py": "1d9d70903b9b3448d184d633257cc3fc7eb63633bb814fe3d4cd21fe81a8f594",
+    "src/sanad/evaluation/tie_audit.py": "ec2a4b569f3f7b0711ccd336243d2012d0712ab90f8b89e1f85385c7af25a5d3",
+    "src/sanad/evaluation/pilot.py": "9411e2e1dac0e1fe53850d7c415c79a05bd5f117000f17b0dedd5aee136e9bd3",
+    "src/sanad/evaluation/stress.py": "a30ca31559a74630b19ae5b6e9f34fda8f0149254f4279d85c47a30937e9f28c",
+    "src/sanad/evaluation/diagnostics.py": "fdbd3e1a3893b0ec27888a3cecf3a5b8026ba1f5032923acc79ee1d3cb29d6c2",
+    "tests/test_document_case.py": "93955ae066ec75a9673d756a0380f3a48e9d8cfd2477c0ace24e8bbb589c3eea",
+    "tests/test_document_review_process.py": "82ce1edde3cc58f2d2770cad3369e50f03c8188ec2621f5890c22792e7e466a9",
+    "uv.lock": "ced1811dbd6fe2ccf5968cb66c4da04ebf69fea0151a918112b93e854d7c9e1a",
+    "NOTICE.md": "2d9e735fd0895723bc172a203ed95ffbc35c22350043afeaba95f42886b68c3d"
+  },
+  "cohort": {
+    "events": 1,
+    "candidate_paragraphs": 177,
+    "inference_questions": 12,
+    "scored_answerable_questions": 11,
+    "excluded_scope_questions": 1,
+    "primary_sufficient_links": 12
+  },
+  "inference_policy": "First run after public freeze; no source/query/label/settings changes after results. Score strict and inclusive frozen label sets on same rankings. No event-level CI."
+}
