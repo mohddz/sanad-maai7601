@@ -97,6 +97,10 @@ fetch also verified the frozen bytes before local inference. See
 locally recorded timestamp. All six cached model/tokenizer hashes were verified.
 Settings and original ranker source remain unchanged.
 
+Run replay from a **Git clone checked out at the submitted commit**. The runner
+records `git rev-parse HEAD`, so Git metadata is required; a source archive alone
+is insufficient. This provenance requirement does not change the saved rankings.
+
 With base dependencies, replay without downloading or loading a model:
 
 ```bash
