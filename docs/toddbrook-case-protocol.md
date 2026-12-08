@@ -27,6 +27,9 @@ with a documented rule and exclusion manifest. Merge cross-page continuations
 before eligibility checks. Split paragraphs exceeding 240 whitespace words at
 sentence boundaries; no query/gold-dependent boundaries. Stable IDs derive from
 source hash and original page/block spans, not labels or contents selected as gold.
+Public passages prepend the same published report title to each verbatim paragraph.
+This identifies the document, not a missing action or reason; reviewers must not
+import other paragraphs' premises to resolve evidence.
 
 ## Questions and judgments
 
